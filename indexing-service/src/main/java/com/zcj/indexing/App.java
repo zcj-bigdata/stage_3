@@ -30,6 +30,12 @@ public class App {
     private static final ReentrantLock OPERATION_LOCK = new ReentrantLock();
 
     public static void main(String[] args) throws Exception {
+        // Stage 3: INDEXING_MODE=cluster starts a distributed indexer (Hazelcast member);
+        // the default keeps the single-node service of Stage 2.
+        if ("cluster".equalsIgnoreCase(Config.get("INDEXING_MODE", "standalone"))) {
+            com.zcj.indexing.cluster.ClusterIndexingApp.main(args);
+            return;
+        }
         int port = Config.port(Config.INDEXING_PORT);
 
         try (Connection conn = Database.openFromConfig()) {
