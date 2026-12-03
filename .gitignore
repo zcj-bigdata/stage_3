@@ -28,3 +28,10 @@ datalake-http-test/
 
 # Stage 3: local shards, snapshots and evidence of running workers
 /data/
+
+# LaTeX build files
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+report/*.pdf

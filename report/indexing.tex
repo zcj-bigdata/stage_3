@@ -1,0 +1,375 @@
+% ============================================================================
+% Stage 3 report: sections of the indexing service (Zayra Penya Juan)
+%
+% Each block below goes into one chapter of the group report; the comment before
+% it says which one. Requires: tikz (arrows.meta, positioning, fit), booktabs,
+% tabularx, xcolor, hyperref. \pending{...} marks numbers that come from the lab.
+% ============================================================================
+\providecommand{\pending}[1]{\textcolor{red}{[pending: #1]}}
+
+% ----------------------------------------------------------------------------
+% Chapter "Deployment and coordination"
+% ----------------------------------------------------------------------------
+\section{Indexing Service}
+\label{sec:idx}
+
+The Indexing Service of Stage~2 becomes a set of indexers that run on several computers and
+coordinate through Hazelcast~5.5 (open-source edition), embedded in every indexer as a cluster
+member. The same executable runs in the single-node mode of Stage~2 or in cluster mode
+(\texttt{INDEXING\_MODE=cluster}), and the design is chosen per deployment with
+\texttt{INDEXING\_DESIGN=A} or \texttt{B}. Both designs share the task queues, the ownership of
+work, the retries and the evidence log; they differ only in where the index lives and in the
+rule that makes an update visible to search. This keeps the comparison of Section~\ref{sec:idx-results}
+limited to the architectural decision being studied.
+
+\subsection{Which updates each indexer owns}
+
+The index is partitioned by book: book $b$ belongs to shard $b \bmod S$, with $S=4$
+(\texttt{INDEX\_SHARDS}). Each shard has exactly one owner at a time, recorded in the map
+\texttt{index-shard-owners} as a lease with a time-to-live (\texttt{OWNER\_TTL\_SECONDS},
+10\,s) that the owner renews every third of the TTL. Every acquisition of a shard receives a new
+\emph{epoch} from \texttt{index-shard-epochs}, a counter that only grows (obtained with a
+compare-and-set loop on an \texttt{IMap}, because the CP~Subsystem of Hazelcast is an Enterprise
+feature since version~5.5). Shards are balanced: each live indexer (map \texttt{index-workers},
+also with a TTL) aims at $\lceil S / \text{live indexers} \rceil$ shards, takes free shards up to
+that number and releases one between batches when it has more. An indexer only consumes the
+queue of its own shards, so every update of a shard is written by a single indexer.
+
+\subsection{Task lifecycle and retries}
+
+Ingestion enqueues one \texttt{IndexTask} (task id, book id, attempt, submission time and origin
+node) in the queue \texttt{index-tasks-}$s$ of the book's shard once the document is completely
+stored and readable by every indexer. Delivery is at least once:
+\begin{itemize}
+  \item Taking a task and recording it in the in-flight map with a deadline
+        (\texttt{TASK\_LEASE\_SECONDS}) is one Hazelcast transaction: a task is always either
+        queued or in flight, never lost between the two.
+  \item A task is acknowledged (removed from the in-flight map) only after its update is
+        published (Sections~\ref{sec:idx-a} and~\ref{sec:idx-b}).
+  \item If the indexer stops, the deadline expires and any indexer moves the task back to its
+        queue, in another transaction; the new owner of the shard processes it.
+  \item A missing document or a failed write is retried with \texttt{attempt+1}; after
+        \texttt{INDEX\_MAX\_ATTEMPTS} (5) attempts the task goes to \texttt{index-dead-letter}.
+  \item Repeating a task is safe: re-indexing a book replaces it (design~A: delete and insert in
+        one SQLite transaction; design~B: a new generation, Section~\ref{sec:idx-b}).
+\end{itemize}
+Every acknowledged task is appended, before the acknowledgement, to a CSV file per indexer
+(\texttt{<worker>-index-tasks.csv}: task id, book, shard, attempt, indexer, origin, times,
+version, epoch and design). These rows are the indexing column of the node-by-task matrix.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}lXl@{}}
+\toprule
+Structure & Content & Design \\
+\midrule
+\texttt{index-tasks-}$s$ (IQueue) & pending tasks of shard $s$ & A, B \\
+\texttt{index-in-flight} & tasks taken and not acknowledged, with their deadline & A, B \\
+\texttt{index-dead-letter} & tasks that failed five times & A, B \\
+\texttt{index-shard-owners} (TTL) & owner and epoch of each shard & A, B \\
+\texttt{index-shard-epochs} & last epoch of each shard & A, B \\
+\texttt{index-workers} (TTL) & live indexers and their URLs & A, B \\
+\texttt{index-published-books} & when each book became searchable, and by which task & A, B \\
+\texttt{index-manifest} & published version of each shard (URL, checksum, epoch) & A \\
+\texttt{index-snapshot-holders} (MultiMap) & nodes that can serve each shard version & A \\
+\texttt{index-b-postings} & postings keyed by (term, book, generation), partitioned by term & B \\
+\texttt{index-b-books} & metadata and published generation of each book & B \\
+\bottomrule
+\end{tabularx}
+\caption{Hazelcast structures of the indexing service. Every structure keeps one synchronous
+backup on another member.}
+\label{tab:idx-structures}
+\end{table}
+
+\subsection{Design A: complete, versioned copies of every shard}
+\label{sec:idx-a}
+
+Each indexer keeps a SQLite datamart per owned shard, with the schema of Stage~2 and a table
+\texttt{index\_state} that records the version and the epoch of the local copy. A batch of up to
+\texttt{PUBLISH\_BATCH} (20) tasks of one shard is processed as follows
+(Figure~\ref{fig:idx-design-a}):
+\begin{enumerate}
+  \item the local copy is brought to the version in the manifest if it is not there already;
+  \item the books of the batch and the new version $v+1$ (with the owner's epoch) are written in
+        one SQLite transaction;
+  \item \texttt{VACUUM INTO} writes an immutable snapshot of the committed datamart, and its
+        SHA-256 is computed;
+  \item the manifest entry of the shard is replaced with a compare-and-set from version $v$ to
+        $v+1$ (\texttt{IMap.replace(shard, v, v+1)}); it fails if another indexer published in
+        between, and a version from an older epoch is never accepted after a newer one, so a
+        slow former owner cannot overwrite the current one;
+  \item only if the manifest changed are the books recorded as published and the tasks
+        acknowledged; otherwise the tasks go back to the queue.
+\end{enumerate}
+
+\paragraph{Visibility rule.} An update is ready for search when the manifest entry of its
+shard reaches a version that contains it. A search replica downloads the snapshot of every
+shard from the URL in the manifest or from any holder of that version, checks the checksum and
+renames the file atomically; it is ready when it has loaded, for every shard, at least the
+version of the manifest.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners=2pt, align=center, font=\footnotesize, minimum height=10mm, text width=24mm, inner sep=2pt},
+  store/.style={draw, align=center, font=\footnotesize, minimum height=10mm, fill=gray!10, text width=26mm, inner sep=2pt},
+  arr/.style={-{Latex[length=2mm]}, thick},
+  lbl/.style={font=\scriptsize, inner sep=1pt}]
+\node[box]   (ing) at (0,0)    {Ingestion\\(any worker)};
+\node[store] (q)   at (3.7,0)  {\texttt{index-tasks-}$s$\\(IQueue)};
+\node[box]   (idx) at (7.3,0)  {Indexer that\\owns shard $s$};
+\node[store, text width=30mm] (man) at (12,0) {\texttt{index-manifest}\\shard $s$: $v$, epoch, sha256};
+\node[store] (db)  at (7.3,-2.6) {SQLite shard $s$\\and snapshots};
+\node[box]   (s1)  at (12,-2.0) {Search replica 1};
+\node[box]   (s2)  at (12,-3.4) {Search replica 2};
+\draw[arr] (ing) -- node[lbl, above=1pt] {enqueue} (q);
+\draw[arr] (q) -- node[lbl, above=1pt] {take} (idx);
+\draw[arr] (idx) -- node[lbl, above=2pt] {CAS $v \to v{+}1$} (man);
+\draw[arr] (idx) -- node[lbl, left=1pt] {commit, snapshot} (db);
+\draw[arr, dashed] (db.east) -- (s1.west);
+\draw[arr, dashed] (db.east) -- (s2.west);
+\node[lbl, align=center] at (9.6,-4.1) {snapshot download,\\checked with sha256};
+\draw[arr, dotted] (man.south) -- node[lbl, right=1pt] {read version} (s1.north);
+\end{tikzpicture}
+\caption{Design A. Dashed arrows: snapshot downloads (HTTP, internal endpoint
+\texttt{/index/snapshots/\{shard\}/\{version\}}).}
+\label{fig:idx-design-a}
+\end{figure}
+
+\subsection{Design B: a distributed in-memory index}
+\label{sec:idx-b}
+
+The index lives in the RAM of the Hazelcast members. Postings are stored in
+\texttt{index-b-postings} with the key (term, book, generation); the key implements
+\texttt{PartitionAware} with the term as partition key, so all the postings of a term are in the
+same partition, owned by one member and backed up on another. Book metadata is stored in
+\texttt{index-b-books}, partitioned by book (Figure~\ref{fig:idx-design-b}).
+
+To index book $b$ whose published generation is $g$, the owner of its shard writes all its
+postings with generation $g+1$, then replaces the entry of $b$ in \texttt{index-b-books} with
+generation $g+1$, and finally removes the postings of older generations (hash indexes on
+\texttt{\_\_key.term} and \texttt{\_\_key.bookId}).
+
+\paragraph{Visibility rule.} The single \texttt{put} of the book entry is the publication. A
+query counts, for each book, only the postings of the generation in its entry, so it sees the
+previous version of the book or the new one, never a mixture, even while the postings of the new
+generation are being written. An interrupted attempt is repeated with the same generation.
+
+\paragraph{Query execution.} Each query term is looked up on the member that owns its
+partition (\texttt{IExecutorService.submitToKeyOwner}); that member reads the postings locally
+and returns only the number of occurrences per book. The caller intersects the terms (AND),
+reads the book entries, applies the filters and ranks and paginates with the rules of Stage~2.
+Every response lists, for each term, the member that executed the lookup, its partition and its
+time: evidence that the computation ran where the data is. The endpoint \texttt{/index/placement}
+reports, per member, the partitions it owns and its primary and backup entries.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners=2pt, align=center, font=\footnotesize, minimum height=10mm, text width=26mm, inner sep=2pt},
+  mem/.style={draw, align=center, font=\footnotesize, fill=gray!10, text width=30mm, minimum height=15mm, inner sep=2pt},
+  arr/.style={-{Latex[length=2mm]}, thick},
+  lbl/.style={font=\scriptsize, inner sep=1pt}]
+\node[box] (idx) at (0,0)     {Indexer (owner of\\the book's shard)};
+\node[mem] (m1)  at (6,1.3)   {Member 1\\primary: terms $P_1$\\backup: terms $P_2$};
+\node[mem] (m2)  at (6,-1.3)  {Member 2\\primary: terms $P_2$\\backup: terms $P_1$};
+\node[box] (q)   at (12,0)    {Search\\(any node)};
+\draw[arr] (idx.east) -- node[lbl, above, sloped] {postings, gen.\ $g{+}1$} (m1.west);
+\draw[arr] (idx.east) -- node[lbl, below, sloped] {book entry, gen.\ $g{+}1$} (m2.west);
+\draw[arr, dashed] (q.west) -- node[lbl, above, sloped] {lookup ``darcy''} (m1.east);
+\draw[arr, dashed] (q.west) -- node[lbl, below, sloped] {lookup ``bennet''} (m2.east);
+\end{tikzpicture}
+\caption{Design B. Each term is resolved on the member that owns its partition; every
+partition has a synchronous backup on the other member.}
+\label{fig:idx-design-b}
+\end{figure}
+
+\subsection{Takeover and failures}
+
+When an indexer stops, its shard leases expire after the TTL, the other indexers take its shards
+with a higher epoch, and its in-flight tasks return to the queues after their deadline.
+\begin{itemize}
+  \item \textbf{Design A.} The new owner brings its local copy of the shard to the manifest
+        version without manual copies: it downloads the snapshot from the former owner or from
+        any search replica that holds it, checking the checksum; if no node can serve it, it
+        rebuilds the shard from the documents of the books recorded in
+        \texttt{index-published-books} and publishes the result as a new version under its epoch.
+  \item \textbf{Design B.} There is no local state: the new owner just consumes the queue.
+        The partitions of a lost member are served from their backups, which Hazelcast promotes
+        to primaries.
+\end{itemize}
+
+\paragraph{Components the cluster still depends on.} (i) Hazelcast: one synchronous backup
+tolerates the loss of one member at a time; two members lost before the backups are re-created
+can lose coordination entries and, in design~B, index partitions; losing every member loses the
+queues and the manifest. (ii) The document storage of ingestion, needed to rebuild a shard in
+design~A. (iii) In design~A, at least one holder of the current version of every shard for a new
+search replica to become ready. These are the declared limits of the fault tests: experiments
+beyond them are reported as limit tests.
+
+% ----------------------------------------------------------------------------
+% Chapter "Experimental method"
+% ----------------------------------------------------------------------------
+\section{Indexing Workload and Measurements}
+\label{sec:idx-method}
+
+\paragraph{Question.} For the tested workload, how do designs A and B compare in indexing
+throughput, time until an update is correct in search, resource use and behaviour when an
+indexer is lost?
+
+\paragraph{Corpus.} A controlled corpus is generated with \texttt{PrepareCorpus}: $N$ copies of
+the five sample books with synthetic identifiers (copy $i$ is sample $i \bmod 5$), each with a
+unique marker word appended to its body. Searching the marker of a book must return exactly that
+book, which gives every book an exact expected result. The corpus file records, per book, its
+tokens, its distinct terms (the postings it produces) and the SHA-256 of its body. Every run uses
+identifiers never indexed before in that cluster, so every book is a new update.
+
+\paragraph{Workload.} \texttt{IndexBenchmark} runs as a Hazelcast \emph{client} (it stores no
+partition, so it does not change the placement or the load of the measured members) on a
+computer that is not an indexer. It submits the $N$ tasks at once, observes every publication
+through entry events of \texttt{index-published-books}, and probes a sample of books on the
+search backends until the marker query returns exactly that book. Paired runs of both designs
+use the same corpus size, tokenizer, number of shards, batch size, JVM heap and computers.
+
+\paragraph{Clock.} Every time is taken on the benchmark computer (submission, observed
+publication, first correct answer), so the results do not depend on the synchronization of the
+clocks of the cluster nodes.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+Measure & Definition \\
+\midrule
+Completed documents/s & books whose publication was observed / (last observation $-$ first submission) \\
+Postings/s & distinct terms of the completed books / the same interval (same unit in both designs) \\
+Latency & observed publication $-$ submission, per book (p50, p95, maximum) \\
+Freshness & first correct answer of a backend $-$ observed publication (mean, p95, maximum) \\
+Resource use & CPU (share of the host and cores) and heap of every indexer, every second \\
+Placement (B) & partitions, primary and backup entries and memory cost per member \\
+\bottomrule
+\end{tabularx}
+\caption{Indexing measurements. Completion point: design~A, the manifest points to a shard
+version that contains the book; design~B, the book entry points to the new generation.}
+\label{tab:idx-measures}
+\end{table}
+
+\paragraph{Configurations.} A matched baseline with one indexer and scaling configurations with
+two, three and four indexers on as many computers (four shards), for both designs, with
+\pending{repetitions} repetitions of $N=$\,\pending{books} books each and one discarded warm-up
+run per configuration. The raw results of each run are stored under
+\texttt{docs/benchmarks/stage3/<run-id>/} and every run adds a line to
+\texttt{docs/benchmarks/stage3/summary.csv}.
+
+\paragraph{Integrity.} \texttt{IntegrityCheck} reconciles the books submitted in a run with the
+index that search would use: in design~A it downloads the published snapshot of every shard and
+checks its checksum, in design~B it reads the published generation of every book. Each book is
+classified as \emph{OK} (visible once, with the expected number of postings and its marker),
+\emph{wrong content}, \emph{duplicated}, \emph{inaccessible} (acknowledged, but no node can serve
+its shard now: temporary), \emph{missing} (acknowledged but absent: data loss), \emph{queued} or
+\emph{in flight} (not acknowledged yet, will be retried or resumed), \emph{dead letter}, or
+\emph{lost task} (not acknowledged and recorded nowhere). It is run during the fault and after
+recovery.
+
+% ----------------------------------------------------------------------------
+% Chapter "Results"
+% ----------------------------------------------------------------------------
+\section{Indexing Results}
+\label{sec:idx-results}
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Design & Indexers & Books/s & Postings/s & Latency p95 (ms) & Freshness p95 (ms) & Run IDs \\
+\midrule
+A & 1 & \pending{} & \pending{} & \pending{} & \pending{} & \pending{} \\
+A & 2 & \pending{} & \pending{} & \pending{} & \pending{} & \pending{} \\
+A & 3 & \pending{} & \pending{} & \pending{} & \pending{} & \pending{} \\
+A & 4 & \pending{} & \pending{} & \pending{} & \pending{} & \pending{} \\
+B & 1 & \pending{} & \pending{} & \pending{} & \pending{} & \pending{} \\
+B & 2 & \pending{} & \pending{} & \pending{} & \pending{} & \pending{} \\
+B & 3 & \pending{} & \pending{} & \pending{} & \pending{} & \pending{} \\
+B & 4 & \pending{} & \pending{} & \pending{} & \pending{} & \pending{} \\
+\bottomrule
+\end{tabular}
+\caption{Indexing throughput, latency and freshness (mean of the repetitions; source:
+\texttt{docs/benchmarks/stage3/summary.csv}).}
+\label{tab:idx-results}
+\end{table}
+
+\paragraph{Memory and replicas.} \pending{design B: primary and backup postings and memory cost
+per member from \texttt{/index/placement}; design A: size of the shard snapshots and number of
+copies (one per indexer and per search replica)}.
+
+\paragraph{Fault tests.} \pending{for each design: host and shards of the stopped indexer, time
+of the fault, time until its shards were acquired (\texttt{acquired shard} in the logs) and its
+in-flight tasks requeued, throughput before, during and after, and the integrity reports during
+the fault and after recovery}.
+
+\subsection{Re-indexing cost and size of the datamart}
+\label{sec:idx-delete}
+
+The Stage~2 evaluation pointed out that the \texttt{DELETE} executed before re-indexing a book
+had no index on \texttt{book\_id}. To isolate the effect of the size of the datamart,
+\texttt{DeleteScalingBenchmark} applies the same batch to datamarts of 25, 50, 100 and 200 books,
+with and without the new index \texttt{idx\_postings\_book} (Table~\ref{tab:idx-delete}; Apple
+M1, 8\,GB, macOS~14.6.1, OpenJDK~25.0.2, JMH 1.37, 99.9\% confidence intervals).
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{DELETE of one book (ms)} & \multicolumn{2}{c}{Re-index 5 books (ms)} \\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Books & Postings & no index & index & no index & index \\
+\midrule
+25  & 168\,980   & 12.9 $\pm$ 0.2 & 11.9 $\pm$ 0.1 & 460 $\pm$ 11  & 526 $\pm$ 9 \\
+50  & 337\,960   & 21.4 $\pm$ 0.2 & 14.7 $\pm$ 0.1 & 601 $\pm$ 34  & 643 $\pm$ 20 \\
+100 & 675\,920   & 36.0 $\pm$ 0.2 & 16.8 $\pm$ 0.2 & 846 $\pm$ 25  & 828 $\pm$ 12 \\
+200 & 1\,351\,840 & 62.4 $\pm$ 0.2 & 17.1 $\pm$ 0.1 & 1131 $\pm$ 9 & 1050 $\pm$ 70 \\
+\bottomrule
+\end{tabular}
+\caption{Cost of re-indexing as a function of the size of the datamart, mean and 99.9\%
+confidence interval of five iterations. Raw data and host in
+\texttt{docs/benchmarks/indexing/delete-scaling/}.}
+\label{tab:idx-delete}
+\end{table}
+
+Without the index, the \texttt{DELETE} scans the whole \texttt{postings} table and grows almost
+linearly with the datamart ($\times$4.8 from 25 to 200 books); with the index it grows
+$\times$1.4 and is 3.6 times faster at 200 books. Re-indexing, however, still takes 2 to 2.5
+times longer at 200 books than at 25: once the \texttt{DELETE} no longer scans the table, the
+insertion of postings into growing B-trees dominates, and the new index is one more B-tree to
+maintain (it makes re-indexing slower up to 50 books and faster from 100). The cost of an update
+therefore depends on the size of the datamart that receives it, which is an argument for
+partitioning the index: in design~A each shard holds a fraction of the books.
+
+% ----------------------------------------------------------------------------
+% Chapter "Results" or an appendix: corrections of Stage 2
+% ----------------------------------------------------------------------------
+\section{Corrections of the Stage~2 Evaluation}
+\label{sec:idx-fixes}
+
+\begin{itemize}
+  \item \textbf{Empty metadata fields.} The header patterns used \verb|\s*(.+)|, and
+        \verb|\s| also matches the line break, so an empty field (\texttt{Author:}) took the
+        next line as its value. The value must now be on the label's line and an empty value
+        gives \texttt{null} (regression tests in \texttt{CommonTest}).
+  \item \textbf{Unterminated completion records.} A crash in the middle of appending
+        \texttt{1342\textbackslash n} could leave \texttt{13}, which was terminated and replayed
+        as a valid identifier. The append-only record files (\texttt{RecordFile}, used by the
+        Control Module and the Ingestion Service) are now truncated after their last complete
+        line before they are read (tests in \texttt{CommonTest}, \texttt{ControlStateTest} and
+        \texttt{IngestionServiceTest}).
+  \item \textbf{Deadline of internal calls.} On Java~17 the request timeout only bounds the wait
+        for the headers; the Control Module now waits for the complete response body for at most
+        the timeout and cancels the exchange otherwise (test \texttt{ServiceClientTest} with a
+        server that stalls in the middle of the body).
+  \item \textbf{Index on \texttt{postings(book\_id)}}, with the measurements of
+        Section~\ref{sec:idx-delete}.
+\end{itemize}
