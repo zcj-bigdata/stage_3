@@ -11,7 +11,7 @@ compared under load and under node failures.
 | Part | Owner | Status | Documentation |
 |------|-------|--------|---------------|
 | Crawling / ingestion + task coordination | Javier | pending | — |
-| Indexing + index publication (design A: versioned shard copies; design B: Hazelcast in-memory index) | Zayra | designs A and B implemented | [docs/stage3/indexing.md](docs/stage3/indexing.md) |
+| Indexing + index publication (design A: versioned shard copies; design B: Hazelcast in-memory index) | Zayra | designs A and B, benchmark and integrity tools | [indexing.md](docs/stage3/indexing.md), [measurements](docs/stage3/indexing-measurements.md) |
 | Search + discovery and routing (Consul + Nginx) | Claudia | pending | — |
 
 Coordination infrastructure: **Hazelcast 5.5 (open source)**, embedded in the services.

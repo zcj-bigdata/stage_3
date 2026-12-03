@@ -203,9 +203,13 @@ needs at least two physical computers per service and design.
   `ClusterIndexingTest` (design A) and `MemoryIndexClusterTest` (design B):
   `./mvnw test -pl indexing-service -am -Dgroups=cluster -Dtest.excludedGroups=none`
 
+## Measurements
+
+Benchmark, freshness and integrity tools: [indexing-measurements.md](indexing-measurements.md).
+
 ## Evidence
 
 Every acknowledged task is appended to `EVIDENCE_DIR/<worker>-index-tasks.csv`:
 `task_id, book_id, shard, attempt, worker, origin, enqueued_at, taken_at, committed_at,
-published_at, version, epoch`. These rows are the indexing column of the node-by-task
+published_at, version, epoch, design` (version: shard version in A, book generation in B). These rows are the indexing column of the node-by-task
 matrix and the input of the freshness measurement (`published_at` → first correct search).

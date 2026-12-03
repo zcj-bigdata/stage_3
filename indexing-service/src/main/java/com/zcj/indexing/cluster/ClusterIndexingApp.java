@@ -123,6 +123,7 @@ public final class ClusterIndexingApp {
             body.put("queued", queued);
             body.put("in_flight", queue.inFlight());
             body.put("acknowledged_by_this_worker", worker.acknowledged());
+            body.put("resources", ResourceUsage.sample());
             Http.json(ctx, body);
         });
         // Design B, internal endpoints: where the partitions and their backups are, and a

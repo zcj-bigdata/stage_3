@@ -12,7 +12,7 @@
             mvn clean package
     -->
     <groupId>com.zcj</groupId>
-    <artifactId>stage2</artifactId>
+    <artifactId>stage3</artifactId>
     <version>1.0.0</version>
     <packaging>pom</packaging>
 
