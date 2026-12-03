@@ -5,10 +5,12 @@ import com.zcj.common.Datalake;
 import com.zcj.common.Http;
 import com.zcj.common.cluster.ShardVersion;
 import com.zcj.common.cluster.Shards;
+import com.zcj.common.memindex.MemoryIndex;
 import io.javalin.Javalin;
 
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.time.Duration;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
@@ -19,7 +21,10 @@ import java.util.Map;
  * <pre>
  *   GET /status                               health check (common to every service)
  *   GET /index/cluster/status                 worker, owned shards, local and published versions, queues
- *   GET /index/snapshots/{shard}/{version}    internal: SQLite file of a published shard version
+ *   GET /index/snapshots/{shard}/{version}    design A, internal: SQLite file of a published shard version
+ *   GET /index/placement                      design B: partitions per member, primary/backup entries
+ *   GET /index/locate/{term}                  design B: partition and owner member of a term
+ *   GET /index/memory/search?q=...            design B: reference query with the member of every lookup
  * </pre>
  *
  * The snapshot endpoint is internal (indexers and search replicas download from it) and must
@@ -67,8 +72,12 @@ public final class ClusterIndexingApp {
         ShardOwnership ownership = new ShardOwnership(hz, settings);
         IndexTaskQueue queue = new HazelcastIndexTaskQueue(hz, settings.shardCount(), settings.workerId(),
                 settings.taskLease(), settings.maxAttempts());
-        ShardIndexer indexer = new ShardIndexer(hz, settings, store, ownership, queue, documents);
+        boolean designB = settings.design().equals("B");
+        BatchIndexer indexer = designB
+                ? new MemoryIndexer(hz, settings, ownership, queue, documents)
+                : new ShardIndexer(hz, settings, store, ownership, queue, documents);
         IndexingWorker worker = new IndexingWorker(settings, ownership, queue, indexer);
+        MemoryIndex memoryIndex = new MemoryIndex(hz);
 
         Javalin app = Http.create("indexing-service");
         app.get("/index/snapshots/{shard}/{version}", ctx -> {
@@ -94,11 +103,14 @@ public final class ClusterIndexingApp {
             for (int shard = 0; shard < settings.shardCount(); shard++) {
                 queued.put(Integer.toString(shard), queue.queued(shard));
             }
-            for (int shard : ownership.ownedShards()) {
-                local.put(Integer.toString(shard), store.state(shard));
+            if (!designB) {
+                for (int shard : ownership.ownedShards()) {
+                    local.put(Integer.toString(shard), store.state(shard));
+                }
             }
             Map<String, Object> body = new LinkedHashMap<>();
             body.put("worker", settings.workerId());
+            body.put("design", settings.design());
             body.put("url", settings.advertisedUrl());
             body.put("hazelcast_member", hz.getCluster().getLocalMember().getAddress().toString());
             body.put("cluster_members", hz.getCluster().getMembers().size());
@@ -113,10 +125,29 @@ public final class ClusterIndexingApp {
             body.put("acknowledged_by_this_worker", worker.acknowledged());
             Http.json(ctx, body);
         });
+        // Design B, internal endpoints: where the partitions and their backups are, and a
+        // reference query that shows on which member each term was looked up.
+        app.get("/index/placement", ctx -> Http.json(ctx, memoryIndex.placement(Duration.ofSeconds(10))));
+        app.get("/index/locate/{term}", ctx -> Http.json(ctx, memoryIndex.locate(ctx.pathParam("term"))));
+        app.get("/index/memory/search", ctx -> {
+            String q = ctx.queryParam("q");
+            if (q == null || q.isBlank()) {
+                throw new IllegalArgumentException("q is required");
+            }
+            String year = ctx.queryParam("year");
+            String offset = ctx.queryParam("offset");
+            String limit = ctx.queryParam("limit");
+            Http.json(ctx, memoryIndex.search(q, ctx.queryParam("author"), ctx.queryParam("language"),
+                    year == null ? null : Integer.valueOf(year),
+                    offset == null ? 0 : Integer.parseInt(offset),
+                    limit == null ? 20 : Integer.parseInt(limit),
+                    Duration.ofSeconds(10)));
+        });
         app.start(settings.port());
         worker.start();
-        System.out.printf("[INDEXING] cluster mode: worker %s on %s, %d shards, Hazelcast members %s%n",
-                settings.workerId(), settings.advertisedUrl(), settings.shardCount(), settings.members());
+        System.out.printf("[INDEXING] cluster mode, design %s: worker %s on %s, %d shards, Hazelcast members %s%n",
+                settings.design(), settings.workerId(), settings.advertisedUrl(), settings.shardCount(),
+                settings.members());
         return new Running(hz, worker, app, ownership, queue);
     }
 }

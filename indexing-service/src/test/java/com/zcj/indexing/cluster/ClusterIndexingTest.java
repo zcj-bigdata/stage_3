@@ -103,7 +103,7 @@ class ClusterIndexingTest {
         Path base = Files.createTempDirectory("cluster-it");
         String clusterName = "it-" + UUID.randomUUID();
         ClusterSettings template = new ClusterSettings("template", 0, "", clusterName, List.of("127.0.0.1"),
-                5701, "", 4, base, base, Duration.ofSeconds(3), Duration.ofSeconds(10), 5, 20, base);
+                5701, "", 4, base, base, Duration.ofSeconds(3), Duration.ofSeconds(10), 5, 20, base, "A");
         DocumentSource docs = documents();
 
         ClusterSettings a = template.withWorker("worker-a", freePort(), base.resolve("a"));

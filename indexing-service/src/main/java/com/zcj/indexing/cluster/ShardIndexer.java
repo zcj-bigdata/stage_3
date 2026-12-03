@@ -3,7 +3,6 @@ package com.zcj.indexing.cluster;
 import com.hazelcast.core.HazelcastInstance;
 import com.hazelcast.map.IMap;
 import com.hazelcast.multimap.MultiMap;
-import com.zcj.common.RecordFile;
 import com.zcj.common.cluster.BookPublication;
 import com.zcj.common.cluster.InFlightTask;
 import com.zcj.common.cluster.ShardOwner;
@@ -44,10 +43,7 @@ import java.util.Set;
  * An update is therefore ready for search exactly when the manifest entry of its shard
  * reaches the version that contains it.
  */
-public class ShardIndexer {
-
-    private static final String EVIDENCE_HEADER =
-            "task_id,book_id,shard,attempt,worker,origin,enqueued_at,taken_at,committed_at,published_at,version,epoch";
+public class ShardIndexer implements BatchIndexer {
 
     private final ClusterSettings settings;
     private final ShardStore store;
@@ -57,7 +53,7 @@ public class ShardIndexer {
     private final IMap<Integer, ShardVersion> manifest;
     private final IMap<Integer, BookPublication> publishedBooks;
     private final MultiMap<String, String> holders;
-    private final Path evidence;
+    private final EvidenceLog evidence;
     /** Shards whose local copy must be synchronized before the next batch. */
     private final Set<Integer> needsSync = java.util.concurrent.ConcurrentHashMap.newKeySet();
 
@@ -72,13 +68,10 @@ public class ShardIndexer {
         this.manifest = hz.getMap(Shards.MANIFEST_MAP);
         this.publishedBooks = hz.getMap(Shards.PUBLISHED_BOOKS_MAP);
         this.holders = hz.getMultiMap(Shards.SNAPSHOT_HOLDERS_MAP);
-        Files.createDirectories(settings.evidenceDir());
-        this.evidence = settings.evidenceDir().resolve(settings.workerId() + "-index-tasks.csv");
-        if (!Files.exists(evidence)) {
-            RecordFile.append(evidence, EVIDENCE_HEADER);
-        }
+        this.evidence = new EvidenceLog(settings.evidenceDir(), settings.workerId(), "A");
     }
 
+    @Override
     public void markForSync(int shard) {
         needsSync.add(shard);
     }
@@ -86,6 +79,7 @@ public class ShardIndexer {
     // ------------------------------------------------------------------ batches
 
     /** Processes one batch of a shard. Returns the number of tasks acknowledged. */
+    @Override
     public int processBatch(int shard, Duration wait) throws Exception {
         ShardOwner me = ownership.owner(shard);
         if (me == null) {
@@ -175,13 +169,10 @@ public class ShardIndexer {
         for (InFlightTask task : ready) {
             publishedBooks.put(task.task().bookId(), new BookPublication(task.task().bookId(), shard,
                     nextVersion, task.task().taskId(), settings.workerId(), committedAt, publishedAt));
+            // Evidence before the acknowledgement: a crash in between repeats the task (and
+            // logs it twice), it never leaves an acknowledged task without evidence
+            evidence.acknowledged(task, shard, committedAt, publishedAt, nextVersion, me.epoch());
             queue.acknowledge(task);
-            RecordFile.append(evidence, String.join(",",
-                    task.task().taskId(), Integer.toString(task.task().bookId()), Integer.toString(shard),
-                    Integer.toString(task.task().attempt()), settings.workerId(), task.task().origin(),
-                    Long.toString(task.task().enqueuedAt()), Long.toString(task.takenAt()),
-                    Long.toString(committedAt), Long.toString(publishedAt),
-                    Long.toString(nextVersion), Long.toString(me.epoch())));
         }
         System.out.printf("[INDEXING] %s published shard %d v%d (epoch %d): %d books in batch, %d in shard%n",
                 settings.workerId(), shard, nextVersion, me.epoch(), ready.size(), books);
