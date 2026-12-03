@@ -89,6 +89,28 @@ public final class BookIndexer {
         String header = Files.readString(headerPath);
         String body = Files.readString(bodyPath);
 
+        return indexPartsInTransaction(conn, bookId, header, body, bodyPath.toString());
+    }
+
+    /**
+     * Indexes one book from its header and body, without committing or rolling back.
+     * Used when the document does not come from the local datalake (Stage 3: the
+     * document of another node). Re-indexing replaces the previous rows of the book.
+     */
+    public static IndexResult indexPartsInTransaction(
+            Connection conn,
+            int bookId,
+            String header,
+            String body,
+            String path
+    ) throws SQLException {
+
+        if (bookId <= 0) {
+            throw new IllegalArgumentException(
+                    "book_id must be positive"
+            );
+        }
+
         GutenbergBook.Metadata metadata =
                 GutenbergBook.parseHeader(header);
 
@@ -136,7 +158,7 @@ public final class BookIndexer {
                 insert.setInt(5, metadata.year());
             }
 
-            insert.setString(6, bodyPath.toString());
+            insert.setString(6, path);
             insert.executeUpdate();
         }
 

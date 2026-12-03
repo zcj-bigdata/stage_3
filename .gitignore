@@ -25,3 +25,6 @@ jmh-result.*
 .DS_Store
 desktop.ini
 datalake-http-test/
+
+# Stage 3: local shards, snapshots and evidence of running workers
+/data/

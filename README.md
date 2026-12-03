@@ -1,8 +1,28 @@
-# Search Engine Project — Stage 2: Service-Oriented Architecture
+# Search Engine Project — Stage 3: Distributed Search Cluster
 
 **Big Data · Degree in Data Science and Engineering · Universidad de Las Palmas de Gran Canaria · 2026–2027**
 
 **Group ZCJ:** Claudia Álvarez González · Zayra Penya Juan · Javier Fernández Muñoz
+
+Stage 3 runs the services of Stage 2 on a cluster: every service is replicated on at least
+two computers, any worker can ingest, index or search, and two distributed designs are
+compared under load and under node failures.
+
+| Part | Owner | Status | Documentation |
+|------|-------|--------|---------------|
+| Crawling / ingestion + task coordination | Javier | pending | — |
+| Indexing + index publication (design A: versioned shard copies; design B: Hazelcast in-memory index) | Zayra | design A implemented | [docs/stage3/indexing.md](docs/stage3/indexing.md) |
+| Search + discovery and routing (Consul + Nginx) | Claudia | pending | — |
+
+Coordination infrastructure: **Hazelcast 5.5 (open source)**, embedded in the services.
+Stage 2 feedback corrections: [docs/FEEDBACK_FIXES.md](docs/FEEDBACK_FIXES.md).
+
+The rest of this README describes the single-node services inherited from Stage 2, which
+still run unchanged (for example, the Indexing Service without `INDEXING_MODE=cluster`).
+
+---
+
+# Stage 2 baseline: Service-Oriented Architecture
 
 Stage 2 turns the data layer of Stage 1 into cooperating microservices with REST APIs,
 written in **Java 17** with **Javalin** and **Gson**. All the processes run on a single machine.
