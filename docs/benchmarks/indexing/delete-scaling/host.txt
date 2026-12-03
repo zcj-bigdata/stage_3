@@ -1,0 +1,5 @@
+host: MacBookAir10,1, Apple M1
+cpus: 8, memory: 8 GB
+os: macOS 14.6.1
+openjdk version "25.0.2" 2026-01-20
+date: 2026-12-03

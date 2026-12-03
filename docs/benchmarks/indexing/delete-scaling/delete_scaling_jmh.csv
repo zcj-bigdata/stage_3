@@ -1,0 +1,17 @@
+"Benchmark","Mode","Threads","Samples","Score","Score Error (99.9%)","Unit","Param: postingsIndex","Param: startingBooks"
+"com.zcj.indexing.DeleteScalingBenchmark.deleteOneBook","avgt",1,5,12.938083,0.183971,"ms/op",false,25
+"com.zcj.indexing.DeleteScalingBenchmark.deleteOneBook","avgt",1,5,21.443051,0.161841,"ms/op",false,50
+"com.zcj.indexing.DeleteScalingBenchmark.deleteOneBook","avgt",1,5,35.999351,0.207473,"ms/op",false,100
+"com.zcj.indexing.DeleteScalingBenchmark.deleteOneBook","avgt",1,5,62.380280,0.212885,"ms/op",false,200
+"com.zcj.indexing.DeleteScalingBenchmark.deleteOneBook","avgt",1,5,11.899308,0.084562,"ms/op",true,25
+"com.zcj.indexing.DeleteScalingBenchmark.deleteOneBook","avgt",1,5,14.704352,0.089760,"ms/op",true,50
+"com.zcj.indexing.DeleteScalingBenchmark.deleteOneBook","avgt",1,5,16.822357,0.155023,"ms/op",true,100
+"com.zcj.indexing.DeleteScalingBenchmark.deleteOneBook","avgt",1,5,17.089995,0.115470,"ms/op",true,200
+"com.zcj.indexing.DeleteScalingBenchmark.reindexSameBatch","avgt",1,5,460.480305,10.516319,"ms/op",false,25
+"com.zcj.indexing.DeleteScalingBenchmark.reindexSameBatch","avgt",1,5,600.574598,34.238859,"ms/op",false,50
+"com.zcj.indexing.DeleteScalingBenchmark.reindexSameBatch","avgt",1,5,845.553083,25.242615,"ms/op",false,100
+"com.zcj.indexing.DeleteScalingBenchmark.reindexSameBatch","avgt",1,5,1131.252629,8.626160,"ms/op",false,200
+"com.zcj.indexing.DeleteScalingBenchmark.reindexSameBatch","avgt",1,5,525.861540,8.806261,"ms/op",true,25
+"com.zcj.indexing.DeleteScalingBenchmark.reindexSameBatch","avgt",1,5,642.851856,20.221653,"ms/op",true,50
+"com.zcj.indexing.DeleteScalingBenchmark.reindexSameBatch","avgt",1,5,828.318233,11.696835,"ms/op",true,100
+"com.zcj.indexing.DeleteScalingBenchmark.reindexSameBatch","avgt",1,5,1050.215171,70.085793,"ms/op",true,200
