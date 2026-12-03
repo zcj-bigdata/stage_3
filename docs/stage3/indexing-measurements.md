@@ -40,6 +40,22 @@ Completion point: design A, the manifest points to a shard version that contains
 design B, the book entry points to the new generation. The publication is observed through
 an entry event of `index-published-books` received by the benchmark (Hazelcast client).
 
+## Local rehearsal (one computer)
+
+Before the lab, the whole procedure can be rehearsed on one computer with two indexer
+processes (process scaling, not the evaluated deployment):
+
+```bash
+./mvnw -q package -DskipTests
+deploy/rehearsal.sh A 100          # design A, no fault
+deploy/rehearsal.sh B 100          # design B, no fault
+deploy/rehearsal.sh A 200 kill     # worker-1 killed (kill -9) 4 s into the run
+deploy/rehearsal.sh B 200 kill
+```
+
+Results in `data/rehearsal/<run-id>/` (not versioned): benchmark CSVs, integrity report,
+logs of both indexers, `takeover-events.txt` and `fault.txt`.
+
 ## Configurations
 
 | Configuration | Indexers (computers) | Purpose |
