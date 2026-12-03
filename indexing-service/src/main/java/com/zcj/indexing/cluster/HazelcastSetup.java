@@ -1,6 +1,9 @@
 package com.zcj.indexing.cluster;
 
 import com.hazelcast.config.Config;
+import com.hazelcast.config.ExecutorConfig;
+import com.hazelcast.config.IndexConfig;
+import com.hazelcast.config.IndexType;
 import com.hazelcast.config.JoinConfig;
 import com.hazelcast.config.MapConfig;
 import com.hazelcast.config.MultiMapConfig;
@@ -8,6 +11,7 @@ import com.hazelcast.config.QueueConfig;
 import com.hazelcast.core.Hazelcast;
 import com.hazelcast.core.HazelcastInstance;
 import com.zcj.common.cluster.Shards;
+import com.zcj.common.memindex.MemoryIndex;
 
 /**
  * Hazelcast member configuration shared by the indexers.
@@ -46,6 +50,14 @@ public final class HazelcastSetup {
         join.getTcpIpConfig().setEnabled(true).setMembers(settings.members());
 
         config.addMapConfig(new MapConfig("index-*").setBackupCount(BACKUPS).setAsyncBackupCount(0));
+        // Design B: postings looked up by term (on the owner of the term's partition) and
+        // removed by book and generation when a book is re-indexed
+        config.addMapConfig(new MapConfig(MemoryIndex.POSTINGS_MAP)
+                .setBackupCount(BACKUPS).setAsyncBackupCount(0)
+                .addIndexConfig(new IndexConfig(IndexType.HASH, "__key.term"))
+                .addIndexConfig(new IndexConfig(IndexType.HASH, "__key.bookId")));
+        config.addExecutorConfig(new ExecutorConfig(MemoryIndex.EXECUTOR)
+                .setPoolSize(Math.max(4, Runtime.getRuntime().availableProcessors())));
         config.addQueueConfig(new QueueConfig(Shards.TASK_QUEUE_PREFIX + "*").setBackupCount(BACKUPS));
         config.addMultiMapConfig(new MultiMapConfig(Shards.SNAPSHOT_HOLDERS_MAP)
                 .setBackupCount(BACKUPS)

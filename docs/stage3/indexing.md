@@ -1,7 +1,10 @@
 # Stage 3 — Indexing and index publication
 
-Owner: Zayra Penya Juan. Status: design A implemented (`indexing-service`, package
-`com.zcj.indexing.cluster`); design B (Hazelcast in-memory index) pending.
+Owner: Zayra Penya Juan. Status: design A and design B implemented (`indexing-service`,
+package `com.zcj.indexing.cluster`; design B index in `common/.../memindex`). The design
+is chosen per deployment with `INDEXING_DESIGN=A|B`; both use the same task queues,
+shard ownership, retries and evidence, so the comparison only changes where the index
+lives and how an update becomes visible.
 
 ## Design A: complete, versioned copies of every shard
 
@@ -81,6 +84,65 @@ A new owner (new epoch) brings its local copy to the manifest version without ma
 - **Snapshot holders**: a search replica that starts after every holder of the current
   version failed must wait for the next publication (or for the rebuild).
 
+## Design B: a distributed in-memory index (Hazelcast)
+
+```text
+ indexer that owns the shard of book b               Hazelcast members (RAM, 1 backup each)
+ ───────────────────────────────────────             ──────────────────────────────────────
+ 1. write postings (term, b, g+1) ──── putAll ─────► index-b-postings   partitioned by TERM
+ 2. put books[b] = MemoryBook(gen g+1)  ── PUBLISH ─► index-b-books      partitioned by book
+ 3. removeAll postings of b with gen < g+1
+ 4. ack the task
+
+ search (any node): for every query term
+   submitToKeyOwner(TermLookupTask(term), term) ──► runs on the member that owns the term,
+                                                    returns occurrences per (book, generation)
+   intersect terms (AND), getAll(books), keep the published generation, filter, rank, page
+```
+
+| Structure | Key → value | Partitioned by |
+|-----------|-------------|----------------|
+| `index-b-postings` | `PostingKey(term, bookId, generation)` → `"pos,pos,..."` | term (`PartitionAware`) |
+| `index-b-books` | bookId → `MemoryBook` (metadata, published generation) | book |
+| executor `index-b-executor` | `TermLookupTask`, `PlacementTask` | runs on the data's owner |
+
+Hash indexes on `__key.term` (lookups) and `__key.bookId` (removal of old generations).
+
+### When an update is ready for search
+
+When `index-b-books[b]` points to the new generation. That single `put` is the
+publication: a query counts, for each book, only the postings of the generation in its
+entry, so it sees the previous version of the book or the new one, never a mix, even
+while the postings of the new generation are being written. Re-indexing is idempotent:
+an interrupted attempt is repeated with the same generation and overwritten.
+
+### Where the data is
+
+- `GET /index/locate/{term}`: partition of a term and the member that owns it.
+- `GET /index/placement`: partitions owned by each member and, per member, primary and
+  backup entries of the postings and books, their memory cost and the JVM heap in use.
+  The backup entries are the cost of the data replica (equal to the primary ones with one
+  backup). `cluster_safe` is true when every backup is in sync.
+- `GET /index/memory/search?q=...`: reference query; `lookups` lists, for every term, the
+  member that executed it, its partition and its time (evidence of distributed execution).
+
+### Takeover and failures
+
+No local state: a new shard owner just starts consuming the queue. When a member is lost,
+Hazelcast promotes the backups of its partitions on the surviving members; with one
+backup, the loss of one member loses no index entry, and two members lost at once
+(before re-replication) can lose the partitions whose primary and backup were on both.
+That is the declared limit of design B, to be shown as a limit test.
+
+### Differences to measure against design A
+
+| | Design A (shard copies) | Design B (in-memory) |
+|---|---|---|
+| Query | local SQLite on each search replica | remote lookups on the term owners |
+| Memory | full copy per search replica (disk) | postings + 1 backup in RAM, spread over members |
+| Visibility | after snapshot + download by each replica | immediately after the book entry `put` |
+| Failure of an indexer | download or rebuild the shard copy | nothing to rebuild (backups) |
+
 ## Contract for ingestion (Javi)
 
 When a document is completely stored and readable by every indexer, enqueue its task:
@@ -98,6 +160,13 @@ from the node; a new implementation is the only change needed for HTTP or replic
 
 ## Contract for search (Claudia)
 
+Design B: call `new MemoryIndex(hz).search(q, author, language, year, offset, limit, timeout)`
+from any member (or client) of the cluster; the result includes `lookups` with the member
+of every term. A search replica of design B is ready when it is a member of the cluster
+and `PartitionService.isClusterSafe()` (or at least all partitions have an owner).
+
+Design A:
+
 - Read `index-manifest` (one `ShardVersion` per shard).
 - For each shard, download `ShardVersion.url` (or any URL in `index-snapshot-holders`
   under `"shard:version"` + `/index/snapshots/{shard}/{version}`) with
@@ -112,9 +181,14 @@ from the node; a new implementation is the only change needed for HTTP or replic
 
 ```bash
 ./mvnw -q package -DskipTests
-deploy/design-a/run-indexer.sh worker-1 7002 5701 &
-deploy/design-a/run-indexer.sh worker-2 7012 5702 &
+deploy/run-indexer.sh worker-1 7002 5701 &
+deploy/run-indexer.sh worker-2 7012 5702 &
 curl -s localhost:7002/index/cluster/status | python3 -m json.tool
+
+# design B: the same script with INDEXING_DESIGN=B
+INDEXING_DESIGN=B deploy/run-indexer.sh worker-1 7002 5701 &
+curl -s localhost:7002/index/placement | python3 -m json.tool
+curl -s "localhost:7002/index/memory/search?q=darcy" | python3 -m json.tool
 ```
 
 Several processes on one computer only show the mechanism: the evaluated deployment
@@ -124,7 +198,9 @@ needs at least two physical computers per service and design.
 
 - Ordinary build: `ShardVersionTest` (manifest rules), `ShardStoreTest` (version committed
   with the books, snapshot, install on another node, rollback, retention).
-- Cluster test (two Hazelcast members, a crash and a takeover, about one minute):
+- Ordinary build, design B: `MemoryIndexTest` (generations, AND, filters, ranking, pagination).
+- Cluster tests (two Hazelcast members, a crash and a takeover; about two minutes):
+  `ClusterIndexingTest` (design A) and `MemoryIndexClusterTest` (design B):
   `./mvnw test -pl indexing-service -am -Dgroups=cluster -Dtest.excludedGroups=none`
 
 ## Evidence

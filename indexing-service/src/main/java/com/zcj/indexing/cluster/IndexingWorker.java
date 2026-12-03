@@ -27,7 +27,7 @@ public class IndexingWorker implements AutoCloseable {
     private final ClusterSettings settings;
     private final ShardOwnership ownership;
     private final IndexTaskQueue queue;
-    private final ShardIndexer indexer;
+    private final BatchIndexer indexer;
     private final ScheduledExecutorService timers = Executors.newScheduledThreadPool(2, r -> {
         Thread t = new Thread(r, "indexing-timers");
         t.setDaemon(true);
@@ -38,7 +38,7 @@ public class IndexingWorker implements AutoCloseable {
     private Thread loop;
 
     public IndexingWorker(ClusterSettings settings, ShardOwnership ownership, IndexTaskQueue queue,
-                          ShardIndexer indexer) {
+                          BatchIndexer indexer) {
         this.settings = settings;
         this.ownership = ownership;
         this.queue = queue;

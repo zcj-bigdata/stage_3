@@ -29,6 +29,7 @@ import java.util.List;
  *   INDEX_MAX_ATTEMPTS   deliveries before dead-lettering a task  (default: 5)
  *   PUBLISH_BATCH        max tasks per published version          (default: 20)
  *   DATALAKE_PATH        where documents are read                 (default: datalake)
+ *   INDEXING_DESIGN      A = versioned shard copies, B = in-memory index (default: A)
  * </pre>
  */
 public record ClusterSettings(
@@ -46,7 +47,8 @@ public record ClusterSettings(
         Duration taskLease,
         int maxAttempts,
         int publishBatch,
-        Path datalakePath
+        Path datalakePath,
+        String design
 ) {
 
     public static ClusterSettings fromEnvironment() {
@@ -71,7 +73,8 @@ public record ClusterSettings(
                 Duration.ofSeconds(Config.getInt("TASK_LEASE_SECONDS", 120)),
                 Config.getInt("INDEX_MAX_ATTEMPTS", 5),
                 Config.getInt("PUBLISH_BATCH", 20),
-                Path.of(Config.datalakePath()));
+                Path.of(Config.datalakePath()),
+                design(Config.get("INDEXING_DESIGN", "A")));
     }
 
     static List<String> parseMembers(String value) {
@@ -93,6 +96,21 @@ public record ClusterSettings(
     public ClusterSettings withWorker(String id, int newPort, Path base) {
         return new ClusterSettings(id, newPort, "http://127.0.0.1:" + newPort, clusterName, members,
                 hazelcastPort, publicAddress, shardCount, base.resolve("shards"), base.resolve("evidence"),
-                ownerTtl, taskLease, maxAttempts, publishBatch, datalakePath);
+                ownerTtl, taskLease, maxAttempts, publishBatch, datalakePath, design);
+    }
+
+    /** Copy with another design: used by the tests of design B. */
+    public ClusterSettings withDesign(String newDesign) {
+        return new ClusterSettings(workerId, port, advertisedUrl, clusterName, members, hazelcastPort,
+                publicAddress, shardCount, shardDir, evidenceDir, ownerTtl, taskLease, maxAttempts,
+                publishBatch, datalakePath, design(newDesign));
+    }
+
+    static String design(String value) {
+        String d = value.trim().toUpperCase(java.util.Locale.ROOT);
+        if (!d.equals("A") && !d.equals("B")) {
+            throw new IllegalArgumentException("INDEXING_DESIGN must be A or B: " + value);
+        }
+        return d;
     }
 }
