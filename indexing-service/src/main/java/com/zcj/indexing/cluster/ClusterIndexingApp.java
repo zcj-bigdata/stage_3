@@ -21,6 +21,7 @@ import java.util.Map;
  * <pre>
  *   GET /status                               health check (common to every service)
  *   GET /index/cluster/status                 worker, owned shards, local and published versions, queues
+ *   GET /index/evidence                       CSV of the tasks acknowledged by this worker
  *   GET /index/snapshots/{shard}/{version}    design A, internal: SQLite file of a published shard version
  *   GET /index/placement                      design B: partitions per member, primary/backup entries
  *   GET /index/locate/{term}                  design B: partition and owner member of a term
@@ -93,6 +94,16 @@ public final class ClusterIndexingApp {
             ctx.contentType("application/vnd.sqlite3");
             ctx.header("Content-Length", Long.toString(Files.size(file)));
             ctx.result(Files.newInputStream(file));
+        });
+        // Evidence of the tasks acknowledged by this worker (node-by-task matrix), as CSV
+        Path evidenceFile = settings.evidenceDir().resolve(settings.workerId() + "-index-tasks.csv");
+        app.get("/index/evidence", ctx -> {
+            ctx.contentType("text/csv; charset=utf-8");
+            if (Files.isRegularFile(evidenceFile)) {
+                ctx.result(Files.newInputStream(evidenceFile));
+            } else {
+                ctx.result(new java.io.ByteArrayInputStream(new byte[0]));
+            }
         });
         app.get("/index/cluster/status", ctx -> {
             Map<String, ShardVersion> published = new LinkedHashMap<>();

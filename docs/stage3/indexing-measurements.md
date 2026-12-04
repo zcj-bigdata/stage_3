@@ -3,6 +3,8 @@
 Owner: Zayra Penya Juan. Tools in `indexing-service/src/main/java/com/zcj/indexing/tools`,
 run with `deploy/tool.sh <Tool> ...` after `./mvnw -q package -DskipTests`.
 
+Step-by-step procedure for the lab day: [lab-runbook-indexing.md](lab-runbook-indexing.md).
+
 ## Question
 
 For the tested workload, how do design A (versioned shard copies) and design B (in-memory
