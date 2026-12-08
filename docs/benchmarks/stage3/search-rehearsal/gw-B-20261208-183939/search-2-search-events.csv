@@ -1,0 +1,7 @@
+at,worker,design,event,detail
+2026-12-08T18:40:15.020678500Z,search-2,B,ready,every partition of the index has an owner
+2026-12-08T18:40:15.172850300Z,search-2,B,started,design=B url=http://host.docker.internal:7313 hazelcast=[127.0.0.1]:6012
+2026-12-08T18:40:15.272279500Z,search-2,B,consul_registered,zcj-search search-2 at host.docker.internal:7313
+2026-12-08T18:40:50.336329300Z,search-2,B,ready,every partition of the index has an owner
+2026-12-08T18:40:50.462664600Z,search-2,B,started,design=B url=http://host.docker.internal:7313 hazelcast=[127.0.0.1]:6012
+2026-12-08T18:40:50.542323400Z,search-2,B,consul_registered,zcj-search search-2 at host.docker.internal:7313

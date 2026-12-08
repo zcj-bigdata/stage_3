@@ -1,0 +1,12 @@
+at,worker,design,event,detail
+2026-12-08T18:38:17.229339500Z,search-1,A,ready,no shard published yet (empty index)
+2026-12-08T18:38:17.397611600Z,search-1,A,started,design=A url=http://host.docker.internal:7303 hazelcast=[127.0.0.1]:6011
+2026-12-08T18:38:17.471718500Z,search-1,A,consul_registered,zcj-search search-1 at host.docker.internal:7303
+2026-12-08T18:38:17.479118600Z,search-1,A,not_ready,shard 0 not loaded yet
+2026-12-08T18:38:17.637914500Z,search-1,A,loaded,shard=0 version=1 epoch=1 books=2 bytes=1417216 from=http://127.0.0.1:7302/index/snapshots/0/1 download_ms=366 behind_ms=381 since_publication_ms=435
+2026-12-08T18:38:17.710516300Z,search-1,A,loaded,shard=3 version=1 epoch=2 books=3 bytes=3600384 from=http://127.0.0.1:7312/index/snapshots/3/1 download_ms=59 behind_ms=59 since_publication_ms=308
+2026-12-08T18:38:17.731695400Z,search-1,A,ready,every published shard loaded
+2026-12-08T18:38:18.354372700Z,search-1,A,loaded,shard=1 version=1 epoch=1 books=10 bytes=9928704 from=http://127.0.0.1:7302/index/snapshots/1/1 download_ms=90 behind_ms=91 since_publication_ms=95
+2026-12-08T18:38:18.457248500Z,search-1,A,loaded,shard=2 version=1 epoch=2 books=10 bytes=9932800 from=http://127.0.0.1:7312/index/snapshots/2/1 download_ms=54 behind_ms=54 since_publication_ms=65
+2026-12-08T18:38:19.105102500Z,search-1,A,loaded,shard=0 version=2 epoch=1 books=10 bytes=9936896 from=http://127.0.0.1:7302/index/snapshots/0/2 download_ms=54 behind_ms=55 since_publication_ms=66
+2026-12-08T18:38:19.157263200Z,search-1,A,loaded,shard=3 version=2 epoch=2 books=10 bytes=9924608 from=http://127.0.0.1:7312/index/snapshots/3/2 download_ms=44 behind_ms=44 since_publication_ms=71
