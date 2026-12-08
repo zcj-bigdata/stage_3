@@ -342,6 +342,9 @@ public class ShardReplica implements SearchBackend {
             if (local == null) {
                 return new Readiness(false, "shard " + v.shard() + " not loaded yet", details);
             }
+            if (!Files.isRegularFile(local.file())) {
+                return new Readiness(false, "local copy of shard " + v.shard() + " is missing", details);
+            }
             if (v.supersedes(local.version())) {
                 long behind = now - firstSeen.getOrDefault(Shards.holderKey(v.shard(), v.version()), now);
                 if (behind > staleness) {

@@ -16,6 +16,19 @@
 # Results: data/rehearsal-search/<run-id>/ (ignored by git).
 set -euo pipefail
 
+# kill -9 that also works in Git Bash on Windows, where java.exe runs as a child of the
+# launcher: the whole process tree is terminated. On Linux it is a plain kill -9.
+hard_kill() {
+    for pid in "$@"; do
+        [ -n "$pid" ] || continue
+        if [ -r "/proc/$pid/winpid" ]; then
+            taskkill //F //T //PID "$(cat "/proc/$pid/winpid")" > /dev/null 2>&1 || true
+        else
+            kill -9 "$pid" 2>/dev/null || true
+        fi
+    done
+}
+
 DESIGN="${1:?design: A or B}"
 BOOKS="${2:-60}"
 FAULT="${3:-}"
@@ -56,7 +69,7 @@ start_search() {
 I1=$(start_indexer index-1 7202 5901)
 I2=$(start_indexer index-2 7212 5902)
 cleanup() {
-    kill "$I1" "$I2" "${S1:-}" "${S2:-}" 2>/dev/null || true
+    hard_kill "$I1" "$I2" "${S1:-}" "${S2:-}"
 }
 trap cleanup EXIT
 for i in $(seq 1 60); do
@@ -97,7 +110,7 @@ LOAD=$!
 if [ "$FAULT" = "kill" ]; then
     sleep 15
     echo "== $(date +%H:%M:%S) kill -9 search-2 (pid ${S2})" | tee "$BASE/fault.txt"
-    kill -9 "$S2" || true
+    hard_kill "$S2"
 fi
 wait "$LOAD" || true
 tail -n 2 "$BASE/search-load.log"
