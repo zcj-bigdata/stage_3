@@ -35,3 +35,6 @@ report/*.log
 report/*.out
 report/*.toc
 report/*.pdf
+
+# Stage 3 gateway: logs of Nginx and the routing history (deploy/gateway)
+/deploy/gateway/logs/

@@ -1,0 +1,10 @@
+# Rendered by consul-template from Consul: ready instances of the search service.
+upstream search_backend {
+    zone search_backend 64k;
+{{- range service "zcj-search" }}
+    server {{ .Address }}:{{ .Port }} max_fails=1 fail_timeout=2s;  # {{ .ID }}
+{{- else }}
+    server 127.0.0.1:9 down;  # no ready search replica
+{{- end }}
+    keepalive 32;
+}
