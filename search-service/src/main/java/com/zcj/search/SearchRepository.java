@@ -28,6 +28,7 @@ public class SearchRepository {
 
     private final String dbPath;
     private final boolean reuseConnections;
+    private final boolean immutable;
     private final ThreadLocal<Connection> threadConnection = new ThreadLocal<>();
 
     public SearchRepository(String dbPath) {
@@ -35,8 +36,35 @@ public class SearchRepository {
     }
 
     public SearchRepository(String dbPath, boolean reuseConnections) {
+        this(dbPath, reuseConnections, false);
+    }
+
+    private SearchRepository(String dbPath, boolean reuseConnections, boolean immutable) {
         this.dbPath = dbPath;
         this.reuseConnections = reuseConnections;
+        this.immutable = immutable;
+    }
+
+    /**
+     * Read-only access to a published shard copy (Stage 3, design A). The file is opened as
+     * an immutable SQLite database: no journal, no WAL and no write of any byte, so it stays
+     * identical to the published snapshot (same sha256) and can be served to other nodes.
+     * A new connection is opened for every request, so an old version can be deleted as
+     * soon as the queries that use it finish.
+     */
+    public static SearchRepository immutableSnapshot(java.nio.file.Path file) {
+        return new SearchRepository(file.toAbsolutePath().toString(), false, true);
+    }
+
+    /** JDBC URL of an immutable, read-only SQLite file. */
+    public static String immutableUrl(java.nio.file.Path file) {
+        return "jdbc:sqlite:" + file.toAbsolutePath().toUri() + "?mode=ro&immutable=1";
+    }
+
+    private Connection open() throws SQLException {
+        return immutable
+                ? java.sql.DriverManager.getConnection(immutableUrl(java.nio.file.Path.of(dbPath)))
+                : Database.open(dbPath);
     }
 
     public record BookResult(int bookId, String title, String author, String language,
@@ -156,13 +184,13 @@ public class SearchRepository {
      */
     private <T> T withConnection(SqlWork<T> work) throws SQLException {
         if (!reuseConnections) {
-            try (Connection conn = Database.open(dbPath)) {
+            try (Connection conn = open()) {
                 return work.run(conn);
             }
         }
         Connection conn = threadConnection.get();
         if (conn == null || conn.isClosed()) {
-            conn = Database.open(dbPath);
+            conn = open();
             threadConnection.set(conn);
         }
         try {
