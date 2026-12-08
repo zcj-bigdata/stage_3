@@ -1,0 +1,25 @@
+"Benchmark","Mode","Threads","Samples","Score","Score Error (99.9%)","Unit","Param: books","Param: counting","Param: query"
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,0.415697,0.025970,"ms/op",50,positions,darcy
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,15.674808,1.236312,"ms/op",50,positions,the
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,140.387342,4.410380,"ms/op",50,positions,"it was the best of times"
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,0.387384,0.087223,"ms/op",50,frequency,darcy
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,8.072865,0.697226,"ms/op",50,frequency,the
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,21.353280,4.777848,"ms/op",50,frequency,"it was the best of times"
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,0.734667,0.043576,"ms/op",100,positions,darcy
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,49.709554,3.456389,"ms/op",100,positions,the
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,107.247912,8.190297,"ms/op",100,positions,"it was the best of times"
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,0.290206,0.020667,"ms/op",100,frequency,darcy
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,6.225356,0.373410,"ms/op",100,frequency,the
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,18.570692,0.986094,"ms/op",100,frequency,"it was the best of times"
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,1.341245,0.047502,"ms/op",200,positions,darcy
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,89.482089,5.686358,"ms/op",200,positions,the
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,199.718078,11.381697,"ms/op",200,positions,"it was the best of times"
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,0.588509,0.032748,"ms/op",200,frequency,darcy
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,12.856910,0.759138,"ms/op",200,frequency,the
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,37.691183,1.712802,"ms/op",200,frequency,"it was the best of times"
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,2.671758,0.101279,"ms/op",400,positions,darcy
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,176.931521,10.736132,"ms/op",400,positions,the
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,367.404844,13.271035,"ms/op",400,positions,"it was the best of times"
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,1.051609,0.040909,"ms/op",400,frequency,darcy
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,25.358326,1.482353,"ms/op",400,frequency,the
+"com.zcj.search.benchmark.SearchScalingBenchmark.search","avgt",1,20,75.183964,3.513347,"ms/op",400,frequency,"it was the best of times"
