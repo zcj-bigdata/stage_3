@@ -1,0 +1,1 @@
+[INGEST-CHECK] books 300000-300149: {OK=150}; indexed 150; live ingestion workers [ing-2, ing-3, ing-1]; written /home/user/stage_3/docs/benchmarks/stage3/ingestion-rehearsal/ING-A-20261209-010643/ingest-integrity-after.csv

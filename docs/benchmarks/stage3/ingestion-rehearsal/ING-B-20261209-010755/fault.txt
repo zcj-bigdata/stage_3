@@ -1,0 +1,5 @@
+fault: kill -9 of ingestion worker ing-2 (process 5024, http://127.0.0.1:7011)
+killed_at_utc=2026-12-09T01:08:13.202Z
+{"worker":"ing-2","url":"http://127.0.0.1:7011","hazelcast_member":"[127.0.0.1]:5712","lite_member":true,"cluster_members":5,"live_ingestion_workers":{"ing-1":"http://127.0.0.1:7001","ing-2":"http://127.0.0.1:7011","ing-3":"http://127.0.0.1:7021"},"replicas":2,"threads":4,"queued":46,"in_flight":10,"dead_letters":0,"confirmed_documents":94,"this_worker":{"downloaded":32,"failed_attempts":0,"already_confirmed":0,"replicas_stored_for_others":33,"repaired":0},"resources":{"process_cpu_load":0.11111111111111112,"system_cpu_load":1.0,"available_processors":4,"heap_used_mb":134,"heap_max_mb":512}}
+[INGEST-CHECK] books 300000-300149: {MISSING=4, OK=89, UNDER_REPLICATED=57}; indexed 127; live ingestion workers [ing-3, ing-1]; written /home/user/stage_3/docs/benchmarks/stage3/ingestion-rehearsal/ING-B-20261209-010755/ingest-integrity-during.csv
+restarted_at_utc=2026-12-09T01:08:38.253Z
