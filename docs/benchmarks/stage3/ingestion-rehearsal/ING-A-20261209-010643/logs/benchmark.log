@@ -1,0 +1,70 @@
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=42877 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
+Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+[main] INFO com.hazelcast.client.impl.spi.ClientInvocationService - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] Running with 2 response threads, dynamic=true
+[main] INFO com.hazelcast.core.LifecycleService - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] HazelcastClient 5.5.0 (20240725) is STARTING
+[main] INFO com.hazelcast.core.LifecycleService - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] HazelcastClient 5.5.0 (20240725) is STARTED
+[main] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] Trying to connect to cluster: zcj-reh-ING-A-20261209-010643
+[main] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] Trying to connect to [127.0.0.1]:5701
+[main] INFO com.hazelcast.client.impl.spi.ClientClusterService - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] 
+
+Members [5] {
+	Member [127.0.0.1]:5701 - e272d65c-47b9-44ab-8e44-b4469c5f846b
+	Member [127.0.0.1]:5702 - 90efaf83-5874-4be0-be94-eefa335f87f7
+	Member [127.0.0.1]:5712 - 31adba41-d979-446b-8073-5320854feae8 lite
+	Member [127.0.0.1]:5713 - f499d168-f456-4d49-b216-da5f413e96e5 lite
+	Member [127.0.0.1]:5711 - a975e4e4-02df-473d-9e2f-340e0900975d lite
+}
+
+[main] INFO com.hazelcast.core.LifecycleService - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] HazelcastClient 5.5.0 (20240725) is CLIENT_CONNECTED
+[main] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] Authenticated with server [127.0.0.1]:5701:e272d65c-47b9-44ab-8e44-b4469c5f846b, server version: 5.5.0, local address: /127.0.0.1:47469
+[main] INFO com.hazelcast.internal.diagnostics.Diagnostics - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] Diagnostics disabled. To enable add -Dhazelcast.diagnostics.enabled=true to the JVM arguments.
+[main] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] Authenticated with server [127.0.0.1]:5702:90efaf83-5874-4be0-be94-eefa335f87f7, server version: 5.5.0, local address: /127.0.0.1:58041
+[main] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] Authenticated with server [127.0.0.1]:5712:31adba41-d979-446b-8073-5320854feae8, server version: 5.5.0, local address: /127.0.0.1:45545
+[main] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] Authenticated with server [127.0.0.1]:5713:f499d168-f456-4d49-b216-da5f413e96e5, server version: 5.5.0, local address: /127.0.0.1:58353
+[main] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] Authenticated with server [127.0.0.1]:5711:a975e4e4-02df-473d-9e2f-340e0900975d, server version: 5.5.0, local address: /127.0.0.1:52643
+[main] INFO com.hazelcast.client.impl.statistics.ClientStatisticsService - Client statistics is enabled with period 5 seconds.
+[INGEST-BENCH] ING-A-20261209-010643: 150 tasks submitted in 1784 ms
+[INGEST-BENCH] 41/150 confirmed, 0 published
+[INGEST-BENCH] 74/150 confirmed, 1 published
+[hz.hz.client_1.IO.thread-in-0] INFO com.hazelcast.client.impl.connection.tcp.TcpClientConnection - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] ClientConnection{alive=false, connectionId=3, channel=NioChannel{/127.0.0.1:45545->/127.0.0.1:5712}, remoteAddress=[127.0.0.1]:5712, remoteUuid=31adba41-d979-446b-8073-5320854feae8, clusterUuid=981cc1d4-c05d-4843-a4c5-e6f5fb540c5d, lastReadTime=2026-12-09 01:07:00.542, lastWriteTime=2026-12-09 01:07:00.486, closedTime=2026-12-09 01:07:01.132} closed. Reason: Connection closed by the other side
+[hz.hz.client_1.IO.thread-in-0] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] Removed connection to endpoint: [127.0.0.1]:5712:31adba41-d979-446b-8073-5320854feae8, connection: ClientConnection{alive=false, connectionId=3, channel=NioChannel{/127.0.0.1:45545->/127.0.0.1:5712}, remoteAddress=[127.0.0.1]:5712, remoteUuid=31adba41-d979-446b-8073-5320854feae8, clusterUuid=981cc1d4-c05d-4843-a4c5-e6f5fb540c5d, lastReadTime=2026-12-09 01:07:00.542, lastWriteTime=2026-12-09 01:07:00.486, closedTime=2026-12-09 01:07:01.132}
+[hz.client_1.event-3] INFO com.hazelcast.client.impl.spi.ClientClusterService - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] 
+
+Members [4] {
+	Member [127.0.0.1]:5701 - e272d65c-47b9-44ab-8e44-b4469c5f846b
+	Member [127.0.0.1]:5702 - 90efaf83-5874-4be0-be94-eefa335f87f7
+	Member [127.0.0.1]:5713 - f499d168-f456-4d49-b216-da5f413e96e5 lite
+	Member [127.0.0.1]:5711 - a975e4e4-02df-473d-9e2f-340e0900975d lite
+}
+
+[INGEST-BENCH] 113/150 confirmed, 2 published
+[INGEST-BENCH] 147/150 confirmed, 21 published
+[INGEST-BENCH] 147/150 confirmed, 22 published
+[INGEST-BENCH] 147/150 confirmed, 41 published
+[INGEST-BENCH] 147/150 confirmed, 42 published
+[INGEST-BENCH] 147/150 confirmed, 61 published
+[INGEST-BENCH] 147/150 confirmed, 81 published
+[INGEST-BENCH] 147/150 confirmed, 100 published
+[INGEST-BENCH] 147/150 confirmed, 116 published
+[INGEST-BENCH] 147/150 confirmed, 131 published
+[INGEST-BENCH] 147/150 confirmed, 147 published
+[hz.client_1.internal-1] INFO com.hazelcast.client.util.ClientConnectivityLogger - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] 
+
+Client Connectivity [4] {
+	Member [127.0.0.1]:5701 - e272d65c-47b9-44ab-8e44-b4469c5f846b - connected
+	Member [127.0.0.1]:5702 - 90efaf83-5874-4be0-be94-eefa335f87f7 - connected
+	Member [127.0.0.1]:5713 - f499d168-f456-4d49-b216-da5f413e96e5 lite - connected
+	Member [127.0.0.1]:5711 - a975e4e4-02df-473d-9e2f-340e0900975d lite - connected
+}
+
+[INGEST-BENCH] 150/150 confirmed, 148 published
+[INGEST-BENCH] 150/150 confirmed, 150 published
+[INGEST-BENCH] ING-A-20261209-010643: 150/150 confirmed in 20.4 s = 7.4 docs/s (latency mean 2002 ms, p95 2512 ms); downloaded per worker {ing-1=58, ing-2=35, ing-3=57}; copies per worker {ing-1=114, ing-2=72, ing-3=114}; 150 published in 20.8 s (pipeline latency p95 11146 ms)
+[INGEST-BENCH] results in /home/user/stage_3/docs/benchmarks/stage3/ingestion-rehearsal/ING-A-20261209-010643
+[main] INFO com.hazelcast.core.LifecycleService - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] HazelcastClient 5.5.0 (20240725) is SHUTTING_DOWN
+[main] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] Removed connection to endpoint: [127.0.0.1]:5701:e272d65c-47b9-44ab-8e44-b4469c5f846b, connection: ClientConnection{alive=false, connectionId=1, channel=NioChannel{/127.0.0.1:47469->/127.0.0.1:5701}, remoteAddress=[127.0.0.1]:5701, remoteUuid=e272d65c-47b9-44ab-8e44-b4469c5f846b, clusterUuid=981cc1d4-c05d-4843-a4c5-e6f5fb540c5d, lastReadTime=2026-12-09 01:07:18.983, lastWriteTime=2026-12-09 01:07:18.983, closedTime=2026-12-09 01:07:18.985}
+[main] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] Removed connection to endpoint: [127.0.0.1]:5713:f499d168-f456-4d49-b216-da5f413e96e5, connection: ClientConnection{alive=false, connectionId=4, channel=NioChannel{/127.0.0.1:58353->/127.0.0.1:5713}, remoteAddress=[127.0.0.1]:5713, remoteUuid=f499d168-f456-4d49-b216-da5f413e96e5, clusterUuid=981cc1d4-c05d-4843-a4c5-e6f5fb540c5d, lastReadTime=2026-12-09 01:07:18.654, lastWriteTime=2026-12-09 01:07:18.651, closedTime=2026-12-09 01:07:18.986}
+[main] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] Removed connection to endpoint: [127.0.0.1]:5702:90efaf83-5874-4be0-be94-eefa335f87f7, connection: ClientConnection{alive=false, connectionId=2, channel=NioChannel{/127.0.0.1:58041->/127.0.0.1:5702}, remoteAddress=[127.0.0.1]:5702, remoteUuid=90efaf83-5874-4be0-be94-eefa335f87f7, clusterUuid=981cc1d4-c05d-4843-a4c5-e6f5fb540c5d, lastReadTime=2026-12-09 01:07:18.983, lastWriteTime=2026-12-09 01:07:18.983, closedTime=2026-12-09 01:07:18.987}
+[main] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] Removed connection to endpoint: [127.0.0.1]:5711:a975e4e4-02df-473d-9e2f-340e0900975d, connection: ClientConnection{alive=false, connectionId=5, channel=NioChannel{/127.0.0.1:52643->/127.0.0.1:5711}, remoteAddress=[127.0.0.1]:5711, remoteUuid=a975e4e4-02df-473d-9e2f-340e0900975d, clusterUuid=981cc1d4-c05d-4843-a4c5-e6f5fb540c5d, lastReadTime=2026-12-09 01:07:18.775, lastWriteTime=2026-12-09 01:07:18.774, closedTime=2026-12-09 01:07:18.988}
+[main] INFO com.hazelcast.core.LifecycleService - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] HazelcastClient 5.5.0 (20240725) is CLIENT_DISCONNECTED
+[main] INFO com.hazelcast.core.LifecycleService - hz.client_1 [zcj-reh-ING-A-20261209-010643] [5.5.0] HazelcastClient 5.5.0 (20240725) is SHUTDOWN

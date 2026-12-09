@@ -1,0 +1,2 @@
+run_id,books,confirmed,dead_letters,ingest_seconds,docs_per_second,ingest_latency_mean_ms,ingest_latency_p95_ms,ingest_latency_max_ms,published,pipeline_seconds,pipeline_docs_per_second,pipeline_latency_mean_ms,pipeline_latency_p95_ms,pipeline_latency_max_ms,downloaded_per_worker,copies_per_worker,note
+ING-B-20261209-010755,150,150,0,23.24,6.45,2129.97,2912,21867,150,23.28,6.44,11584.99,18039,21908,{ing-1=61; ing-2=32; ing-3=57},{ing-1=119; ing-2=65; ing-3=116},rehearsal one computer design B

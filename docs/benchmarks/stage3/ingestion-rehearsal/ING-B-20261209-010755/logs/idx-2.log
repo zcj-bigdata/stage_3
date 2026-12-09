@@ -1,0 +1,156 @@
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=42877 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
+Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+Dec 09, 2026 1:08:00 AM com.hazelcast.instance.impl.HazelcastInstanceFactory
+WARNING: Hazelcast is starting in a Java modular environment (Java 9 and newer) but without proper access to required Java packages. Use additional Java arguments to provide Hazelcast access to Java internal API. The internal API access is used to get the best performance results. Arguments to be used:
+ --add-modules java.se --add-exports java.base/jdk.internal.ref=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/sun.nio.ch=ALL-UNNAMED --add-opens java.management/sun.management=ALL-UNNAMED --add-opens jdk.management/com.sun.management.internal=ALL-UNNAMED
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [zcj-reh-ING-B-20261209-010755] [5.5.0] Interfaces is disabled, trying to pick one address from TCP-IP config addresses: [127.0.0.1]
+[main] INFO com.hazelcast.system.logo - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] 
+    o    o     o     o---o   o--o o      o---o     o     o----o o--o--o
+    |    |    / \       /         |     /         / \    |         |
+    o----o       o     o   o----o |    o             o   o----o    |
+    |    |  *     \   /           |     \       *     \       |    |
+    o    o *       o o---o   o--o o----o o---o *       o o----o    o
+
+[main] INFO com.hazelcast.system - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Copyright (c) 2008-2024, Hazelcast, Inc. All Rights Reserved.
+[main] INFO com.hazelcast.system - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Hazelcast Platform 5.5.0 (20240725) starting at [127.0.0.1]:5702
+[main] INFO com.hazelcast.system - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Cluster name: zcj-reh-ING-B-20261209-010755
+[main] INFO com.hazelcast.system - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Integrity Checker is disabled. Fail-fast on corrupted executables will not be performed. For more information, see the documentation for Integrity Checker.
+[main] INFO com.hazelcast.system - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] The Jet engine is disabled.
+To enable the Jet engine on the members, do one of the following:
+  - Change member config using Java API: config.getJetConfig().setEnabled(true)
+  - Change XML/YAML configuration property: Set hazelcast.jet.enabled to true
+  - Add system property: -Dhz.jet.enabled=true (for Hazelcast embedded, works only when loading config via Config.load)
+  - Add environment variable: HZ_JET_ENABLED=true (recommended when running container image. For Hazelcast embedded, works only when loading config via Config.load)
+[main] INFO com.hazelcast.system.security - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Enable DEBUG/FINE log level for log category com.hazelcast.system.security  or use -Dhazelcast.security.recommendations system property to see ? security recommendations and the status of current config.
+[main] INFO com.hazelcast.instance.impl.Node - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Using TCP/IP discovery
+[main] INFO com.hazelcast.internal.diagnostics.Diagnostics - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Diagnostics disabled. To enable add -Dhazelcast.diagnostics.enabled=true to the JVM arguments.
+[main] INFO com.hazelcast.core.LifecycleService - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] [127.0.0.1]:5702 is STARTING
+[hz.idx-2.IO.thread-in-0] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Initialized new cluster connection between /127.0.0.1:45551 and /127.0.0.1:5701
+[hz.idx-2.priority-generic-operation.thread-0] INFO com.hazelcast.internal.cluster.ClusterService - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] 
+
+Members {size:2, ver:2} [
+	Member [127.0.0.1]:5701 - e7f1177a-d1ae-4f96-bbee-d127fe792420
+	Member [127.0.0.1]:5702 - bf92c3e3-83b4-4786-ab3d-cb0243a27d1f this
+]
+
+[main] INFO com.hazelcast.core.LifecycleService - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] [127.0.0.1]:5702 is STARTED
+[main] INFO io.javalin.Javalin - Starting Javalin ...
+[main] INFO org.eclipse.jetty.server.Server - jetty-11.0.20; built: 2024-01-29T21:04:22.394Z; git: 922f8dc188f7011e60d0361de585fd4ac4d63064; jvm 21.0.13.1+2-1-24.04.1-Ubuntu
+[main] INFO org.eclipse.jetty.server.session.DefaultSessionIdManager - Session workerName=node0
+[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Started o.e.j.s.ServletContextHandler@670b3ca{/,null,AVAILABLE}
+[main] INFO org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@10f7c76{HTTP/1.1, (http/1.1)}{0.0.0.0:7012}
+[main] INFO org.eclipse.jetty.server.Server - Started Server@1e253c9d{STARTING}[11.0.20,sto=0] @1282ms
+[main] INFO io.javalin.Javalin - Javalin started in 115ms \o/
+[main] INFO io.javalin.Javalin - Listening on http://localhost:7012/
+[main] INFO io.javalin.Javalin - You are running Javalin 6.1.3 (released March 2, 2024. Your Javalin version is 1011 days old. Consider checking for a newer version.).
+[INDEXING] cluster mode, design B: worker idx-2 on http://127.0.0.1:7012, 4 shards, Hazelcast members [127.0.0.1:5701, 127.0.0.1:5702]
+[INDEXING] idx-2 acquired shard 2 (epoch 2)
+[INDEXING] idx-2 acquired shard 3 (epoch 2)
+[hz.idx-2.IO.thread-in-1] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Initialized new cluster connection between /127.0.0.1:5702 and /127.0.0.1:51111
+[hz.idx-2.IO.thread-in-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Initialized new cluster connection between /127.0.0.1:5702 and /127.0.0.1:37361
+[hz.idx-2.generic-operation.thread-0] INFO com.hazelcast.internal.cluster.ClusterService - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] 
+
+Members {size:3, ver:3} [
+	Member [127.0.0.1]:5701 - e7f1177a-d1ae-4f96-bbee-d127fe792420
+	Member [127.0.0.1]:5702 - bf92c3e3-83b4-4786-ab3d-cb0243a27d1f this
+	Member [127.0.0.1]:5713 - 09699b18-2752-430a-b3f7-44983a92c402 lite
+]
+
+[hz.idx-2.generic-operation.thread-0] INFO com.hazelcast.internal.cluster.ClusterService - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] 
+
+Members {size:4, ver:4} [
+	Member [127.0.0.1]:5701 - e7f1177a-d1ae-4f96-bbee-d127fe792420
+	Member [127.0.0.1]:5702 - bf92c3e3-83b4-4786-ab3d-cb0243a27d1f this
+	Member [127.0.0.1]:5713 - 09699b18-2752-430a-b3f7-44983a92c402 lite
+	Member [127.0.0.1]:5712 - 30396952-f7be-4c88-96b7-59d57b6eacac lite
+]
+
+[hz.idx-2.IO.thread-in-0] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Initialized new cluster connection between /127.0.0.1:5702 and /127.0.0.1:47073
+[hz.idx-2.generic-operation.thread-1] INFO com.hazelcast.internal.cluster.ClusterService - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] 
+
+Members {size:5, ver:5} [
+	Member [127.0.0.1]:5701 - e7f1177a-d1ae-4f96-bbee-d127fe792420
+	Member [127.0.0.1]:5702 - bf92c3e3-83b4-4786-ab3d-cb0243a27d1f this
+	Member [127.0.0.1]:5713 - 09699b18-2752-430a-b3f7-44983a92c402 lite
+	Member [127.0.0.1]:5712 - 30396952-f7be-4c88-96b7-59d57b6eacac lite
+	Member [127.0.0.1]:5711 - 6554e293-1a64-4893-83ba-09c32cbec433 lite
+]
+
+[hz.idx-2.generic-operation.thread-0] INFO com.hazelcast.client.impl.protocol.task.AuthenticationMessageTask - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Received auth from Connection[id=5, /127.0.0.1:5702->/127.0.0.1:35369, qualifier=null, endpoint=[127.0.0.1]:35369, remoteUuid=cb895274-a8b0-4439-94b8-ae3a73b0ac39, alive=true, connectionType=JVM, planeIndex=-1], successfully authenticated, clientUuid: cb895274-a8b0-4439-94b8-ae3a73b0ac39, client name: hz.client_1, client version: 5.5.0
+[hz.idx-2.IO.thread-in-2] WARN com.hazelcast.internal.server.tcp.TcpServerConnection - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Connection[id=3, /127.0.0.1:5702->/127.0.0.1:37361, qualifier=null, endpoint=[127.0.0.1]:5712, remoteUuid=30396952-f7be-4c88-96b7-59d57b6eacac, alive=false, connectionType=MEMBER, planeIndex=0] closed. Reason: Exception in Connection[id=3, /127.0.0.1:5702->/127.0.0.1:37361, qualifier=null, endpoint=[127.0.0.1]:5712, remoteUuid=30396952-f7be-4c88-96b7-59d57b6eacac, alive=true, connectionType=MEMBER, planeIndex=0], thread=hz.idx-2.IO.thread-in-2
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at com.hazelcast.internal.networking.nio.NioInboundPipeline.process(NioInboundPipeline.java:115)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKey(NioThread.java:383)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKeys(NioThread.java:368)
+	at com.hazelcast.internal.networking.nio.NioThread.selectLoop(NioThread.java:294)
+	at com.hazelcast.internal.networking.nio.NioThread.executeRun(NioThread.java:249)
+	at com.hazelcast.internal.util.executor.HazelcastManagedThread.run(HazelcastManagedThread.java:111)
+[hz.idx-2.cached.thread-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Connecting to /127.0.0.1:5712, timeout: 10000, bind-any: true
+[hz.idx-2.cached.thread-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Could not connect to: /127.0.0.1:5712. Reason: IOException[Connection refused (connect failed) to address /127.0.0.1:5712]
+[INDEXING] idx-2 indexed 1 books of shard 2 into the in-memory index
+[hz.idx-2.cached.thread-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Connecting to /127.0.0.1:5712, timeout: 10000, bind-any: true
+[hz.idx-2.cached.thread-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Could not connect to: /127.0.0.1:5712. Reason: IOException[Connection refused (connect failed) to address /127.0.0.1:5712]
+[hz.idx-2.cached.thread-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Connecting to /127.0.0.1:5712, timeout: 10000, bind-any: true
+[hz.idx-2.cached.thread-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Could not connect to: /127.0.0.1:5712. Reason: IOException[Connection refused (connect failed) to address /127.0.0.1:5712]
+[hz.idx-2.cached.thread-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Connecting to /127.0.0.1:5712, timeout: 10000, bind-any: true
+[hz.idx-2.cached.thread-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Could not connect to: /127.0.0.1:5712. Reason: IOException[Connection refused (connect failed) to address /127.0.0.1:5712]
+[hz.idx-2.cached.thread-2] WARN com.hazelcast.internal.server.tcp.TcpServerConnectionErrorHandler - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Removing connection to endpoint [127.0.0.1]:5712 Cause => java.io.IOException {Connection refused (connect failed) to address /127.0.0.1:5712}, Error-Count: 5
+[hz.idx-2.cached.thread-2] WARN com.hazelcast.internal.cluster.impl.MembershipManager - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Member [127.0.0.1]:5712 - 30396952-f7be-4c88-96b7-59d57b6eacac lite is suspected to be dead for reason: No connection
+[hz.idx-2.priority-generic-operation.thread-0] INFO com.hazelcast.internal.cluster.ClusterService - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] 
+
+Members {size:4, ver:6} [
+	Member [127.0.0.1]:5701 - e7f1177a-d1ae-4f96-bbee-d127fe792420
+	Member [127.0.0.1]:5702 - bf92c3e3-83b4-4786-ab3d-cb0243a27d1f this
+	Member [127.0.0.1]:5713 - 09699b18-2752-430a-b3f7-44983a92c402 lite
+	Member [127.0.0.1]:5711 - 6554e293-1a64-4893-83ba-09c32cbec433 lite
+]
+
+[hz.idx-2.cached.thread-2] INFO com.hazelcast.transaction.TransactionManagerService - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Committing/rolling-back live transactions of [127.0.0.1]:5712, UUID: 30396952-f7be-4c88-96b7-59d57b6eacac
+[INDEXING] idx-2 indexed 20 books of shard 3 into the in-memory index
+[hz.idx-2.priority-generic-operation.thread-0] INFO com.hazelcast.client.impl.protocol.task.AuthenticationMessageTask - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Received auth from Connection[id=6, /127.0.0.1:5702->/127.0.0.1:48877, qualifier=null, endpoint=[127.0.0.1]:48877, remoteUuid=dc59f6ce-2eb4-4861-928a-e5b2a1cbc682, alive=true, connectionType=JVM, planeIndex=-1], successfully authenticated, clientUuid: dc59f6ce-2eb4-4861-928a-e5b2a1cbc682, client name: hz.client_1, client version: 5.5.0
+[hz.idx-2.HealthMonitor] INFO com.hazelcast.internal.diagnostics.HealthMonitor - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] The HealthMonitor has detected a high load on the system. For more detailed information,
+enable Diagnostics by adding the property -Dhazelcast.diagnostics.enabled=true
+[hz.idx-2.HealthMonitor] INFO com.hazelcast.internal.diagnostics.HealthMonitor - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] processors=4, physical.memory.total=13.4G, physical.memory.free=10.0G, swap.space.total=0, swap.space.free=0, heap.memory.used=532.5M, heap.memory.free=122.1M, heap.memory.total=655.0M, heap.memory.max=1024.0M, heap.memory.used/total=81.30%, heap.memory.used/max=52.00%, minor.gc.count=34, minor.gc.time=973ms, major.gc.count=0, major.gc.time=0ms, unknown.gc.count=14, unknown.gc.time=93ms, load.process=0.00%, load.system=93.44%, load.systemAverage=3.94, thread.count=78, thread.peakCount=78, cluster.timeDiff=-1, event.q.size=0, executor.q.async.size=0, executor.q.client.size=0, executor.q.client.query.size=0, executor.q.client.blocking.size=0, executor.q.query.size=0, executor.q.scheduled.size=0, executor.q.io.size=0, executor.q.system.size=0, executor.q.operations.size=0, executor.q.priorityOperation.size=0, operations.completed.count=137749, executor.q.mapLoad.size=0, executor.q.mapLoadAllKeys.size=0, executor.q.cluster.size=0, executor.q.response.size=0, operations.running.count=0, operations.pending.invocations.percentage=0.00%, operations.pending.invocations.count=0, proxy.count=18, clientEndpoint.count=2, connection.active.count=5, client.connection.count=1, connection.count=5
+[INDEXING] idx-2 indexed 20 books of shard 2 into the in-memory index
+[hz.idx-2.partition-operation.thread-1] WARN com.hazelcast.collection.impl.queue.QueueContainer - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Poll backup reserve failed, itemId: 106 is not found
+[INDEXING] idx-2 indexed 16 books of shard 3 into the in-memory index
+[hz.idx-2.IO.thread-in-0] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Connection[id=6, /127.0.0.1:5702->/127.0.0.1:48877, qualifier=null, endpoint=[127.0.0.1]:48877, remoteUuid=dc59f6ce-2eb4-4861-928a-e5b2a1cbc682, alive=false, connectionType=JVM, planeIndex=-1] closed. Reason: Connection closed by the other side
+[hz.idx-2.event-3] INFO com.hazelcast.client.impl.ClientEndpointManager - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Destroying ClientEndpoint{connection=Connection[id=6, /127.0.0.1:5702->/127.0.0.1:48877, qualifier=null, endpoint=[127.0.0.1]:48877, remoteUuid=dc59f6ce-2eb4-4861-928a-e5b2a1cbc682, alive=false, connectionType=JVM, planeIndex=-1], clientUuid=dc59f6ce-2eb4-4861-928a-e5b2a1cbc682, clientName=hz.client_1, authenticated=true, clientVersion=5.5.0, creationTime=1796778500726, latest clientAttributes=lastStatisticsCollectionTime=1796778505978,enterprise=false,clientType=JVM,clientVersion=5.5.0,clusterConnectionTimestamp=1796778500720,clientAddress=127.0.0.1,clientName=hz.client_1,credentials.principal=null,os.committedVirtualMemorySize=0,os.freePhysicalMemorySize=10257018880,os.freeSwapSpaceSize=0,os.maxFileDescriptorCount=0,os.openFileDescriptorCount=0,os.processCpuTime=0,os.systemLoadAverage=4.5078125,os.totalPhysicalMemorySize=14338433024,os.totalSwapSpaceSize=0,runtime.availableProcessors=4,runtime.freeMemory=142474056,runtime.maxMemory=3586129920,runtime.totalMemory=182452224,runtime.uptime=6492,runtime.usedMemory=39978168, labels=[]}
+[INDEXING] idx-2 indexed 14 books of shard 2 into the in-memory index
+[INDEXING] idx-2 indexed 1 books of shard 3 into the in-memory index
+[INDEXING] idx-2 indexed 2 books of shard 2 into the in-memory index
+[hz.idx-2.partition-operation.thread-1] WARN com.hazelcast.collection.impl.queue.QueueContainer - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Poll backup reserve failed, itemId: 106 is not found
+[hz.idx-2.partition-operation.thread-1] WARN com.hazelcast.collection.impl.queue.QueueContainer - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] txnCommitPoll operation-> No txn item for itemId: 106
+[hz.idx-2.IO.thread-in-1] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Connection[id=5, /127.0.0.1:5702->/127.0.0.1:35369, qualifier=null, endpoint=[127.0.0.1]:35369, remoteUuid=cb895274-a8b0-4439-94b8-ae3a73b0ac39, alive=false, connectionType=JVM, planeIndex=-1] closed. Reason: Connection closed by the other side
+[hz.idx-2.event-5] INFO com.hazelcast.client.impl.ClientEndpointManager - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Destroying ClientEndpoint{connection=Connection[id=5, /127.0.0.1:5702->/127.0.0.1:35369, qualifier=null, endpoint=[127.0.0.1]:35369, remoteUuid=cb895274-a8b0-4439-94b8-ae3a73b0ac39, alive=false, connectionType=JVM, planeIndex=-1], clientUuid=cb895274-a8b0-4439-94b8-ae3a73b0ac39, clientName=hz.client_1, authenticated=true, clientVersion=5.5.0, creationTime=1796778489811, latest clientAttributes=lastStatisticsCollectionTime=1796778495038,enterprise=false,clientType=JVM,clientVersion=5.5.0,clusterConnectionTimestamp=1796778489788,clientAddress=127.0.0.1,clientName=hz.client_1,credentials.principal=null,os.committedVirtualMemorySize=0,os.freePhysicalMemorySize=11932614656,os.freeSwapSpaceSize=0,os.maxFileDescriptorCount=0,os.openFileDescriptorCount=0,os.processCpuTime=0,os.systemLoadAverage=2.8408203125,os.totalPhysicalMemorySize=14338433024,os.totalSwapSpaceSize=0,runtime.availableProcessors=4,runtime.freeMemory=10697768,runtime.maxMemory=3586129920,runtime.totalMemory=41943040,runtime.uptime=5857,runtime.usedMemory=31245272, labels=[]}
+[hz.idx-2.IO.thread-in-1] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Initialized new cluster connection between /127.0.0.1:5702 and /127.0.0.1:48841
+[hz.idx-2.generic-operation.thread-1] INFO com.hazelcast.internal.cluster.ClusterService - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] 
+
+Members {size:5, ver:7} [
+	Member [127.0.0.1]:5701 - e7f1177a-d1ae-4f96-bbee-d127fe792420
+	Member [127.0.0.1]:5702 - bf92c3e3-83b4-4786-ab3d-cb0243a27d1f this
+	Member [127.0.0.1]:5713 - 09699b18-2752-430a-b3f7-44983a92c402 lite
+	Member [127.0.0.1]:5711 - 6554e293-1a64-4893-83ba-09c32cbec433 lite
+	Member [127.0.0.1]:5712 - b34467f0-ca65-4e93-a2fe-8603ac0dab24 lite
+]
+
+[hz.idx-2.HealthMonitor] INFO com.hazelcast.internal.diagnostics.HealthMonitor - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] processors=4, physical.memory.total=13.4G, physical.memory.free=9.7G, swap.space.total=0, swap.space.free=0, heap.memory.used=863.2M, heap.memory.free=160.7M, heap.memory.total=1024.0M, heap.memory.max=1024.0M, heap.memory.used/total=84.29%, heap.memory.used/max=84.29%, minor.gc.count=55, minor.gc.time=1966ms, major.gc.count=0, major.gc.time=0ms, unknown.gc.count=26, unknown.gc.time=174ms, load.process=0.00%, load.system=29.11%, load.systemAverage=3.85, thread.count=79, thread.peakCount=79, cluster.timeDiff=0, event.q.size=0, executor.q.async.size=0, executor.q.client.size=0, executor.q.client.query.size=0, executor.q.client.blocking.size=0, executor.q.query.size=0, executor.q.scheduled.size=0, executor.q.io.size=0, executor.q.system.size=0, executor.q.operations.size=0, executor.q.priorityOperation.size=0, operations.completed.count=284717, executor.q.mapLoad.size=0, executor.q.mapLoadAllKeys.size=0, executor.q.cluster.size=0, executor.q.response.size=0, operations.running.count=0, operations.pending.invocations.percentage=0.00%, operations.pending.invocations.count=1, proxy.count=18, clientEndpoint.count=0, connection.active.count=4, client.connection.count=0, connection.count=4
+[hz.idx-2.HealthMonitor] INFO com.hazelcast.internal.diagnostics.HealthMonitor - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] processors=4, physical.memory.total=13.4G, physical.memory.free=9.7G, swap.space.total=0, swap.space.free=0, heap.memory.used=878.6M, heap.memory.free=145.2M, heap.memory.total=1024.0M, heap.memory.max=1024.0M, heap.memory.used/total=85.80%, heap.memory.used/max=85.80%, minor.gc.count=55, minor.gc.time=1966ms, major.gc.count=0, major.gc.time=0ms, unknown.gc.count=26, unknown.gc.time=174ms, load.process=0.00%, load.system=3.64%, load.systemAverage=2.75, thread.count=79, thread.peakCount=79, cluster.timeDiff=-1, event.q.size=0, executor.q.async.size=0, executor.q.client.size=0, executor.q.client.query.size=0, executor.q.client.blocking.size=0, executor.q.query.size=0, executor.q.scheduled.size=0, executor.q.io.size=0, executor.q.system.size=0, executor.q.operations.size=0, executor.q.priorityOperation.size=0, operations.completed.count=313150, executor.q.mapLoad.size=0, executor.q.mapLoadAllKeys.size=0, executor.q.cluster.size=0, executor.q.response.size=0, operations.running.count=0, operations.pending.invocations.percentage=0.00%, operations.pending.invocations.count=1, proxy.count=18, clientEndpoint.count=0, connection.active.count=4, client.connection.count=0, connection.count=4
+[hz.idx-2.priority-generic-operation.thread-0] INFO com.hazelcast.client.impl.protocol.task.AuthenticationMessageTask - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Received auth from Connection[id=8, /127.0.0.1:5702->/127.0.0.1:46559, qualifier=null, endpoint=[127.0.0.1]:46559, remoteUuid=33440769-4f3b-4e13-981a-ac1bb76d545b, alive=true, connectionType=JVM, planeIndex=-1], successfully authenticated, clientUuid: 33440769-4f3b-4e13-981a-ac1bb76d545b, client name: hz.client_1, client version: 5.5.0
+[hz.idx-2.IO.thread-in-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Connection[id=8, /127.0.0.1:5702->/127.0.0.1:46559, qualifier=null, endpoint=[127.0.0.1]:46559, remoteUuid=33440769-4f3b-4e13-981a-ac1bb76d545b, alive=false, connectionType=JVM, planeIndex=-1] closed. Reason: Connection closed by the other side
+[hz.idx-2.event-5] INFO com.hazelcast.client.impl.ClientEndpointManager - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Destroying ClientEndpoint{connection=Connection[id=8, /127.0.0.1:5702->/127.0.0.1:46559, qualifier=null, endpoint=[127.0.0.1]:46559, remoteUuid=33440769-4f3b-4e13-981a-ac1bb76d545b, alive=false, connectionType=JVM, planeIndex=-1], clientUuid=33440769-4f3b-4e13-981a-ac1bb76d545b, clientName=hz.client_1, authenticated=true, clientVersion=5.5.0, creationTime=1796778543865, latest clientAttributes=null, labels=[]}
+[hz.ShutdownThread] INFO com.hazelcast.instance.impl.Node - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Running shutdown hook... Current node state: ACTIVE
+[hz.ShutdownThread] INFO com.hazelcast.core.LifecycleService - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] [127.0.0.1]:5702 is SHUTTING_DOWN
+[hz.ShutdownThread] WARN com.hazelcast.instance.impl.Node - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Terminating forcefully...
+[hz.ShutdownThread] INFO com.hazelcast.instance.impl.Node - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Shutting down connection manager...
+[hz.ShutdownThread] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Connection[id=1, /127.0.0.1:45551->/127.0.0.1:5701, qualifier=null, endpoint=[127.0.0.1]:5701, remoteUuid=e7f1177a-d1ae-4f96-bbee-d127fe792420, alive=false, connectionType=MEMBER, planeIndex=0] closed. Reason: TcpServer is stopping
+[hz.ShutdownThread] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Connection[id=7, /127.0.0.1:5702->/127.0.0.1:48841, qualifier=null, endpoint=[127.0.0.1]:5712, remoteUuid=b34467f0-ca65-4e93-a2fe-8603ac0dab24, alive=false, connectionType=MEMBER, planeIndex=0] closed. Reason: TcpServer is stopping
+[hz.ShutdownThread] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Connection[id=4, /127.0.0.1:5702->/127.0.0.1:47073, qualifier=null, endpoint=[127.0.0.1]:5711, remoteUuid=6554e293-1a64-4893-83ba-09c32cbec433, alive=false, connectionType=MEMBER, planeIndex=0] closed. Reason: TcpServer is stopping
+[hz.ShutdownThread] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Connection[id=2, /127.0.0.1:5702->/127.0.0.1:51111, qualifier=null, endpoint=[127.0.0.1]:5713, remoteUuid=09699b18-2752-430a-b3f7-44983a92c402, alive=false, connectionType=MEMBER, planeIndex=0] closed. Reason: TcpServer is stopping
+[hz.ShutdownThread] INFO com.hazelcast.instance.impl.Node - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Shutting down node engine...
+[INDEXING] work loop error: com.hazelcast.core.HazelcastInstanceNotActiveException: Hazelcast instance is not active!
+[hz.ShutdownThread] INFO com.hazelcast.instance.impl.NodeExtension - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Destroying node NodeExtension.
+[hz.ShutdownThread] INFO com.hazelcast.instance.impl.Node - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] Hazelcast Shutdown is completed in 3202 ms.
+[hz.ShutdownThread] INFO com.hazelcast.core.LifecycleService - [127.0.0.1]:5702 [zcj-reh-ING-B-20261209-010755] [5.5.0] [127.0.0.1]:5702 is SHUTDOWN
