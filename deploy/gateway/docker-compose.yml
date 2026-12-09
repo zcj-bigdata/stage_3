@@ -1,0 +1,31 @@
+# Gateway of the search API (supporting infrastructure, not an application worker):
+#   consul   service discovery: search replicas register here and Consul runs their
+#            readiness check (GET /ready) every second
+#   gateway  Nginx + consul-template: the upstream of the public search API is rendered
+#            from the replicas whose check passes, and Nginx is reloaded on every change
+#
+# On the gateway computer of the lab:
+#   docker compose -f deploy/gateway/docker-compose.yml up -d --build
+#   public API:   http://<gateway>:8080/api/search?q=darcy
+#   routing pool: http://<gateway>:8081/routing      (operations, not public)
+#   Consul UI:    http://<gateway>:8500/ui
+services:
+  consul:
+    image: hashicorp/consul:1.20.1
+    command: >
+      agent -server -bootstrap-expect=1 -ui -client=0.0.0.0
+      -node=gateway -data-dir=/consul/data -log-level=info
+    ports:
+      - "8500:8500"
+    restart: unless-stopped
+
+  gateway:
+    build: .
+    depends_on:
+      - consul
+    ports:
+      - "8080:8080"   # public search API
+      - "8081:8081"   # operations: routing membership, nginx status
+    volumes:
+      - ./logs:/var/log/gateway   # access log (request id -> backend) and routing history
+    restart: unless-stopped

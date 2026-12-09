@@ -1,0 +1,6 @@
+== 18:39:55.610 start search-1
+== 18:40:03.296 search-1 routed, index published (40 books)
+== 18:40:13.372 start search-2 (new instance)
+== 18:40:33.450 kill -9 search-2 (pid 46)
+== 18:40:48.819 restart search-2 (recovered instance, same id)
+== 18:41:14.372 end of load

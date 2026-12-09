@@ -1,0 +1,2 @@
+run_id,design,gateway,rate,duration_s,sent,ok,http_errors,timeouts,conn_errors,ok_per_s,mean_ms,p50_ms,p95_ms,p99_ms,max_ms,longest_gap_ms,replicas,inconsistent_queries,unexpected_answers,per_replica
+gw-B-20261208-183939,B,http://127.0.0.1:8080,20.00,70,1400,1400,0,0,0,20.00,11.13,9.55,14.86,25.37,336.44,67,2,0,-1,"{search-1=997, search-2=403}"

@@ -6,6 +6,7 @@ import com.zcj.common.Http;
 import io.javalin.Javalin;
 
 import java.sql.Connection;
+import java.util.function.Consumer;
 
 /**
  * Search Service: keyword search over the inverted index with optional
@@ -16,7 +17,13 @@ import java.sql.Connection;
  *   GET /books/{book_id}
  *   GET /search/filters
  *
+ * Internal:
+ *   GET /status     liveness (the process is running)
+ *   GET /ready      readiness (it can serve the published index state): 200 or 503
+ *
  * Configuration (environment variables):
+ *   SEARCH_DESIGN   unset or "local": Stage 2 single datamart; "A" or "B": Stage 3 cluster
+ *                   replica (see {@link com.zcj.search.cluster.SearchClusterSettings})
  *   PORT            default 7003
  *   DB_PATH         default datamarts/search.db
  *   SEARCH_THREADS  maximum number of request threads (default 200, Javalin's default)
@@ -27,6 +34,11 @@ import java.sql.Connection;
 public class App {
 
     public static void main(String[] args) throws Exception {
+        String design = Config.get("SEARCH_DESIGN", "local").trim();
+        if (!design.isEmpty() && !design.equalsIgnoreCase("local")) {
+            com.zcj.search.cluster.SearchClusterApp.main(args);
+            return;
+        }
         start(Config.port(Config.SEARCH_PORT), Config.dbPath(), Config.getInt("SEARCH_THREADS", 200),
                 Boolean.parseBoolean(Config.get("SEARCH_REUSE_CONNECTIONS", "true")));
     }
@@ -40,8 +52,17 @@ public class App {
         try (Connection conn = Database.open(dbPath)) {
             Database.createSchema(conn);
         }
-
         SearchController controller = new SearchController(new SearchRepository(dbPath, reuseConnections));
+        return start(port, controller, maxThreads, app -> {
+        });
+    }
+
+    /**
+     * Starts the HTTP server of a search replica with any backend. {@code extraRoutes}
+     * registers the internal endpoints of a particular design.
+     */
+    public static Javalin start(int port, SearchController controller, int maxThreads,
+                                Consumer<Javalin> extraRoutes) {
         String corsOrigin = Config.get("CORS_ORIGIN", "*");
 
         Javalin app = Http.create("search-service", config -> {
@@ -58,6 +79,8 @@ public class App {
         app.get("/search", controller::search);
         app.get("/search/filters", controller::filters);
         app.get("/books/{book_id}", controller::book);
+        app.get("/ready", controller::ready);
+        extraRoutes.accept(app);
 
         return app.start(port);
     }

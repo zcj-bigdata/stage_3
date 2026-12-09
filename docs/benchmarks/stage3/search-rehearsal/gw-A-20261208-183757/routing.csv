@@ -1,0 +1,11 @@
+run_id,at,source,instance,from,to,propagation_ms
+gw-A-20261208-183757,2026-12-08T18:38:17.557Z,consul,search-1,absent,critical,
+gw-A-20261208-183757,2026-12-08T18:38:18.024Z,consul,search-1,critical,passing,
+gw-A-20261208-183757,2026-12-08T18:38:18.024Z,gateway,search-1,not_routed,routed,0
+gw-A-20261208-183757,2026-12-08T18:38:31.964Z,consul,search-2,absent,critical,
+gw-A-20261208-183757,2026-12-08T18:38:33.447Z,consul,search-2,critical,passing,
+gw-A-20261208-183757,2026-12-08T18:38:33.447Z,gateway,search-2,not_routed,routed,0
+gw-A-20261208-183757,2026-12-08T18:38:50.549Z,consul,search-2,passing,critical,
+gw-A-20261208-183757,2026-12-08T18:38:50.549Z,gateway,search-2,routed,not_routed,0
+gw-A-20261208-183757,2026-12-08T18:39:08.244Z,consul,search-2,critical,passing,
+gw-A-20261208-183757,2026-12-08T18:39:08.244Z,gateway,search-2,not_routed,routed,0

@@ -1,0 +1,1385 @@
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 50, counting = positions, query = darcy)
+
+# Run progress: 0.00% complete, ETA 00:12:00
+# Fork: 1 of 2
+# Warmup Iteration   1: 0.453 ms/op
+# Warmup Iteration   2: 0.425 ms/op
+# Warmup Iteration   3: 0.368 ms/op
+# Warmup Iteration   4: 0.416 ms/op
+# Warmup Iteration   5: 0.360 ms/op
+Iteration   1: 0.481 ms/op
+Iteration   2: 0.385 ms/op
+Iteration   3: 0.440 ms/op
+Iteration   4: 0.408 ms/op
+Iteration   5: 0.392 ms/op
+Iteration   6: 0.401 ms/op
+Iteration   7: 0.404 ms/op
+Iteration   8: 0.397 ms/op
+Iteration   9: 0.422 ms/op
+Iteration  10: 0.486 ms/op
+
+# Run progress: 2.08% complete, ETA 00:15:33
+# Fork: 2 of 2
+# Warmup Iteration   1: 0.507 ms/op
+# Warmup Iteration   2: 0.339 ms/op
+# Warmup Iteration   3: 0.470 ms/op
+# Warmup Iteration   4: 0.375 ms/op
+# Warmup Iteration   5: 0.369 ms/op
+Iteration   1: 0.415 ms/op
+Iteration   2: 0.383 ms/op
+Iteration   3: 0.410 ms/op
+Iteration   4: 0.458 ms/op
+Iteration   5: 0.416 ms/op
+Iteration   6: 0.411 ms/op
+Iteration   7: 0.415 ms/op
+Iteration   8: 0.418 ms/op
+Iteration   9: 0.379 ms/op
+Iteration  10: 0.392 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  0.416 ±(99.9%) 0.026 ms/op [Average]
+  (min, avg, max) = (0.379, 0.416, 0.486), stdev = 0.030
+  CI (99.9%): [0.390, 0.442] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 50, counting = positions, query = the)
+
+# Run progress: 4.17% complete, ETA 00:13:44
+# Fork: 1 of 2
+# Warmup Iteration   1: 22.040 ms/op
+# Warmup Iteration   2: 18.679 ms/op
+# Warmup Iteration   3: 14.810 ms/op
+# Warmup Iteration   4: 14.723 ms/op
+# Warmup Iteration   5: 17.690 ms/op
+Iteration   1: 18.497 ms/op
+Iteration   2: 18.289 ms/op
+Iteration   3: 16.064 ms/op
+Iteration   4: 16.756 ms/op
+Iteration   5: 14.692 ms/op
+Iteration   6: 14.945 ms/op
+Iteration   7: 15.414 ms/op
+Iteration   8: 14.825 ms/op
+Iteration   9: 16.184 ms/op
+Iteration  10: 17.873 ms/op
+
+# Run progress: 6.25% complete, ETA 00:13:00
+# Fork: 2 of 2
+# Warmup Iteration   1: 19.364 ms/op
+# Warmup Iteration   2: 16.018 ms/op
+# Warmup Iteration   3: 15.531 ms/op
+# Warmup Iteration   4: 15.232 ms/op
+# Warmup Iteration   5: 16.288 ms/op
+Iteration   1: 14.516 ms/op
+Iteration   2: 14.460 ms/op
+Iteration   3: 14.430 ms/op
+Iteration   4: 16.800 ms/op
+Iteration   5: 13.989 ms/op
+Iteration   6: 14.480 ms/op
+Iteration   7: 14.056 ms/op
+Iteration   8: 17.027 ms/op
+Iteration   9: 15.138 ms/op
+Iteration  10: 15.060 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  15.675 ±(99.9%) 1.236 ms/op [Average]
+  (min, avg, max) = (13.989, 15.675, 18.497), stdev = 1.424
+  CI (99.9%): [14.438, 16.911] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 50, counting = positions, query = it was the best of times)
+
+# Run progress: 8.33% complete, ETA 00:12:29
+# Fork: 1 of 2
+# Warmup Iteration   1: 60.551 ms/op
+# Warmup Iteration   2: 58.115 ms/op
+# Warmup Iteration   3: 128.658 ms/op
+# Warmup Iteration   4: 149.247 ms/op
+# Warmup Iteration   5: 139.396 ms/op
+Iteration   1: 142.832 ms/op
+Iteration   2: 140.727 ms/op
+Iteration   3: 134.492 ms/op
+Iteration   4: 138.766 ms/op
+Iteration   5: 144.390 ms/op
+Iteration   6: 135.127 ms/op
+Iteration   7: 137.119 ms/op
+Iteration   8: 138.229 ms/op
+Iteration   9: 129.775 ms/op
+Iteration  10: 133.056 ms/op
+
+# Run progress: 10.42% complete, ETA 00:12:13
+# Fork: 2 of 2
+# Warmup Iteration   1: 58.872 ms/op
+# Warmup Iteration   2: 56.880 ms/op
+# Warmup Iteration   3: 142.522 ms/op
+# Warmup Iteration   4: 130.972 ms/op
+# Warmup Iteration   5: 142.551 ms/op
+Iteration   1: 145.045 ms/op
+Iteration   2: 142.322 ms/op
+Iteration   3: 139.503 ms/op
+Iteration   4: 138.563 ms/op
+Iteration   5: 146.400 ms/op
+Iteration   6: 148.631 ms/op
+Iteration   7: 143.695 ms/op
+Iteration   8: 137.696 ms/op
+Iteration   9: 143.128 ms/op
+Iteration  10: 148.254 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  140.387 ±(99.9%) 4.410 ms/op [Average]
+  (min, avg, max) = (129.775, 140.387, 148.631), stdev = 5.079
+  CI (99.9%): [135.977, 144.798] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 50, counting = frequency, query = darcy)
+
+# Run progress: 12.50% complete, ETA 00:11:57
+# Fork: 1 of 2
+# Warmup Iteration   1: 0.177 ms/op
+# Warmup Iteration   2: 0.168 ms/op
+# Warmup Iteration   3: 0.320 ms/op
+# Warmup Iteration   4: 0.458 ms/op
+# Warmup Iteration   5: 0.435 ms/op
+Iteration   1: 0.441 ms/op
+Iteration   2: 0.450 ms/op
+Iteration   3: 0.439 ms/op
+Iteration   4: 0.444 ms/op
+Iteration   5: 0.423 ms/op
+Iteration   6: 0.456 ms/op
+Iteration   7: 0.447 ms/op
+Iteration   8: 0.446 ms/op
+Iteration   9: 0.455 ms/op
+Iteration  10: 0.455 ms/op
+
+# Run progress: 14.58% complete, ETA 00:11:34
+# Fork: 2 of 2
+# Warmup Iteration   1: 0.207 ms/op
+# Warmup Iteration   2: 0.165 ms/op
+# Warmup Iteration   3: 0.376 ms/op
+# Warmup Iteration   4: 0.442 ms/op
+# Warmup Iteration   5: 0.452 ms/op
+Iteration   1: 0.448 ms/op
+Iteration   2: 0.435 ms/op
+Iteration   3: 0.456 ms/op
+Iteration   4: 0.440 ms/op
+Iteration   5: 0.409 ms/op
+Iteration   6: 0.213 ms/op
+Iteration   7: 0.244 ms/op
+Iteration   8: 0.267 ms/op
+Iteration   9: 0.185 ms/op
+Iteration  10: 0.196 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  0.387 ±(99.9%) 0.087 ms/op [Average]
+  (min, avg, max) = (0.185, 0.387, 0.456), stdev = 0.100
+  CI (99.9%): [0.300, 0.475] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 50, counting = frequency, query = the)
+
+# Run progress: 16.67% complete, ETA 00:11:13
+# Fork: 1 of 2
+# Warmup Iteration   1: 3.068 ms/op
+# Warmup Iteration   2: 3.355 ms/op
+# Warmup Iteration   3: 3.541 ms/op
+# Warmup Iteration   4: 3.245 ms/op
+# Warmup Iteration   5: 5.395 ms/op
+Iteration   1: 6.151 ms/op
+Iteration   2: 7.143 ms/op
+Iteration   3: 8.269 ms/op
+Iteration   4: 7.532 ms/op
+Iteration   5: 7.647 ms/op
+Iteration   6: 7.574 ms/op
+Iteration   7: 9.258 ms/op
+Iteration   8: 8.307 ms/op
+Iteration   9: 8.384 ms/op
+Iteration  10: 9.834 ms/op
+
+# Run progress: 18.75% complete, ETA 00:10:53
+# Fork: 2 of 2
+# Warmup Iteration   1: 7.472 ms/op
+# Warmup Iteration   2: 8.932 ms/op
+# Warmup Iteration   3: 7.974 ms/op
+# Warmup Iteration   4: 8.533 ms/op
+# Warmup Iteration   5: 8.718 ms/op
+Iteration   1: 8.732 ms/op
+Iteration   2: 8.505 ms/op
+Iteration   3: 8.790 ms/op
+Iteration   4: 8.005 ms/op
+Iteration   5: 8.201 ms/op
+Iteration   6: 7.712 ms/op
+Iteration   7: 7.154 ms/op
+Iteration   8: 7.782 ms/op
+Iteration   9: 8.222 ms/op
+Iteration  10: 8.256 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  8.073 ±(99.9%) 0.697 ms/op [Average]
+  (min, avg, max) = (6.151, 8.073, 9.834), stdev = 0.803
+  CI (99.9%): [7.376, 8.770] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 50, counting = frequency, query = it was the best of times)
+
+# Run progress: 20.83% complete, ETA 00:10:41
+# Fork: 1 of 2
+# Warmup Iteration   1: 334.203 ms/op
+# Warmup Iteration   2: 30.626 ms/op
+# Warmup Iteration   3: 20.284 ms/op
+# Warmup Iteration   4: 18.111 ms/op
+# Warmup Iteration   5: 18.773 ms/op
+Iteration   1: 19.518 ms/op
+Iteration   2: 43.906 ms/op
+Iteration   3: 20.998 ms/op
+Iteration   4: 21.150 ms/op
+Iteration   5: 19.374 ms/op
+Iteration   6: 17.531 ms/op
+Iteration   7: 17.855 ms/op
+Iteration   8: 19.501 ms/op
+Iteration   9: 19.226 ms/op
+Iteration  10: 19.071 ms/op
+
+# Run progress: 22.92% complete, ETA 00:10:29
+# Fork: 2 of 2
+# Warmup Iteration   1: 9.081 ms/op
+# Warmup Iteration   2: 8.590 ms/op
+# Warmup Iteration   3: 19.272 ms/op
+# Warmup Iteration   4: 20.019 ms/op
+# Warmup Iteration   5: 18.760 ms/op
+Iteration   1: 20.062 ms/op
+Iteration   2: 20.017 ms/op
+Iteration   3: 21.188 ms/op
+Iteration   4: 23.885 ms/op
+Iteration   5: 21.484 ms/op
+Iteration   6: 22.160 ms/op
+Iteration   7: 20.385 ms/op
+Iteration   8: 20.889 ms/op
+Iteration   9: 19.341 ms/op
+Iteration  10: 19.526 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  21.353 ±(99.9%) 4.778 ms/op [Average]
+  (min, avg, max) = (17.531, 21.353, 43.906), stdev = 5.502
+  CI (99.9%): [16.575, 26.131] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 100, counting = positions, query = darcy)
+
+# Run progress: 25.00% complete, ETA 00:10:10
+# Fork: 1 of 2
+# Warmup Iteration   1: 0.849 ms/op
+# Warmup Iteration   2: 0.780 ms/op
+# Warmup Iteration   3: 0.729 ms/op
+# Warmup Iteration   4: 0.797 ms/op
+# Warmup Iteration   5: 0.737 ms/op
+Iteration   1: 0.711 ms/op
+Iteration   2: 0.741 ms/op
+Iteration   3: 0.768 ms/op
+Iteration   4: 0.783 ms/op
+Iteration   5: 0.759 ms/op
+Iteration   6: 0.773 ms/op
+Iteration   7: 0.802 ms/op
+Iteration   8: 0.777 ms/op
+Iteration   9: 0.773 ms/op
+Iteration  10: 0.762 ms/op
+
+# Run progress: 27.08% complete, ETA 00:10:26
+# Fork: 2 of 2
+# Warmup Iteration   1: 0.786 ms/op
+# Warmup Iteration   2: 0.699 ms/op
+# Warmup Iteration   3: 0.719 ms/op
+# Warmup Iteration   4: 0.759 ms/op
+# Warmup Iteration   5: 0.778 ms/op
+Iteration   1: 0.768 ms/op
+Iteration   2: 0.753 ms/op
+Iteration   3: 0.652 ms/op
+Iteration   4: 0.668 ms/op
+Iteration   5: 0.670 ms/op
+Iteration   6: 0.726 ms/op
+Iteration   7: 0.626 ms/op
+Iteration   8: 0.780 ms/op
+Iteration   9: 0.709 ms/op
+Iteration  10: 0.693 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  0.735 ±(99.9%) 0.044 ms/op [Average]
+  (min, avg, max) = (0.626, 0.735, 0.802), stdev = 0.050
+  CI (99.9%): [0.691, 0.778] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 100, counting = positions, query = the)
+
+# Run progress: 29.17% complete, ETA 00:10:04
+# Fork: 1 of 2
+# Warmup Iteration   1: 53.134 ms/op
+# Warmup Iteration   2: 54.670 ms/op
+# Warmup Iteration   3: 51.934 ms/op
+# Warmup Iteration   4: 48.430 ms/op
+# Warmup Iteration   5: 48.093 ms/op
+Iteration   1: 50.320 ms/op
+Iteration   2: 51.858 ms/op
+Iteration   3: 57.026 ms/op
+Iteration   4: 48.213 ms/op
+Iteration   5: 47.927 ms/op
+Iteration   6: 54.639 ms/op
+Iteration   7: 46.823 ms/op
+Iteration   8: 57.248 ms/op
+Iteration   9: 54.343 ms/op
+Iteration  10: 54.908 ms/op
+
+# Run progress: 31.25% complete, ETA 00:09:43
+# Fork: 2 of 2
+# Warmup Iteration   1: 57.481 ms/op
+# Warmup Iteration   2: 53.016 ms/op
+# Warmup Iteration   3: 44.094 ms/op
+# Warmup Iteration   4: 49.311 ms/op
+# Warmup Iteration   5: 48.377 ms/op
+Iteration   1: 47.218 ms/op
+Iteration   2: 47.323 ms/op
+Iteration   3: 49.382 ms/op
+Iteration   4: 48.434 ms/op
+Iteration   5: 45.516 ms/op
+Iteration   6: 49.323 ms/op
+Iteration   7: 47.162 ms/op
+Iteration   8: 47.785 ms/op
+Iteration   9: 43.825 ms/op
+Iteration  10: 44.919 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  49.710 ±(99.9%) 3.456 ms/op [Average]
+  (min, avg, max) = (43.825, 49.710, 57.248), stdev = 3.980
+  CI (99.9%): [46.253, 53.166] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 100, counting = positions, query = it was the best of times)
+
+# Run progress: 33.33% complete, ETA 00:09:22
+# Fork: 1 of 2
+# Warmup Iteration   1: 100.303 ms/op
+# Warmup Iteration   2: 110.210 ms/op
+# Warmup Iteration   3: 114.868 ms/op
+# Warmup Iteration   4: 95.451 ms/op
+# Warmup Iteration   5: 108.388 ms/op
+Iteration   1: 111.204 ms/op
+Iteration   2: 121.314 ms/op
+Iteration   3: 104.908 ms/op
+Iteration   4: 108.990 ms/op
+Iteration   5: 128.206 ms/op
+Iteration   6: 113.093 ms/op
+Iteration   7: 106.356 ms/op
+Iteration   8: 105.935 ms/op
+Iteration   9: 102.390 ms/op
+Iteration  10: 92.546 ms/op
+
+# Run progress: 35.42% complete, ETA 00:09:03
+# Fork: 2 of 2
+# Warmup Iteration   1: 108.558 ms/op
+# Warmup Iteration   2: 123.432 ms/op
+# Warmup Iteration   3: 100.689 ms/op
+# Warmup Iteration   4: 116.481 ms/op
+# Warmup Iteration   5: 101.574 ms/op
+Iteration   1: 104.699 ms/op
+Iteration   2: 113.167 ms/op
+Iteration   3: 106.270 ms/op
+Iteration   4: 114.332 ms/op
+Iteration   5: 92.827 ms/op
+Iteration   6: 115.560 ms/op
+Iteration   7: 110.169 ms/op
+Iteration   8: 105.230 ms/op
+Iteration   9: 96.421 ms/op
+Iteration  10: 91.340 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  107.248 ±(99.9%) 8.190 ms/op [Average]
+  (min, avg, max) = (91.340, 107.248, 128.206), stdev = 9.432
+  CI (99.9%): [99.058, 115.438] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 100, counting = frequency, query = darcy)
+
+# Run progress: 37.50% complete, ETA 00:08:45
+# Fork: 1 of 2
+# Warmup Iteration   1: 0.333 ms/op
+# Warmup Iteration   2: 0.292 ms/op
+# Warmup Iteration   3: 0.282 ms/op
+# Warmup Iteration   4: 0.256 ms/op
+# Warmup Iteration   5: 0.275 ms/op
+Iteration   1: 0.263 ms/op
+Iteration   2: 0.271 ms/op
+Iteration   3: 0.252 ms/op
+Iteration   4: 0.271 ms/op
+Iteration   5: 0.304 ms/op
+Iteration   6: 0.299 ms/op
+Iteration   7: 0.323 ms/op
+Iteration   8: 0.275 ms/op
+Iteration   9: 0.277 ms/op
+Iteration  10: 0.359 ms/op
+
+# Run progress: 39.58% complete, ETA 00:08:25
+# Fork: 2 of 2
+# Warmup Iteration   1: 0.361 ms/op
+# Warmup Iteration   2: 0.317 ms/op
+# Warmup Iteration   3: 0.349 ms/op
+# Warmup Iteration   4: 0.324 ms/op
+# Warmup Iteration   5: 0.301 ms/op
+Iteration   1: 0.275 ms/op
+Iteration   2: 0.296 ms/op
+Iteration   3: 0.290 ms/op
+Iteration   4: 0.303 ms/op
+Iteration   5: 0.302 ms/op
+Iteration   6: 0.293 ms/op
+Iteration   7: 0.273 ms/op
+Iteration   8: 0.282 ms/op
+Iteration   9: 0.287 ms/op
+Iteration  10: 0.310 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  0.290 ±(99.9%) 0.021 ms/op [Average]
+  (min, avg, max) = (0.252, 0.290, 0.359), stdev = 0.024
+  CI (99.9%): [0.270, 0.311] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 100, counting = frequency, query = the)
+
+# Run progress: 41.67% complete, ETA 00:08:06
+# Fork: 1 of 2
+# Warmup Iteration   1: 6.862 ms/op
+# Warmup Iteration   2: 6.180 ms/op
+# Warmup Iteration   3: 5.838 ms/op
+# Warmup Iteration   4: 5.935 ms/op
+# Warmup Iteration   5: 6.013 ms/op
+Iteration   1: 5.968 ms/op
+Iteration   2: 6.046 ms/op
+Iteration   3: 5.777 ms/op
+Iteration   4: 6.304 ms/op
+Iteration   5: 5.771 ms/op
+Iteration   6: 6.579 ms/op
+Iteration   7: 5.945 ms/op
+Iteration   8: 5.773 ms/op
+Iteration   9: 6.561 ms/op
+Iteration  10: 7.121 ms/op
+
+# Run progress: 43.75% complete, ETA 00:07:47
+# Fork: 2 of 2
+# Warmup Iteration   1: 7.047 ms/op
+# Warmup Iteration   2: 7.327 ms/op
+# Warmup Iteration   3: 7.113 ms/op
+# Warmup Iteration   4: 6.162 ms/op
+# Warmup Iteration   5: 7.613 ms/op
+Iteration   1: 7.170 ms/op
+Iteration   2: 6.526 ms/op
+Iteration   3: 6.722 ms/op
+Iteration   4: 6.178 ms/op
+Iteration   5: 5.977 ms/op
+Iteration   6: 5.831 ms/op
+Iteration   7: 6.129 ms/op
+Iteration   8: 6.095 ms/op
+Iteration   9: 5.775 ms/op
+Iteration  10: 6.262 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  6.225 ±(99.9%) 0.373 ms/op [Average]
+  (min, avg, max) = (5.771, 6.225, 7.170), stdev = 0.430
+  CI (99.9%): [5.852, 6.599] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 100, counting = frequency, query = it was the best of times)
+
+# Run progress: 45.83% complete, ETA 00:07:28
+# Fork: 1 of 2
+# Warmup Iteration   1: 19.967 ms/op
+# Warmup Iteration   2: 18.756 ms/op
+# Warmup Iteration   3: 18.889 ms/op
+# Warmup Iteration   4: 19.695 ms/op
+# Warmup Iteration   5: 19.981 ms/op
+Iteration   1: 20.372 ms/op
+Iteration   2: 20.586 ms/op
+Iteration   3: 20.094 ms/op
+Iteration   4: 17.752 ms/op
+Iteration   5: 17.246 ms/op
+Iteration   6: 18.365 ms/op
+Iteration   7: 17.049 ms/op
+Iteration   8: 17.516 ms/op
+Iteration   9: 17.474 ms/op
+Iteration  10: 17.326 ms/op
+
+# Run progress: 47.92% complete, ETA 00:07:09
+# Fork: 2 of 2
+# Warmup Iteration   1: 20.799 ms/op
+# Warmup Iteration   2: 18.913 ms/op
+# Warmup Iteration   3: 18.848 ms/op
+# Warmup Iteration   4: 19.609 ms/op
+# Warmup Iteration   5: 18.530 ms/op
+Iteration   1: 18.718 ms/op
+Iteration   2: 18.400 ms/op
+Iteration   3: 18.126 ms/op
+Iteration   4: 17.769 ms/op
+Iteration   5: 17.921 ms/op
+Iteration   6: 18.723 ms/op
+Iteration   7: 18.732 ms/op
+Iteration   8: 20.132 ms/op
+Iteration   9: 19.063 ms/op
+Iteration  10: 20.050 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  18.571 ±(99.9%) 0.986 ms/op [Average]
+  (min, avg, max) = (17.049, 18.571, 20.586), stdev = 1.136
+  CI (99.9%): [17.585, 19.557] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 200, counting = positions, query = darcy)
+
+# Run progress: 50.00% complete, ETA 00:06:51
+# Fork: 1 of 2
+# Warmup Iteration   1: 1.862 ms/op
+# Warmup Iteration   2: 1.590 ms/op
+# Warmup Iteration   3: 1.346 ms/op
+# Warmup Iteration   4: 1.304 ms/op
+# Warmup Iteration   5: 1.297 ms/op
+Iteration   1: 1.314 ms/op
+Iteration   2: 1.482 ms/op
+Iteration   3: 1.330 ms/op
+Iteration   4: 1.359 ms/op
+Iteration   5: 1.342 ms/op
+Iteration   6: 1.332 ms/op
+Iteration   7: 1.293 ms/op
+Iteration   8: 1.444 ms/op
+Iteration   9: 1.317 ms/op
+Iteration  10: 1.289 ms/op
+
+# Run progress: 52.08% complete, ETA 00:06:59
+# Fork: 2 of 2
+# Warmup Iteration   1: 1.613 ms/op
+# Warmup Iteration   2: 1.453 ms/op
+# Warmup Iteration   3: 1.374 ms/op
+# Warmup Iteration   4: 1.295 ms/op
+# Warmup Iteration   5: 1.414 ms/op
+Iteration   1: 1.346 ms/op
+Iteration   2: 1.308 ms/op
+Iteration   3: 1.308 ms/op
+Iteration   4: 1.287 ms/op
+Iteration   5: 1.383 ms/op
+Iteration   6: 1.350 ms/op
+Iteration   7: 1.364 ms/op
+Iteration   8: 1.307 ms/op
+Iteration   9: 1.261 ms/op
+Iteration  10: 1.409 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  1.341 ±(99.9%) 0.048 ms/op [Average]
+  (min, avg, max) = (1.261, 1.341, 1.482), stdev = 0.055
+  CI (99.9%): [1.294, 1.389] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 200, counting = positions, query = the)
+
+# Run progress: 54.17% complete, ETA 00:06:39
+# Fork: 1 of 2
+# Warmup Iteration   1: 80.753 ms/op
+# Warmup Iteration   2: 80.075 ms/op
+# Warmup Iteration   3: 80.394 ms/op
+# Warmup Iteration   4: 90.869 ms/op
+# Warmup Iteration   5: 94.288 ms/op
+Iteration   1: 88.195 ms/op
+Iteration   2: 86.459 ms/op
+Iteration   3: 82.394 ms/op
+Iteration   4: 82.018 ms/op
+Iteration   5: 81.581 ms/op
+Iteration   6: 84.777 ms/op
+Iteration   7: 85.726 ms/op
+Iteration   8: 84.975 ms/op
+Iteration   9: 88.876 ms/op
+Iteration  10: 84.326 ms/op
+
+# Run progress: 56.25% complete, ETA 00:06:19
+# Fork: 2 of 2
+# Warmup Iteration   1: 93.967 ms/op
+# Warmup Iteration   2: 98.003 ms/op
+# Warmup Iteration   3: 81.951 ms/op
+# Warmup Iteration   4: 95.393 ms/op
+# Warmup Iteration   5: 98.561 ms/op
+Iteration   1: 98.594 ms/op
+Iteration   2: 108.687 ms/op
+Iteration   3: 93.140 ms/op
+Iteration   4: 91.384 ms/op
+Iteration   5: 91.400 ms/op
+Iteration   6: 90.127 ms/op
+Iteration   7: 90.165 ms/op
+Iteration   8: 86.653 ms/op
+Iteration   9: 97.075 ms/op
+Iteration  10: 93.091 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  89.482 ±(99.9%) 5.686 ms/op [Average]
+  (min, avg, max) = (81.581, 89.482, 108.687), stdev = 6.548
+  CI (99.9%): [83.796, 95.168] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 200, counting = positions, query = it was the best of times)
+
+# Run progress: 58.33% complete, ETA 00:06:00
+# Fork: 1 of 2
+# Warmup Iteration   1: 228.253 ms/op
+# Warmup Iteration   2: 213.292 ms/op
+# Warmup Iteration   3: 187.806 ms/op
+# Warmup Iteration   4: 189.043 ms/op
+# Warmup Iteration   5: 209.551 ms/op
+Iteration   1: 183.263 ms/op
+Iteration   2: 195.167 ms/op
+Iteration   3: 199.191 ms/op
+Iteration   4: 199.395 ms/op
+Iteration   5: 225.339 ms/op
+Iteration   6: 201.920 ms/op
+Iteration   7: 212.061 ms/op
+Iteration   8: 175.654 ms/op
+Iteration   9: 187.288 ms/op
+Iteration  10: 196.662 ms/op
+
+# Run progress: 60.42% complete, ETA 00:05:43
+# Fork: 2 of 2
+# Warmup Iteration   1: 178.079 ms/op
+# Warmup Iteration   2: 200.198 ms/op
+# Warmup Iteration   3: 195.908 ms/op
+# Warmup Iteration   4: 195.866 ms/op
+# Warmup Iteration   5: 191.232 ms/op
+Iteration   1: 184.291 ms/op
+Iteration   2: 197.942 ms/op
+Iteration   3: 204.490 ms/op
+Iteration   4: 193.090 ms/op
+Iteration   5: 189.646 ms/op
+Iteration   6: 226.831 ms/op
+Iteration   7: 196.472 ms/op
+Iteration   8: 204.844 ms/op
+Iteration   9: 208.674 ms/op
+Iteration  10: 212.141 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  199.718 ±(99.9%) 11.382 ms/op [Average]
+  (min, avg, max) = (175.654, 199.718, 226.831), stdev = 13.107
+  CI (99.9%): [188.336, 211.100] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 200, counting = frequency, query = darcy)
+
+# Run progress: 62.50% complete, ETA 00:05:25
+# Fork: 1 of 2
+# Warmup Iteration   1: 0.748 ms/op
+# Warmup Iteration   2: 0.569 ms/op
+# Warmup Iteration   3: 0.558 ms/op
+# Warmup Iteration   4: 0.570 ms/op
+# Warmup Iteration   5: 0.607 ms/op
+Iteration   1: 0.594 ms/op
+Iteration   2: 0.632 ms/op
+Iteration   3: 0.558 ms/op
+Iteration   4: 0.548 ms/op
+Iteration   5: 0.605 ms/op
+Iteration   6: 0.611 ms/op
+Iteration   7: 0.642 ms/op
+Iteration   8: 0.642 ms/op
+Iteration   9: 0.622 ms/op
+Iteration  10: 0.627 ms/op
+
+# Run progress: 64.58% complete, ETA 00:05:05
+# Fork: 2 of 2
+# Warmup Iteration   1: 0.682 ms/op
+# Warmup Iteration   2: 0.599 ms/op
+# Warmup Iteration   3: 0.634 ms/op
+# Warmup Iteration   4: 0.541 ms/op
+# Warmup Iteration   5: 0.561 ms/op
+Iteration   1: 0.559 ms/op
+Iteration   2: 0.551 ms/op
+Iteration   3: 0.581 ms/op
+Iteration   4: 0.638 ms/op
+Iteration   5: 0.609 ms/op
+Iteration   6: 0.554 ms/op
+Iteration   7: 0.560 ms/op
+Iteration   8: 0.557 ms/op
+Iteration   9: 0.523 ms/op
+Iteration  10: 0.559 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  0.589 ±(99.9%) 0.033 ms/op [Average]
+  (min, avg, max) = (0.523, 0.589, 0.642), stdev = 0.038
+  CI (99.9%): [0.556, 0.621] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 200, counting = frequency, query = the)
+
+# Run progress: 66.67% complete, ETA 00:04:46
+# Fork: 1 of 2
+# Warmup Iteration   1: 19.406 ms/op
+# Warmup Iteration   2: 15.622 ms/op
+# Warmup Iteration   3: 14.270 ms/op
+# Warmup Iteration   4: 14.882 ms/op
+# Warmup Iteration   5: 14.538 ms/op
+Iteration   1: 12.788 ms/op
+Iteration   2: 12.583 ms/op
+Iteration   3: 12.583 ms/op
+Iteration   4: 13.670 ms/op
+Iteration   5: 14.722 ms/op
+Iteration   6: 12.564 ms/op
+Iteration   7: 13.585 ms/op
+Iteration   8: 14.639 ms/op
+Iteration   9: 13.186 ms/op
+Iteration  10: 11.808 ms/op
+
+# Run progress: 68.75% complete, ETA 00:04:28
+# Fork: 2 of 2
+# Warmup Iteration   1: 12.601 ms/op
+# Warmup Iteration   2: 13.291 ms/op
+# Warmup Iteration   3: 12.766 ms/op
+# Warmup Iteration   4: 12.399 ms/op
+# Warmup Iteration   5: 12.393 ms/op
+Iteration   1: 12.477 ms/op
+Iteration   2: 12.072 ms/op
+Iteration   3: 12.865 ms/op
+Iteration   4: 13.163 ms/op
+Iteration   5: 12.095 ms/op
+Iteration   6: 11.580 ms/op
+Iteration   7: 13.320 ms/op
+Iteration   8: 12.330 ms/op
+Iteration   9: 13.415 ms/op
+Iteration  10: 11.692 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  12.857 ±(99.9%) 0.759 ms/op [Average]
+  (min, avg, max) = (11.580, 12.857, 14.722), stdev = 0.874
+  CI (99.9%): [12.098, 13.616] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 200, counting = frequency, query = it was the best of times)
+
+# Run progress: 70.83% complete, ETA 00:04:09
+# Fork: 1 of 2
+# Warmup Iteration   1: 36.289 ms/op
+# Warmup Iteration   2: 37.902 ms/op
+# Warmup Iteration   3: 38.186 ms/op
+# Warmup Iteration   4: 40.319 ms/op
+# Warmup Iteration   5: 36.843 ms/op
+Iteration   1: 37.622 ms/op
+Iteration   2: 39.543 ms/op
+Iteration   3: 43.183 ms/op
+Iteration   4: 36.410 ms/op
+Iteration   5: 38.225 ms/op
+Iteration   6: 36.377 ms/op
+Iteration   7: 36.018 ms/op
+Iteration   8: 34.864 ms/op
+Iteration   9: 36.994 ms/op
+Iteration  10: 39.903 ms/op
+
+# Run progress: 72.92% complete, ETA 00:03:51
+# Fork: 2 of 2
+# Warmup Iteration   1: 38.321 ms/op
+# Warmup Iteration   2: 35.286 ms/op
+# Warmup Iteration   3: 35.585 ms/op
+# Warmup Iteration   4: 40.525 ms/op
+# Warmup Iteration   5: 35.809 ms/op
+Iteration   1: 36.407 ms/op
+Iteration   2: 35.253 ms/op
+Iteration   3: 36.250 ms/op
+Iteration   4: 39.578 ms/op
+Iteration   5: 35.930 ms/op
+Iteration   6: 38.273 ms/op
+Iteration   7: 36.915 ms/op
+Iteration   8: 38.316 ms/op
+Iteration   9: 38.900 ms/op
+Iteration  10: 38.863 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  37.691 ±(99.9%) 1.713 ms/op [Average]
+  (min, avg, max) = (34.864, 37.691, 43.183), stdev = 1.972
+  CI (99.9%): [35.978, 39.404] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 400, counting = positions, query = darcy)
+
+# Run progress: 75.00% complete, ETA 00:03:32
+# Fork: 1 of 2
+# Warmup Iteration   1: 4.054 ms/op
+# Warmup Iteration   2: 3.184 ms/op
+# Warmup Iteration   3: 2.853 ms/op
+# Warmup Iteration   4: 2.734 ms/op
+# Warmup Iteration   5: 2.673 ms/op
+Iteration   1: 2.687 ms/op
+Iteration   2: 2.673 ms/op
+Iteration   3: 2.486 ms/op
+Iteration   4: 2.677 ms/op
+Iteration   5: 2.555 ms/op
+Iteration   6: 2.813 ms/op
+Iteration   7: 2.560 ms/op
+Iteration   8: 2.790 ms/op
+Iteration   9: 2.573 ms/op
+Iteration  10: 2.580 ms/op
+
+# Run progress: 77.08% complete, ETA 00:03:35
+# Fork: 2 of 2
+# Warmup Iteration   1: 3.072 ms/op
+# Warmup Iteration   2: 2.588 ms/op
+# Warmup Iteration   3: 2.898 ms/op
+# Warmup Iteration   4: 2.651 ms/op
+# Warmup Iteration   5: 2.895 ms/op
+Iteration   1: 2.624 ms/op
+Iteration   2: 2.653 ms/op
+Iteration   3: 2.644 ms/op
+Iteration   4: 2.738 ms/op
+Iteration   5: 2.556 ms/op
+Iteration   6: 2.602 ms/op
+Iteration   7: 2.747 ms/op
+Iteration   8: 2.952 ms/op
+Iteration   9: 2.664 ms/op
+Iteration  10: 2.859 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  2.672 ±(99.9%) 0.101 ms/op [Average]
+  (min, avg, max) = (2.486, 2.672, 2.952), stdev = 0.117
+  CI (99.9%): [2.570, 2.773] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 400, counting = positions, query = the)
+
+# Run progress: 79.17% complete, ETA 00:03:14
+# Fork: 1 of 2
+# Warmup Iteration   1: 205.892 ms/op
+# Warmup Iteration   2: 168.406 ms/op
+# Warmup Iteration   3: 179.848 ms/op
+# Warmup Iteration   4: 166.971 ms/op
+# Warmup Iteration   5: 182.801 ms/op
+Iteration   1: 176.156 ms/op
+Iteration   2: 164.641 ms/op
+Iteration   3: 166.726 ms/op
+Iteration   4: 163.700 ms/op
+Iteration   5: 170.148 ms/op
+Iteration   6: 189.382 ms/op
+Iteration   7: 163.688 ms/op
+Iteration   8: 161.116 ms/op
+Iteration   9: 172.113 ms/op
+Iteration  10: 178.036 ms/op
+
+# Run progress: 81.25% complete, ETA 00:02:54
+# Fork: 2 of 2
+# Warmup Iteration   1: 174.826 ms/op
+# Warmup Iteration   2: 177.895 ms/op
+# Warmup Iteration   3: 186.961 ms/op
+# Warmup Iteration   4: 179.840 ms/op
+# Warmup Iteration   5: 195.424 ms/op
+Iteration   1: 192.414 ms/op
+Iteration   2: 192.327 ms/op
+Iteration   3: 192.498 ms/op
+Iteration   4: 174.745 ms/op
+Iteration   5: 188.729 ms/op
+Iteration   6: 191.196 ms/op
+Iteration   7: 195.398 ms/op
+Iteration   8: 178.747 ms/op
+Iteration   9: 158.563 ms/op
+Iteration  10: 168.309 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  176.932 ±(99.9%) 10.736 ms/op [Average]
+  (min, avg, max) = (158.563, 176.932, 195.398), stdev = 12.364
+  CI (99.9%): [166.195, 187.668] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 400, counting = positions, query = it was the best of times)
+
+# Run progress: 83.33% complete, ETA 00:02:34
+# Fork: 1 of 2
+# Warmup Iteration   1: 420.173 ms/op
+# Warmup Iteration   2: 383.944 ms/op
+# Warmup Iteration   3: 374.277 ms/op
+# Warmup Iteration   4: 396.127 ms/op
+# Warmup Iteration   5: 396.111 ms/op
+Iteration   1: 359.241 ms/op
+Iteration   2: 365.585 ms/op
+Iteration   3: 362.845 ms/op
+Iteration   4: 395.837 ms/op
+Iteration   5: 378.430 ms/op
+Iteration   6: 379.058 ms/op
+Iteration   7: 349.738 ms/op
+Iteration   8: 341.943 ms/op
+Iteration   9: 374.068 ms/op
+Iteration  10: 369.929 ms/op
+
+# Run progress: 85.42% complete, ETA 00:02:15
+# Fork: 2 of 2
+# Warmup Iteration   1: 352.004 ms/op
+# Warmup Iteration   2: 400.813 ms/op
+# Warmup Iteration   3: 406.564 ms/op
+# Warmup Iteration   4: 372.012 ms/op
+# Warmup Iteration   5: 360.537 ms/op
+Iteration   1: 368.980 ms/op
+Iteration   2: 389.085 ms/op
+Iteration   3: 349.078 ms/op
+Iteration   4: 371.625 ms/op
+Iteration   5: 377.080 ms/op
+Iteration   6: 360.501 ms/op
+Iteration   7: 389.236 ms/op
+Iteration   8: 367.865 ms/op
+Iteration   9: 340.404 ms/op
+Iteration  10: 357.568 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  367.405 ±(99.9%) 13.271 ms/op [Average]
+  (min, avg, max) = (340.404, 367.405, 395.837), stdev = 15.283
+  CI (99.9%): [354.134, 380.676] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 400, counting = frequency, query = darcy)
+
+# Run progress: 87.50% complete, ETA 00:01:56
+# Fork: 1 of 2
+# Warmup Iteration   1: 1.194 ms/op
+# Warmup Iteration   2: 1.100 ms/op
+# Warmup Iteration   3: 1.061 ms/op
+# Warmup Iteration   4: 1.171 ms/op
+# Warmup Iteration   5: 1.154 ms/op
+Iteration   1: 1.059 ms/op
+Iteration   2: 0.993 ms/op
+Iteration   3: 1.029 ms/op
+Iteration   4: 1.020 ms/op
+Iteration   5: 1.022 ms/op
+Iteration   6: 1.055 ms/op
+Iteration   7: 1.025 ms/op
+Iteration   8: 0.987 ms/op
+Iteration   9: 1.136 ms/op
+Iteration  10: 1.070 ms/op
+
+# Run progress: 89.58% complete, ETA 00:01:36
+# Fork: 2 of 2
+# Warmup Iteration   1: 1.285 ms/op
+# Warmup Iteration   2: 1.086 ms/op
+# Warmup Iteration   3: 1.126 ms/op
+# Warmup Iteration   4: 1.016 ms/op
+# Warmup Iteration   5: 0.999 ms/op
+Iteration   1: 1.004 ms/op
+Iteration   2: 1.041 ms/op
+Iteration   3: 1.051 ms/op
+Iteration   4: 1.117 ms/op
+Iteration   5: 1.007 ms/op
+Iteration   6: 1.015 ms/op
+Iteration   7: 1.068 ms/op
+Iteration   8: 1.066 ms/op
+Iteration   9: 1.127 ms/op
+Iteration  10: 1.140 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  1.052 ±(99.9%) 0.041 ms/op [Average]
+  (min, avg, max) = (0.987, 1.052, 1.140), stdev = 0.047
+  CI (99.9%): [1.011, 1.093] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 400, counting = frequency, query = the)
+
+# Run progress: 91.67% complete, ETA 00:01:16
+# Fork: 1 of 2
+# Warmup Iteration   1: 23.578 ms/op
+# Warmup Iteration   2: 25.825 ms/op
+# Warmup Iteration   3: 23.868 ms/op
+# Warmup Iteration   4: 25.745 ms/op
+# Warmup Iteration   5: 24.962 ms/op
+Iteration   1: 23.620 ms/op
+Iteration   2: 23.772 ms/op
+Iteration   3: 23.628 ms/op
+Iteration   4: 24.787 ms/op
+Iteration   5: 24.187 ms/op
+Iteration   6: 23.660 ms/op
+Iteration   7: 27.387 ms/op
+Iteration   8: 24.407 ms/op
+Iteration   9: 24.767 ms/op
+Iteration  10: 24.666 ms/op
+
+# Run progress: 93.75% complete, ETA 00:00:57
+# Fork: 2 of 2
+# Warmup Iteration   1: 26.539 ms/op
+# Warmup Iteration   2: 26.457 ms/op
+# Warmup Iteration   3: 24.032 ms/op
+# Warmup Iteration   4: 25.659 ms/op
+# Warmup Iteration   5: 24.366 ms/op
+Iteration   1: 28.220 ms/op
+Iteration   2: 24.084 ms/op
+Iteration   3: 27.094 ms/op
+Iteration   4: 24.450 ms/op
+Iteration   5: 24.444 ms/op
+Iteration   6: 26.077 ms/op
+Iteration   7: 28.001 ms/op
+Iteration   8: 28.074 ms/op
+Iteration   9: 27.712 ms/op
+Iteration  10: 24.130 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  25.358 ±(99.9%) 1.482 ms/op [Average]
+  (min, avg, max) = (23.620, 25.358, 28.220), stdev = 1.707
+  CI (99.9%): [23.876, 26.841] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.5, Java HotSpot(TM) 64-Bit Server VM, 21.0.5+9-LTS-239
+# VM invoker: C:\Program Files\Java\jdk-21\bin\java.exe
+# VM options: -Xms1g -Xmx1g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.zcj.search.benchmark.SearchScalingBenchmark.search
+# Parameters: (books = 400, counting = frequency, query = it was the best of times)
+
+# Run progress: 95.83% complete, ETA 00:00:38
+# Fork: 1 of 2
+# Warmup Iteration   1: 71.339 ms/op
+# Warmup Iteration   2: 79.428 ms/op
+# Warmup Iteration   3: 78.802 ms/op
+# Warmup Iteration   4: 73.020 ms/op
+# Warmup Iteration   5: 78.858 ms/op
+Iteration   1: 77.452 ms/op
+Iteration   2: 73.193 ms/op
+Iteration   3: 79.104 ms/op
+Iteration   4: 72.956 ms/op
+Iteration   5: 77.771 ms/op
+Iteration   6: 70.853 ms/op
+Iteration   7: 71.623 ms/op
+Iteration   8: 77.538 ms/op
+Iteration   9: 75.430 ms/op
+Iteration  10: 71.569 ms/op
+
+# Run progress: 97.92% complete, ETA 00:00:19
+# Fork: 2 of 2
+# Warmup Iteration   1: 80.699 ms/op
+# Warmup Iteration   2: 75.326 ms/op
+# Warmup Iteration   3: 79.843 ms/op
+# Warmup Iteration   4: 78.126 ms/op
+# Warmup Iteration   5: 76.483 ms/op
+Iteration   1: 81.140 ms/op
+Iteration   2: 66.831 ms/op
+Iteration   3: 71.367 ms/op
+Iteration   4: 77.967 ms/op
+Iteration   5: 72.330 ms/op
+Iteration   6: 72.647 ms/op
+Iteration   7: 77.077 ms/op
+Iteration   8: 79.289 ms/op
+Iteration   9: 74.501 ms/op
+Iteration  10: 83.042 ms/op
+
+
+Result "com.zcj.search.benchmark.SearchScalingBenchmark.search":
+  75.184 ±(99.9%) 3.513 ms/op [Average]
+  (min, avg, max) = (66.831, 75.184, 83.042), stdev = 4.046
+  CI (99.9%): [71.671, 78.697] (assumes normal distribution)
+
+
+# Run complete. Total time: 00:15:10
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                      (books)  (counting)                   (query)  Mode  Cnt    Score    Error  Units
+SearchScalingBenchmark.search       50   positions                     darcy  avgt   20    0.416 ±  0.026  ms/op
+SearchScalingBenchmark.search       50   positions                       the  avgt   20   15.675 ±  1.236  ms/op
+SearchScalingBenchmark.search       50   positions  it was the best of times  avgt   20  140.387 ±  4.410  ms/op
+SearchScalingBenchmark.search       50   frequency                     darcy  avgt   20    0.387 ±  0.087  ms/op
+SearchScalingBenchmark.search       50   frequency                       the  avgt   20    8.073 ±  0.697  ms/op
+SearchScalingBenchmark.search       50   frequency  it was the best of times  avgt   20   21.353 ±  4.778  ms/op
+SearchScalingBenchmark.search      100   positions                     darcy  avgt   20    0.735 ±  0.044  ms/op
+SearchScalingBenchmark.search      100   positions                       the  avgt   20   49.710 ±  3.456  ms/op
+SearchScalingBenchmark.search      100   positions  it was the best of times  avgt   20  107.248 ±  8.190  ms/op
+SearchScalingBenchmark.search      100   frequency                     darcy  avgt   20    0.290 ±  0.021  ms/op
+SearchScalingBenchmark.search      100   frequency                       the  avgt   20    6.225 ±  0.373  ms/op
+SearchScalingBenchmark.search      100   frequency  it was the best of times  avgt   20   18.571 ±  0.986  ms/op
+SearchScalingBenchmark.search      200   positions                     darcy  avgt   20    1.341 ±  0.048  ms/op
+SearchScalingBenchmark.search      200   positions                       the  avgt   20   89.482 ±  5.686  ms/op
+SearchScalingBenchmark.search      200   positions  it was the best of times  avgt   20  199.718 ± 11.382  ms/op
+SearchScalingBenchmark.search      200   frequency                     darcy  avgt   20    0.589 ±  0.033  ms/op
+SearchScalingBenchmark.search      200   frequency                       the  avgt   20   12.857 ±  0.759  ms/op
+SearchScalingBenchmark.search      200   frequency  it was the best of times  avgt   20   37.691 ±  1.713  ms/op
+SearchScalingBenchmark.search      400   positions                     darcy  avgt   20    2.672 ±  0.101  ms/op
+SearchScalingBenchmark.search      400   positions                       the  avgt   20  176.932 ± 10.736  ms/op
+SearchScalingBenchmark.search      400   positions  it was the best of times  avgt   20  367.405 ± 13.271  ms/op
+SearchScalingBenchmark.search      400   frequency                     darcy  avgt   20    1.052 ±  0.041  ms/op
+SearchScalingBenchmark.search      400   frequency                       the  avgt   20   25.358 ±  1.482  ms/op
+SearchScalingBenchmark.search      400   frequency  it was the best of times  avgt   20   75.184 ±  3.513  ms/op
+
+Benchmark result is saved to docs/benchmarks/search/scaling/search_scaling_t1.csv
