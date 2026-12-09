@@ -94,21 +94,28 @@ public class IngestionService {
                 return result(bookId, ALREADY_AVAILABLE);
             }
 
-            String raw = source.fetch(bookId);
-            GutenbergBook.Parts parts;
-            try {
-                parts = GutenbergBook.split(raw);
-            } catch (IllegalArgumentException e) {
-                throw new IngestionException(IngestionException.Kind.INVALID_BOOK,
-                        "Gutenberg start/end markers not found in book " + bookId);
-            }
+            store(bookId, source.fetchParts(bookId));
+            return result(bookId, DOWNLOADED);
+        }
+    }
 
+    /**
+     * Stores the parts of a book (body first, header last = complete) and records it. Used
+     * by {@link #ingest} and, in cluster mode, to keep the replica of a book stored by
+     * another worker. Storing the same book again replaces it with the same content.
+     */
+    public void store(int bookId, GutenbergBook.Parts parts) throws IOException {
+        Object lock = bookLocks.computeIfAbsent(bookId, id -> new Object());
+        synchronized (lock) {
             Files.createDirectories(datalake.rangeDir(bookId));
             writeAtomically(datalake.bodyPath(bookId), parts.body());
             writeAtomically(datalake.headerPath(bookId), parts.header());   // header last = complete
             markAvailable(bookId);
-            return result(bookId, DOWNLOADED);
         }
+    }
+
+    public Datalake datalake() {
+        return datalake;
     }
 
     /**

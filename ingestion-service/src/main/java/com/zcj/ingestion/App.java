@@ -23,17 +23,33 @@ import java.time.Duration;
  *   INGESTION_THREADS          maximum number of request threads (default 200)
  *   SAMPLE_DATA                folder with pg{id}.txt files; if set, books are read from it
  *                              instead of being downloaded (offline tests)
+ *   BOOK_SOURCE=corpus         Stage 3 controlled corpus (see CorpusSource), with CORPUS_FIRST_ID
+ *   INGESTION_MODE=cluster     Stage 3 distributed worker (see cluster.ClusterIngestionApp)
  *   GUTENBERG_URL              default https://www.gutenberg.org
  *   GUTENBERG_TIMEOUT_SECONDS  timeout of one download (default 30)
  */
 public class App {
 
     public static void main(String[] args) throws Exception {
+        // Stage 3: INGESTION_MODE=cluster starts a distributed ingestion worker (crawler)
+        if ("cluster".equalsIgnoreCase(Config.get("INGESTION_MODE", "standalone"))) {
+            com.zcj.ingestion.cluster.ClusterIngestionApp.main(args);
+            return;
+        }
         start(Config.port(Config.INGESTION_PORT), Datalake.fromConfig(), sourceFromConfig(),
                 Config.getInt("INGESTION_THREADS", 200));
     }
 
     public static BookSource sourceFromConfig() {
+        // Stage 3 experiments: the controlled corpus, identical on every worker
+        if ("corpus".equalsIgnoreCase(Config.get("BOOK_SOURCE", ""))) {
+            try {
+                return new CorpusSource(Path.of(Config.get("SAMPLE_DATA", "sample_data")),
+                        Config.getInt("CORPUS_FIRST_ID", 100_000));
+            } catch (java.io.IOException e) {
+                throw new IllegalStateException("Cannot read the corpus samples: " + e.getMessage(), e);
+            }
+        }
         String sampleData = Config.get("SAMPLE_DATA", "");
         if (!sampleData.isEmpty()) {
             return new SampleDataSource(Path.of(sampleData));

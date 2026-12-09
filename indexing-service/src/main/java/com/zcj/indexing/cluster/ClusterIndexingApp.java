@@ -56,8 +56,9 @@ public final class ClusterIndexingApp {
 
     public static void main(String[] args) throws Exception {
         ClusterSettings settings = ClusterSettings.fromEnvironment();
-        Running running = start(settings, HazelcastSetup.start(settings),
-                DocumentSource.datalake(new Datalake(settings.datalakePath())));
+        HazelcastInstance hz = HazelcastSetup.start(settings);
+        // Documents of the distributed ingestion (any holder), or of the local datalake
+        Running running = start(settings, hz, DocumentSource.cluster(hz, new Datalake(settings.datalakePath())));
         Runtime.getRuntime().addShutdownHook(new Thread(() -> {
             try {
                 running.close();
