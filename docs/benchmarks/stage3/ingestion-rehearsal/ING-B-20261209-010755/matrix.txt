@@ -1,0 +1,9 @@
+[MATRIX] ingestion tasks executed (downloaded) per node:
+  ing-1 (http://127.0.0.1:7001)                         61   e.g. task c12d49e4-e386-411b-9016-33882169662e, book 300005
+  ing-2 (http://127.0.0.1:7011)                         32   e.g. task d5a3a1ca-7bda-4ebe-b866-b9788bf740c3, book 300009
+  ing-3 (http://127.0.0.1:7021)                         57   e.g. task e6b7534d-b3fb-4350-a47a-b7fca9532373, book 300000
+[MATRIX] written /home/user/stage_3/docs/benchmarks/stage3/ingestion-rehearsal/ING-B-20261209-010755/node-task-matrix-ingestion.csv
+[MATRIX] indexing tasks per node:
+  idx-1 @ [127.0.0.1]:5701                         76 tasks, e.g. 8948c8f3-1d33-4435-82a0-6ff53fca7d41 (book 300001)
+  idx-2 @ [127.0.0.1]:5702                         74 tasks, e.g. da3607f3-86a0-44c6-a0ad-25860c32fe1d (book 300002)
+[MATRIX] rows in /home/user/stage_3/docs/benchmarks/stage3/ingestion-rehearsal/ING-B-20261209-010755/node-task-matrix-indexing.csv

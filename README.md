@@ -10,7 +10,7 @@ compared under load and under node failures.
 
 | Part | Owner | Status | Documentation |
 |------|-------|--------|---------------|
-| Crawling / ingestion + task coordination | Javier | pending | — |
+| Crawling / ingestion + task coordination (Hazelcast task queue, documents replicated on 2 nodes) | Javier | distributed workers, document replicas and repair, benchmark, integrity and node-by-task tools | [ingestion.md](docs/stage3/ingestion.md) |
 | Indexing + index publication (design A: versioned shard copies; design B: Hazelcast in-memory index) | Zayra | designs A and B, benchmark and integrity tools | [indexing.md](docs/stage3/indexing.md), [measurements](docs/stage3/indexing-measurements.md), [lab runbook](docs/stage3/lab-runbook-indexing.md) |
 | Search + discovery and routing (Consul + Nginx) | Claudia | pending | — |
 
