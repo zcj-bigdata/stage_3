@@ -1,0 +1,376 @@
+at,worker,design,event,detail
+2026-12-11T10:19:01.800511Z,search-pc-1517,A,ready,no shard published yet (empty index)
+2026-12-11T10:19:01.920212Z,search-pc-1517,A,started,design=A url=http://10.22.146.117:7003 hazelcast=[10.22.146.117]:5702
+2026-12-11T10:19:03.790026700Z,search-pc-1517,A,consul_registered,zcj-search search-pc-1517 at 10.22.146.117:7003
+2026-12-11T10:24:24.544873900Z,search-pc-1517,A,not_ready,shard 0 not loaded yet
+2026-12-11T10:24:24.732408500Z,search-pc-1517,A,loaded,shard=0 version=1 epoch=1 books=1 bytes=335872 from=http://10.22.146.125:7002/index/snapshots/0/1 download_ms=141 behind_ms=185 since_publication_ms=590
+2026-12-11T10:24:24.795127600Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T10:24:24.804137100Z,search-pc-1517,A,loaded,shard=3 version=1 epoch=3 books=1 bytes=1327104 from=http://10.22.146.124:7002/index/snapshots/3/1 download_ms=53 behind_ms=55 since_publication_ms=34
+2026-12-11T10:24:24.878499400Z,search-pc-1517,A,loaded,shard=2 version=1 epoch=2 books=1 bytes=1519616 from=http://10.22.146.117:7002/index/snapshots/2/1 download_ms=53 behind_ms=54 since_publication_ms=59
+2026-12-11T10:24:25.525133200Z,search-pc-1517,A,loaded,shard=1 version=1 epoch=2 books=2 bytes=1138688 from=http://10.22.146.123:7002/index/snapshots/1/1 download_ms=52 behind_ms=53 since_publication_ms=97
+2026-12-11T10:24:26.879678800Z,search-pc-1517,A,loaded,shard=0 version=2 epoch=1 books=21 bytes=20103168 from=http://10.22.146.125:7002/index/snapshots/0/2 download_ms=555 behind_ms=556 since_publication_ms=885
+2026-12-11T10:24:27.797840300Z,search-pc-1517,A,loaded,shard=2 version=2 epoch=2 books=21 bytes=21299200 from=http://10.22.146.117:7002/index/snapshots/2/2 download_ms=189 behind_ms=189 since_publication_ms=193
+2026-12-11T10:24:28.315639300Z,search-pc-1517,A,loaded,shard=3 version=2 epoch=3 books=21 bytes=21110784 from=http://10.22.146.124:7002/index/snapshots/3/2 download_ms=469 behind_ms=480 since_publication_ms=587
+2026-12-11T10:24:30.656526200Z,search-pc-1517,A,loaded,shard=0 version=3 epoch=1 books=41 bytes=39903232 from=http://10.22.146.125:7002/index/snapshots/0/3 download_ms=1129 behind_ms=1129 since_publication_ms=1458
+2026-12-11T10:24:32.094816100Z,search-pc-1517,A,loaded,shard=1 version=2 epoch=2 books=22 bytes=20938752 from=http://10.22.146.123:7002/index/snapshots/1/2 download_ms=412 behind_ms=412 since_publication_ms=454
+2026-12-11T10:24:34.210598800Z,search-pc-1517,A,loaded,shard=0 version=4 epoch=1 books=50 bytes=49504256 from=http://10.22.146.125:7002/index/snapshots/0/4 download_ms=2055 behind_ms=2073 since_publication_ms=2673
+2026-12-11T10:24:34.514139300Z,search-pc-1517,A,loaded,shard=2 version=3 epoch=2 books=41 bytes=41103360 from=http://10.22.146.117:7002/index/snapshots/2/3 download_ms=294 behind_ms=295 since_publication_ms=1807
+2026-12-11T10:24:34.962115Z,search-pc-1517,A,loaded,shard=3 version=3 epoch=3 books=41 bytes=40894464 from=http://10.22.146.124:7002/index/snapshots/3/3 download_ms=444 behind_ms=742 since_publication_ms=2640
+2026-12-11T10:24:36.709508100Z,search-pc-1517,A,loaded,shard=3 version=4 epoch=3 books=50 bytes=49496064 from=http://10.22.146.124:7002/index/snapshots/3/4 download_ms=1074 behind_ms=1075 since_publication_ms=1016
+2026-12-11T10:24:36.997384Z,search-pc-1517,A,loaded,shard=2 version=4 epoch=2 books=50 bytes=49504256 from=http://10.22.146.117:7002/index/snapshots/2/4 download_ms=237 behind_ms=237 since_publication_ms=818
+2026-12-11T10:24:38.130096800Z,search-pc-1517,A,loaded,shard=1 version=3 epoch=2 books=42 bytes=40714240 from=http://10.22.146.123:7002/index/snapshots/1/3 download_ms=1060 behind_ms=1078 since_publication_ms=1186
+2026-12-11T10:24:41.687912200Z,search-pc-1517,A,loaded,shard=1 version=4 epoch=2 books=50 bytes=49500160 from=http://10.22.146.123:7002/index/snapshots/1/4 download_ms=1155 behind_ms=1155 since_publication_ms=1198
+2026-12-11T10:26:34.325584600Z,search-pc-1517,A,loaded,shard=0 version=5 epoch=1 books=51 bytes=49795072 from=http://10.22.146.125:7002/index/snapshots/0/5 download_ms=1898 behind_ms=1899 since_publication_ms=2244
+2026-12-11T10:26:35.422745500Z,search-pc-1517,A,loaded,shard=1 version=5 epoch=2 books=51 bytes=49795072 from=http://10.22.146.123:7002/index/snapshots/1/5 download_ms=1083 behind_ms=1083 since_publication_ms=1651
+2026-12-11T10:26:36.081378Z,search-pc-1517,A,loaded,shard=3 version=5 epoch=3 books=51 bytes=50298880 from=http://10.22.146.124:7002/index/snapshots/3/5 download_ms=652 behind_ms=1742 since_publication_ms=2723
+2026-12-11T10:26:38.914192800Z,search-pc-1517,A,loaded,shard=0 version=6 epoch=1 books=69 bytes=68481024 from=http://10.22.146.125:7002/index/snapshots/0/6 download_ms=1906 behind_ms=1906 since_publication_ms=2231
+2026-12-11T10:26:42.906809100Z,search-pc-1517,A,loaded,shard=3 version=6 epoch=3 books=71 bytes=70967296 from=http://10.22.146.124:7002/index/snapshots/3/6 download_ms=2820 behind_ms=2820 since_publication_ms=2763
+2026-12-11T10:26:44.388574800Z,search-pc-1517,A,loaded,shard=0 version=7 epoch=1 books=89 bytes=88248320 from=http://10.22.146.125:7002/index/snapshots/0/7 download_ms=1455 behind_ms=1460 since_publication_ms=2385
+2026-12-11T10:26:44.698333100Z,search-pc-1517,A,loaded,shard=2 version=5 epoch=2 books=51 bytes=50597888 from=http://10.22.146.117:7002/index/snapshots/2/5 download_ms=303 behind_ms=1772 since_publication_ms=3279
+2026-12-11T10:26:47.624935500Z,search-pc-1517,A,loaded,shard=0 version=8 epoch=1 books=100 bytes=98934784 from=http://10.22.146.125:7002/index/snapshots/0/8 download_ms=1928 behind_ms=1928 since_publication_ms=2252
+2026-12-11T10:26:49.137050200Z,search-pc-1517,A,loaded,shard=3 version=7 epoch=3 books=91 bytes=89755648 from=http://10.22.146.124:7002/index/snapshots/3/7 download_ms=1490 behind_ms=1495 since_publication_ms=1676
+2026-12-11T10:26:49.766021200Z,search-pc-1517,A,loaded,shard=2 version=6 epoch=2 books=71 bytes=69451776 from=http://10.22.146.117:7002/index/snapshots/2/6 download_ms=451 behind_ms=452 since_publication_ms=455
+2026-12-11T10:27:22.977143200Z,search-pc-1517,A,not_ready,manifest not read for 31 s: cannot tell whether the local copies are current
+2026-12-11T10:27:26.935701200Z,search-pc-1517,A,download_failed,"3:8 from http://10.22.146.124:7002/index/snapshots/3/8: fixed content-length: 98955264, bytes received: 85000192"
+2026-12-11T10:27:26.938703200Z,search-pc-1517,A,load_failed,"shard 3 v8: no holder could serve 3:8 (last error: fixed content-length: 98955264, bytes received: 85000192)"
+2026-12-11T10:27:28.216277500Z,search-pc-1517,A,loaded,shard=1 version=8 epoch=2 books=100 bytes=98942976 from=http://10.22.146.123:7002/index/snapshots/1/8 download_ms=1268 behind_ms=1269 since_publication_ms=6928
+2026-12-11T10:27:29.292903Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T10:27:29.298904500Z,search-pc-1517,A,loaded,shard=3 version=8 epoch=3 books=100 bytes=98955264 from=http://10.22.146.124:7002/index/snapshots/3/8 download_ms=1071 behind_ms=37416 since_publication_ms=37359
+2026-12-11T10:27:34.560346200Z,search-pc-1517,A,loaded,shard=2 version=7 epoch=2 books=91 bytes=89382912 from=http://10.22.146.117:7002/index/snapshots/2/7 download_ms=603 behind_ms=603 since_publication_ms=606
+2026-12-11T10:27:40.003685700Z,search-pc-1517,A,loaded,shard=2 version=8 epoch=2 books=100 bytes=98951168 from=http://10.22.146.117:7002/index/snapshots/2/8 download_ms=716 behind_ms=717 since_publication_ms=721
+2026-12-11T10:28:36.482195Z,search-pc-1517,A,loaded,shard=0 version=9 epoch=1 books=101 bytes=99241984 from=http://10.22.146.125:7002/index/snapshots/0/9 download_ms=2801 behind_ms=2802 since_publication_ms=3122
+2026-12-11T10:28:39.224744100Z,search-pc-1517,A,loaded,shard=3 version=9 epoch=3 books=101 bytes=100241408 from=http://10.22.146.124:7002/index/snapshots/3/9 download_ms=2724 behind_ms=2725 since_publication_ms=4176
+2026-12-11T10:28:41.464414200Z,search-pc-1517,A,loaded,shard=0 version=10 epoch=1 books=121 bytes=119029760 from=http://10.22.146.125:7002/index/snapshots/0/10 download_ms=2226 behind_ms=2226 since_publication_ms=3853
+2026-12-11T10:28:42.127568300Z,search-pc-1517,A,loaded,shard=2 version=9 epoch=2 books=101 bytes=100417536 from=http://10.22.146.117:7002/index/snapshots/2/9 download_ms=646 behind_ms=2880 since_publication_ms=5393
+2026-12-11T10:28:44.525254900Z,search-pc-1517,A,loaded,shard=3 version=10 epoch=3 books=121 bytes=120025088 from=http://10.22.146.124:7002/index/snapshots/3/10 download_ms=2373 behind_ms=2374 since_publication_ms=2895
+2026-12-11T10:28:46.719345500Z,search-pc-1517,A,loaded,shard=0 version=11 epoch=1 books=141 bytes=138801152 from=http://10.22.146.125:7002/index/snapshots/0/11 download_ms=2176 behind_ms=2177 since_publication_ms=3828
+2026-12-11T10:28:49.106829Z,search-pc-1517,A,loaded,shard=0 version=12 epoch=1 books=150 bytes=148393984 from=http://10.22.146.125:7002/index/snapshots/0/12 download_ms=2328 behind_ms=2329 since_publication_ms=3106
+2026-12-11T10:28:50.322577800Z,search-pc-1517,A,loaded,shard=1 version=9 epoch=2 books=101 bytes=99758080 from=http://10.22.146.123:7002/index/snapshots/1/9 download_ms=1209 behind_ms=3559 since_publication_ms=4420
+2026-12-11T10:28:50.984053800Z,search-pc-1517,A,loaded,shard=2 version=10 epoch=2 books=121 bytes=120201216 from=http://10.22.146.117:7002/index/snapshots/2/10 download_ms=640 behind_ms=640 since_publication_ms=3921
+2026-12-11T10:28:58.321395600Z,search-pc-1517,A,loaded,shard=2 version=11 epoch=2 books=141 bytes=139960320 from=http://10.22.146.117:7002/index/snapshots/2/11 download_ms=999 behind_ms=1001 since_publication_ms=1003
+2026-12-11T10:29:04.616730400Z,search-pc-1517,A,loaded,shard=2 version=12 epoch=2 books=150 bytes=148365312 from=http://10.22.146.117:7002/index/snapshots/2/12 download_ms=783 behind_ms=784 since_publication_ms=786
+2026-12-11T10:29:09.016678400Z,search-pc-1517,A,loaded,shard=1 version=10 epoch=2 books=121 bytes=119533568 from=http://10.22.146.123:7002/index/snapshots/1/10 download_ms=4229 behind_ms=4233 since_publication_ms=4412
+2026-12-11T10:29:17.568931300Z,search-pc-1517,A,loaded,shard=3 version=11 epoch=3 books=141 bytes=139763712 from=http://10.22.146.124:7002/index/snapshots/3/11 download_ms=8539 behind_ms=8539 since_publication_ms=10312
+2026-12-11T10:29:22.597123Z,search-pc-1517,A,loaded,shard=3 version=12 epoch=3 books=150 bytes=148373504 from=http://10.22.146.124:7002/index/snapshots/3/12 download_ms=4922 behind_ms=4922 since_publication_ms=9842
+2026-12-11T10:29:33.545118500Z,search-pc-1517,A,loaded,shard=1 version=11 epoch=2 books=141 bytes=139317248 from=http://10.22.146.123:7002/index/snapshots/1/11 download_ms=3922 behind_ms=3923 since_publication_ms=3960
+2026-12-11T10:29:52.214394200Z,search-pc-1517,A,loaded,shard=1 version=12 epoch=2 books=150 bytes=148385792 from=http://10.22.146.123:7002/index/snapshots/1/12 download_ms=4201 behind_ms=4202 since_publication_ms=4239
+2026-12-11T10:32:11.948690800Z,search-pc-1517,A,loaded,shard=0 version=13 epoch=1 books=151 bytes=148631552 from=http://10.22.146.125:7002/index/snapshots/0/13 download_ms=3517 behind_ms=3517 since_publication_ms=3829
+2026-12-11T10:32:15.079885200Z,search-pc-1517,A,loaded,shard=0 version=14 epoch=1 books=159 bytes=157065216 from=http://10.22.146.125:7002/index/snapshots/0/14 download_ms=3063 behind_ms=3064 since_publication_ms=3886
+2026-12-11T10:32:19.580800600Z,search-pc-1517,A,loaded,shard=1 version=13 epoch=2 books=151 bytes=148668416 from=http://10.22.146.123:7002/index/snapshots/1/13 download_ms=4479 behind_ms=7606 since_publication_ms=9939
+2026-12-11T10:32:24.250780100Z,search-pc-1517,A,loaded,shard=0 version=15 epoch=1 books=179 bytes=177233920 from=http://10.22.146.125:7002/index/snapshots/0/15 download_ms=4421 behind_ms=4422 since_publication_ms=6933
+2026-12-11T10:32:35.366283700Z,search-pc-1517,A,loaded,shard=2 version=13 epoch=2 books=151 bytes=149499904 from=http://10.22.146.117:7002/index/snapshots/2/13 download_ms=10861 behind_ms=15531 since_publication_ms=15879
+2026-12-11T10:32:41.924992800Z,search-pc-1517,A,loaded,shard=0 version=17 epoch=1 books=200 bytes=197808128 from=http://10.22.146.125:7002/index/snapshots/0/17 download_ms=6524 behind_ms=6524 since_publication_ms=17271
+2026-12-11T10:32:47.602254600Z,search-pc-1517,A,loaded,shard=1 version=14 epoch=2 books=164 bytes=161439744 from=http://10.22.146.123:7002/index/snapshots/1/14 download_ms=4502 behind_ms=11044 since_publication_ms=14166
+2026-12-11T10:32:59.368861800Z,search-pc-1517,A,loaded,shard=3 version=14 epoch=3 books=171 bytes=169406464 from=http://10.22.146.124:7002/index/snapshots/3/14 download_ms=6426 behind_ms=23913 since_publication_ms=27130
+2026-12-11T10:33:00.309432300Z,search-pc-1517,A,loaded,shard=2 version=14 epoch=2 books=171 bytes=169603072 from=http://10.22.146.117:7002/index/snapshots/2/14 download_ms=918 behind_ms=919 since_publication_ms=8047
+2026-12-11T10:33:02.483534Z,search-pc-1517,A,loaded,shard=3 version=16 epoch=3 books=200 bytes=197877760 from=http://10.22.146.124:7002/index/snapshots/3/16 download_ms=2154 behind_ms=3094 since_publication_ms=15122
+2026-12-11T10:33:41.148676600Z,search-pc-1517,A,loaded,shard=1 version=15 epoch=2 books=184 bytes=181710848 from=http://10.22.146.123:7002/index/snapshots/1/15 download_ms=28203 behind_ms=28204 since_publication_ms=28239
+2026-12-11T10:33:44.123550100Z,search-pc-1517,A,loaded,shard=2 version=15 epoch=2 books=191 bytes=189030400 from=http://10.22.146.117:7002/index/snapshots/2/15 download_ms=1308 behind_ms=1308 since_publication_ms=1311
+2026-12-11T10:33:46.515054600Z,search-pc-1517,A,loaded,shard=1 version=16 epoch=2 books=200 bytes=197795840 from=http://10.22.146.123:7002/index/snapshots/1/16 download_ms=2220 behind_ms=2221 since_publication_ms=2262
+2026-12-11T10:33:51.119831400Z,search-pc-1517,A,loaded,shard=2 version=16 epoch=2 books=200 bytes=197754880 from=http://10.22.146.117:7002/index/snapshots/2/16 download_ms=1267 behind_ms=1267 since_publication_ms=1284
+2026-12-11T10:34:53.500378600Z,search-pc-1517,A,loaded,shard=0 version=18 epoch=1 books=201 bytes=198127616 from=http://10.22.146.125:7002/index/snapshots/0/18 download_ms=4663 behind_ms=4663 since_publication_ms=4972
+2026-12-11T10:34:54.508916Z,search-pc-1517,A,loaded,shard=2 version=17 epoch=2 books=201 bytes=199335936 from=http://10.22.146.117:7002/index/snapshots/2/17 download_ms=969 behind_ms=970 since_publication_ms=1683
+2026-12-11T10:34:56.782664500Z,search-pc-1517,A,loaded,shard=3 version=17 epoch=3 books=201 bytes=199139328 from=http://10.22.146.124:7002/index/snapshots/3/17 download_ms=2247 behind_ms=3252 since_publication_ms=6065
+2026-12-11T10:35:15.171321900Z,search-pc-1517,A,loaded,shard=0 version=19 epoch=1 books=221 bytes=217923584 from=http://10.22.146.125:7002/index/snapshots/0/19 download_ms=18352 behind_ms=18353 since_publication_ms=21196
+2026-12-11T10:35:18.456400200Z,search-pc-1517,A,loaded,shard=1 version=17 epoch=2 books=201 bytes=198647808 from=http://10.22.146.123:7002/index/snapshots/1/17 download_ms=3158 behind_ms=21539 since_publication_ms=21974
+2026-12-11T10:35:39.342484700Z,search-pc-1517,A,loaded,shard=0 version=21 epoch=1 books=250 bytes=247226368 from=http://10.22.146.125:7002/index/snapshots/0/21 download_ms=20729 behind_ms=20730 since_publication_ms=35688
+2026-12-11T10:35:41.390355800Z,search-pc-1517,A,loaded,shard=2 version=18 epoch=2 books=221 bytes=219078656 from=http://10.22.146.117:7002/index/snapshots/2/18 download_ms=1880 behind_ms=1881 since_publication_ms=3536
+2026-12-11T10:35:48.081415Z,search-pc-1517,A,loaded,shard=3 version=18 epoch=3 books=221 bytes=218943488 from=http://10.22.146.124:7002/index/snapshots/3/18 download_ms=6663 behind_ms=8712 since_publication_ms=24204
+2026-12-11T10:36:04.650522100Z,search-pc-1517,A,loaded,shard=1 version=18 epoch=2 books=221 bytes=218374144 from=http://10.22.146.123:7002/index/snapshots/1/18 download_ms=16544 behind_ms=16544 since_publication_ms=24027
+2026-12-11T10:36:09.002333600Z,search-pc-1517,A,loaded,shard=3 version=20 epoch=3 books=250 bytes=247263232 from=http://10.22.146.124:7002/index/snapshots/3/20 download_ms=4171 behind_ms=4171 since_publication_ms=7416
+2026-12-11T10:36:27.187458300Z,search-pc-1517,A,loaded,shard=1 version=19 epoch=2 books=241 bytes=238227456 from=http://10.22.146.123:7002/index/snapshots/1/19 download_ms=7681 behind_ms=7681 since_publication_ms=7713
+2026-12-11T10:36:29.366591600Z,search-pc-1517,A,loaded,shard=2 version=19 epoch=2 books=241 bytes=238858240 from=http://10.22.146.117:7002/index/snapshots/2/19 download_ms=2037 behind_ms=2037 since_publication_ms=5325
+2026-12-11T10:37:20.037200Z,search-pc-1517,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T10:37:22.566556900Z,search-pc-1517,A,loaded,shard=1 version=20 epoch=2 books=250 bytes=247267328 from=http://10.22.146.123:7002/index/snapshots/1/20 download_ms=32734 behind_ms=32734 since_publication_ms=32766
+2026-12-11T10:37:22.785427Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T10:37:24.163328800Z,search-pc-1517,A,loaded,shard=2 version=20 epoch=2 books=250 bytes=247263232 from=http://10.22.146.117:7002/index/snapshots/2/20 download_ms=1238 behind_ms=1239 since_publication_ms=1242
+2026-12-11T10:39:56.891516300Z,search-pc-1517,A,loaded,shard=0 version=22 epoch=1 books=251 bytes=247521280 from=http://10.22.146.125:7002/index/snapshots/0/22 download_ms=6919 behind_ms=6919 since_publication_ms=7220
+2026-12-11T10:40:10.643778100Z,search-pc-1517,A,loaded,shard=0 version=23 epoch=1 books=271 bytes=267354112 from=http://10.22.146.125:7002/index/snapshots/0/23 download_ms=13608 behind_ms=13609 since_publication_ms=14103
+2026-12-11T10:40:14.911859200Z,search-pc-1517,A,loaded,shard=2 version=21 epoch=2 books=251 bytes=247582720 from=http://10.22.146.117:7002/index/snapshots/2/21 download_ms=4239 behind_ms=17981 since_publication_ms=22385
+2026-12-11T10:40:18.220169300Z,search-pc-1517,A,loaded,shard=3 version=21 epoch=3 books=252 bytes=248336384 from=http://10.22.146.124:7002/index/snapshots/3/21 download_ms=3287 behind_ms=21296 since_publication_ms=25475
+2026-12-11T10:40:25.192810800Z,search-pc-1517,A,loaded,shard=0 version=25 epoch=1 books=300 bytes=296615936 from=http://10.22.146.125:7002/index/snapshots/0/25 download_ms=6864 behind_ms=6865 since_publication_ms=17728
+2026-12-11T10:40:37.564417800Z,search-pc-1517,A,loaded,shard=2 version=22 epoch=2 books=271 bytes=267333632 from=http://10.22.146.117:7002/index/snapshots/2/22 download_ms=12322 behind_ms=12323 since_publication_ms=18255
+2026-12-11T10:40:40.784512700Z,search-pc-1517,A,loaded,shard=3 version=22 epoch=3 books=272 bytes=269737984 from=http://10.22.146.124:7002/index/snapshots/3/22 download_ms=3164 behind_ms=15527 since_publication_ms=17250
+2026-12-11T10:40:57.387331400Z,search-pc-1517,A,loaded,shard=1 version=22 epoch=2 books=271 bytes=267558912 from=http://10.22.146.123:7002/index/snapshots/1/22 download_ms=16543 behind_ms=16544 since_publication_ms=18037
+2026-12-11T10:41:02.908051800Z,search-pc-1517,A,loaded,shard=3 version=23 epoch=3 books=292 bytes=288882688 from=http://10.22.146.124:7002/index/snapshots/3/23 download_ms=5375 behind_ms=5375 since_publication_ms=8461
+2026-12-11T10:41:16.500418100Z,search-pc-1517,A,loaded,shard=3 version=24 epoch=3 books=300 bytes=296669184 from=http://10.22.146.124:7002/index/snapshots/3/24 download_ms=11365 behind_ms=11365 since_publication_ms=14376
+2026-12-11T10:41:21.868310900Z,search-pc-1517,A,loaded,shard=2 version=23 epoch=2 books=291 bytes=286609408 from=http://10.22.146.117:7002/index/snapshots/2/23 download_ms=2563 behind_ms=2563 since_publication_ms=2580
+2026-12-11T10:41:36.557625800Z,search-pc-1517,A,loaded,shard=1 version=23 epoch=2 books=291 bytes=287125504 from=http://10.22.146.123:7002/index/snapshots/1/23 download_ms=14026 behind_ms=14033 since_publication_ms=14073
+2026-12-11T10:42:00.716335100Z,search-pc-1517,A,loaded,shard=2 version=24 epoch=2 books=300 bytes=296624128 from=http://10.22.146.117:7002/index/snapshots/2/24 download_ms=1800 behind_ms=1801 since_publication_ms=1803
+2026-12-11T10:42:31.704079600Z,search-pc-1517,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T10:42:34.867169200Z,search-pc-1517,A,loaded,shard=1 version=24 epoch=2 books=300 bytes=296722432 from=http://10.22.146.123:7002/index/snapshots/1/24 download_ms=32849 behind_ms=32852 since_publication_ms=33354
+2026-12-11T10:42:35.062035400Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T10:45:59.178929200Z,search-pc-1517,A,download_failed,"0:26 from http://10.22.146.125:7002/index/snapshots/0/26: fixed content-length: 298115072, bytes received: 203964280"
+2026-12-11T10:45:59.178929200Z,search-pc-1517,A,load_failed,"shard 0 v26: no holder could serve 0:26 (last error: fixed content-length: 298115072, bytes received: 203964280)"
+2026-12-11T10:46:15.303519600Z,search-pc-1517,A,download_failed,0:27 from http://10.22.146.125:7002/index/snapshots/0/27: Connection refused: getsockopt
+2026-12-11T10:46:20.527767400Z,search-pc-1517,A,download_failed,0:27 from http://10.22.146.125:7003/index/snapshots/0/27: Connection refused: getsockopt
+2026-12-11T10:46:20.527767400Z,search-pc-1517,A,load_failed,shard 0 v27: no holder could serve 0:27 (last error: Connection refused: getsockopt)
+2026-12-11T10:46:39.105034900Z,search-pc-1517,A,loaded,shard=1 version=25 epoch=2 books=301 bytes=297443328 from=http://10.22.146.123:7002/index/snapshots/1/25 download_ms=18530 behind_ms=29080 since_publication_ms=36725
+2026-12-11T10:46:40.031603200Z,search-pc-1517,A,not_ready,shard 0 behind version 27 for 30 s
+2026-12-11T10:46:43.203155Z,search-pc-1517,A,download_failed,0:27 from http://10.22.146.125:7002/index/snapshots/0/27: Connection refused: getsockopt
+2026-12-11T10:46:47.240858900Z,search-pc-1517,A,download_failed,0:27 from http://10.22.146.125:7003/index/snapshots/0/27: Connection refused: getsockopt
+2026-12-11T10:46:47.244858Z,search-pc-1517,A,load_failed,shard 0 v27: no holder could serve 0:27 (last error: Connection refused: getsockopt)
+2026-12-11T10:47:37.149635800Z,search-pc-1517,A,loaded,shard=2 version=25 epoch=2 books=301 bytes=298143744 from=http://10.22.146.117:7002/index/snapshots/2/25 download_ms=49869 behind_ms=57980 since_publication_ms=60224
+2026-12-11T10:48:37.180826500Z,search-pc-1517,A,download_failed,3:25 from http://10.22.146.124:7002/index/snapshots/3/25: Snapshot http://10.22.146.124:7002/index/snapshots/3/25 not received within PT1M
+2026-12-11T10:49:04.814153900Z,search-pc-1517,A,loaded,shard=3 version=25 epoch=3 books=301 bytes=297476096 from=http://10.22.146.124:7003/index/snapshots/3/25 download_ms=87621 behind_ms=145636 since_publication_ms=180222
+2026-12-11T10:49:05.030967200Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T10:49:35.030797100Z,search-pc-1517,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T10:49:54.381284500Z,search-pc-1517,A,loaded,shard=0 version=31 epoch=2 books=370 bytes=366747648 from=http://10.22.146.124:7002/index/snapshots/0/31 download_ms=49393 behind_ms=49393 since_publication_ms=69327
+2026-12-11T10:49:54.589611400Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T10:50:24.531885300Z,search-pc-1517,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T10:50:33.046511900Z,search-pc-1517,A,loaded,shard=0 version=35 epoch=2 books=450 bytes=444510208 from=http://10.22.146.124:7002/index/snapshots/0/35 download_ms=38521 behind_ms=38522 since_publication_ms=47837
+2026-12-11T10:50:49.227352100Z,search-pc-1517,A,loaded,shard=1 version=26 epoch=2 books=321 bytes=317206528 from=http://10.22.146.123:7002/index/snapshots/1/26 download_ms=15115 behind_ms=53744 since_publication_ms=77353
+2026-12-11T10:50:51.290409500Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T10:51:18.770794200Z,search-pc-1517,A,loaded,shard=0 version=41 epoch=2 books=518 bytes=510889984 from=http://10.22.146.124:7002/index/snapshots/0/41 download_ms=27603 behind_ms=27603 since_publication_ms=28540
+2026-12-11T10:51:40.260131700Z,search-pc-1517,A,loaded,shard=0 version=43 epoch=2 books=540 bytes=533340160 from=http://10.22.146.124:7002/index/snapshots/0/43 download_ms=21375 behind_ms=21375 since_publication_ms=25619
+2026-12-11T10:51:49.656290900Z,search-pc-1517,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T10:51:57.465423100Z,search-pc-1517,A,loaded,shard=2 version=26 epoch=2 books=321 bytes=317931520 from=http://10.22.146.117:7002/index/snapshots/2/26 download_ms=17170 behind_ms=38659 since_publication_ms=58992
+2026-12-11T10:51:57.529421Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T10:52:27.529885Z,search-pc-1517,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T10:52:37.424112Z,search-pc-1517,A,loaded,shard=0 version=44 epoch=2 books=550 bytes=543711232 from=http://10.22.146.124:7002/index/snapshots/0/44 download_ms=39897 behind_ms=39898 since_publication_ms=72030
+2026-12-11T10:52:41.436607500Z,search-pc-1517,A,loaded,shard=3 version=26 epoch=4 books=321 bytes=317775872 from=http://10.22.146.123:7002/index/snapshots/3/26 download_ms=3995 behind_ms=43953 since_publication_ms=67402
+2026-12-11T10:52:41.529169300Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T10:52:53.532193400Z,search-pc-1517,A,loaded,shard=1 version=28 epoch=3 books=361 bytes=356839424 from=http://10.22.146.124:7002/index/snapshots/1/28 download_ms=11986 behind_ms=11986 since_publication_ms=18914
+2026-12-11T10:53:05.908035400Z,search-pc-1517,A,loaded,shard=1 version=29 epoch=4 books=381 bytes=376635392 from=http://10.22.146.125:7002/index/snapshots/1/29 download_ms=12268 behind_ms=12269 since_publication_ms=15135
+2026-12-11T10:53:13.904970900Z,search-pc-1517,A,loaded,shard=1 version=30 epoch=4 books=401 bytes=395112448 from=http://10.22.146.125:7002/index/snapshots/1/30 download_ms=7905 behind_ms=7905 since_publication_ms=12363
+2026-12-11T10:53:34.879215500Z,search-pc-1517,A,loaded,shard=1 version=31 epoch=4 books=421 bytes=414773248 from=http://10.22.146.125:7002/index/snapshots/1/31 download_ms=20926 behind_ms=20927 since_publication_ms=23316
+2026-12-11T10:53:38.741462900Z,search-pc-1517,A,loaded,shard=3 version=27 epoch=5 books=341 bytes=337727488 from=http://10.22.146.123:7002/index/snapshots/3/27 download_ms=3831 behind_ms=24806 since_publication_ms=30521
+2026-12-11T10:53:57.683617600Z,search-pc-1517,A,loaded,shard=1 version=33 epoch=4 books=445 bytes=439083008 from=http://10.22.146.125:7002/index/snapshots/1/33 download_ms=18882 behind_ms=18882 since_publication_ms=28308
+2026-12-11T10:54:19.072784400Z,search-pc-1517,A,loaded,shard=1 version=35 epoch=4 books=481 bytes=474198016 from=http://10.22.146.125:7002/index/snapshots/1/35 download_ms=21330 behind_ms=21331 since_publication_ms=30505
+2026-12-11T10:54:21.155215600Z,search-pc-1517,A,loaded,shard=2 version=27 epoch=3 books=341 bytes=338665472 from=http://10.22.146.117:7002/index/snapshots/2/27 download_ms=2026 behind_ms=23413 since_publication_ms=41878
+2026-12-11T10:54:52.132038800Z,search-pc-1517,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T10:55:00.552337600Z,search-pc-1517,A,download_failed,"1:38 from http://10.22.146.125:7002/index/snapshots/1/38: fixed content-length: 533766144, bytes received: 172621824"
+2026-12-11T10:55:00.553311900Z,search-pc-1517,A,load_failed,"shard 1 v38: no holder could serve 1:38 (last error: fixed content-length: 533766144, bytes received: 172621824)"
+2026-12-11T10:55:00.779244900Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T10:55:11.425347800Z,search-pc-1517,A,loaded,shard=1 version=39 epoch=4 books=550 bytes=543744000 from=http://10.22.146.125:7002/index/snapshots/1/39 download_ms=10759 behind_ms=10759 since_publication_ms=44299
+2026-12-11T10:55:30.778555300Z,search-pc-1517,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T10:55:32.647531Z,search-pc-1517,A,loaded,shard=3 version=28 epoch=5 books=361 bytes=357281792 from=http://10.22.146.123:7002/index/snapshots/3/28 download_ms=21189 behind_ms=32059 since_publication_ms=52863
+2026-12-11T10:55:32.777916300Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T10:55:35.412526500Z,search-pc-1517,A,loaded,shard=2 version=28 epoch=3 books=361 bytes=356851712 from=http://10.22.146.117:7002/index/snapshots/2/28 download_ms=2645 behind_ms=2645 since_publication_ms=33556
+2026-12-11T10:55:42.751766100Z,search-pc-1517,A,loaded,shard=2 version=29 epoch=3 books=381 bytes=378200064 from=http://10.22.146.117:7002/index/snapshots/2/29 download_ms=3618 behind_ms=3619 since_publication_ms=3622
+2026-12-11T10:55:59.735887500Z,search-pc-1517,A,loaded,shard=3 version=29 epoch=5 books=381 bytes=375812096 from=http://10.22.146.123:7002/index/snapshots/3/29 download_ms=15554 behind_ms=15560 since_publication_ms=15596
+2026-12-11T10:56:24.770630200Z,search-pc-1517,A,loaded,shard=2 version=30 epoch=3 books=401 bytes=396324864 from=http://10.22.146.117:7002/index/snapshots/2/30 download_ms=3809 behind_ms=3810 since_publication_ms=3812
+2026-12-11T10:56:45.055660200Z,search-pc-1517,A,loaded,shard=3 version=30 epoch=5 books=401 bytes=397602816 from=http://10.22.146.123:7002/index/snapshots/3/30 download_ms=16848 behind_ms=16848 since_publication_ms=16884
+2026-12-11T10:57:22.899428200Z,search-pc-1517,A,loaded,shard=2 version=31 epoch=3 books=421 bytes=417816576 from=http://10.22.146.117:7002/index/snapshots/2/31 download_ms=2786 behind_ms=2786 since_publication_ms=2788
+2026-12-11T10:57:54.492983Z,search-pc-1517,A,not_ready,manifest not read for 31 s: cannot tell whether the local copies are current
+2026-12-11T10:57:58.777683700Z,search-pc-1517,A,download_failed,"3:31 from http://10.22.146.123:7002/index/snapshots/3/31: fixed content-length: 416333824, bytes received: 196050944"
+2026-12-11T10:57:58.777683700Z,search-pc-1517,A,load_failed,"shard 3 v31: no holder could serve 3:31 (last error: fixed content-length: 416333824, bytes received: 196050944)"
+2026-12-11T10:58:03.370064700Z,search-pc-1517,A,loaded,shard=3 version=31 epoch=5 books=421 bytes=416333824 from=http://10.22.146.123:7002/index/snapshots/3/31 download_ms=4544 behind_ms=39897 since_publication_ms=39927
+2026-12-11T10:58:03.526792300Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T10:58:31.389510200Z,search-pc-1517,A,loaded,shard=3 version=32 epoch=5 books=441 bytes=437497856 from=http://10.22.146.123:7002/index/snapshots/3/32 download_ms=8292 behind_ms=8293 since_publication_ms=8315
+2026-12-11T10:58:34.615961500Z,search-pc-1517,A,loaded,shard=2 version=32 epoch=3 books=436 bytes=432697344 from=http://10.22.146.117:7002/index/snapshots/2/32 download_ms=3112 behind_ms=3112 since_publication_ms=10832
+2026-12-11T10:59:03.615615300Z,search-pc-1517,A,loaded,shard=3 version=33 epoch=5 books=461 bytes=456151040 from=http://10.22.146.123:7002/index/snapshots/3/33 download_ms=10280 behind_ms=10281 since_publication_ms=10303
+2026-12-11T10:59:22.765108200Z,search-pc-1517,A,loaded,shard=2 version=33 epoch=3 books=441 bytes=437006336 from=http://10.22.146.117:7002/index/snapshots/2/33 download_ms=19080 behind_ms=19084 since_publication_ms=21509
+2026-12-11T10:59:41.306411300Z,search-pc-1517,A,loaded,shard=2 version=34 epoch=3 books=461 bytes=457371648 from=http://10.22.146.117:7002/index/snapshots/2/34 download_ms=3843 behind_ms=3844 since_publication_ms=3845
+2026-12-11T10:59:57.084160800Z,search-pc-1517,A,loaded,shard=2 version=35 epoch=3 books=481 bytes=476450816 from=http://10.22.146.117:7002/index/snapshots/2/35 download_ms=3310 behind_ms=3311 since_publication_ms=3313
+2026-12-11T11:00:39.275892500Z,search-pc-1517,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T11:00:49.976399200Z,search-pc-1517,A,download_failed,"3:34 from http://10.22.146.123:7002/index/snapshots/3/34: fixed content-length: 476409856, bytes received: 294060032"
+2026-12-11T11:00:49.976399200Z,search-pc-1517,A,load_failed,"shard 3 v34: no holder could serve 3:34 (last error: fixed content-length: 476409856, bytes received: 294060032)"
+2026-12-11T11:00:59.747186200Z,search-pc-1517,A,loaded,shard=3 version=34 epoch=5 books=481 bytes=476409856 from=http://10.22.146.123:7002/index/snapshots/3/34 download_ms=9732 behind_ms=50481 since_publication_ms=50596
+2026-12-11T11:00:59.775940500Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T11:01:03.038503700Z,search-pc-1517,A,loaded,shard=2 version=36 epoch=3 books=501 bytes=496271360 from=http://10.22.146.117:7002/index/snapshots/2/36 download_ms=3146 behind_ms=3153 since_publication_ms=11427
+2026-12-11T11:01:34.818763400Z,search-pc-1517,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T11:02:05.050360Z,search-pc-1517,A,loaded,shard=3 version=35 epoch=5 books=501 bytes=496062464 from=http://10.22.146.123:7002/index/snapshots/3/35 download_ms=30104 behind_ms=65163 since_publication_ms=65237
+2026-12-11T11:02:05.302545200Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T11:02:13.977873900Z,search-pc-1517,A,loaded,shard=2 version=37 epoch=3 books=521 bytes=515960832 from=http://10.22.146.117:7002/index/snapshots/2/37 download_ms=7878 behind_ms=7881 since_publication_ms=8132
+2026-12-11T11:02:35.227396900Z,search-pc-1517,A,loaded,shard=3 version=36 epoch=5 books=521 bytes=516661248 from=http://10.22.146.123:7002/index/snapshots/3/36 download_ms=15530 behind_ms=29122 since_publication_ms=34188
+2026-12-11T11:02:42.030339400Z,search-pc-1517,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T11:02:42.482327600Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T11:03:01.970672200Z,search-pc-1517,A,loaded,shard=3 version=37 epoch=5 books=541 bytes=534691840 from=http://10.22.146.123:7002/index/snapshots/3/37 download_ms=16791 behind_ms=16791 since_publication_ms=16812
+2026-12-11T11:03:37.748459700Z,search-pc-1517,A,loaded,shard=2 version=38 epoch=3 books=541 bytes=535597056 from=http://10.22.146.117:7002/index/snapshots/2/38 download_ms=8328 behind_ms=8328 since_publication_ms=8330
+2026-12-11T11:04:07.405877100Z,search-pc-1517,A,loaded,shard=3 version=38 epoch=5 books=550 bytes=543752192 from=http://10.22.146.123:7002/index/snapshots/3/38 download_ms=28547 behind_ms=28549 since_publication_ms=34442
+2026-12-11T11:04:16.433048400Z,search-pc-1517,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T11:04:17.066586600Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T11:04:32.952499300Z,search-pc-1517,A,loaded,shard=2 version=39 epoch=3 books=550 bytes=543813632 from=http://10.22.146.117:7002/index/snapshots/2/39 download_ms=9459 behind_ms=9459 since_publication_ms=9461
+2026-12-11T11:05:08.274155600Z,search-pc-1517,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T11:05:18.459937900Z,search-pc-1517,A,download_failed,"3:39 from http://10.22.146.123:7002/index/snapshots/3/39: fixed content-length: 543752192, bytes received: 386760704"
+2026-12-11T11:05:18.459937900Z,search-pc-1517,A,load_failed,"shard 3 v39: no holder could serve 3:39 (last error: fixed content-length: 543752192, bytes received: 386760704)"
+2026-12-11T11:05:24.901940300Z,search-pc-1517,A,loaded,shard=3 version=39 epoch=5 books=550 bytes=543752192 from=http://10.22.146.123:7002/index/snapshots/3/39 download_ms=6368 behind_ms=46807 since_publication_ms=59480
+2026-12-11T11:05:25.024570400Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T11:05:46.828643700Z,search-pc-1517,A,loaded,shard=3 version=40 epoch=5 books=550 bytes=543752192 from=http://10.22.146.123:7002/index/snapshots/3/40 download_ms=17845 behind_ms=17845 since_publication_ms=17864
+2026-12-11T11:06:08.325259900Z,search-pc-1517,A,loaded,shard=2 version=40 epoch=3 books=550 bytes=543813632 from=http://10.22.146.117:7002/index/snapshots/2/40 download_ms=21427 behind_ms=21431 since_publication_ms=23010
+2026-12-11T11:06:33.925142100Z,search-pc-1517,A,loaded,shard=3 version=41 epoch=5 books=550 bytes=543752192 from=http://10.22.146.123:7002/index/snapshots/3/41 download_ms=15464 behind_ms=15464 since_publication_ms=15483
+2026-12-11T11:06:46.916964800Z,search-pc-1517,A,loaded,shard=2 version=41 epoch=3 books=550 bytes=543813632 from=http://10.22.146.117:7002/index/snapshots/2/41 download_ms=9597 behind_ms=9597 since_publication_ms=9600
+2026-12-11T11:07:26.800962600Z,search-pc-1517,A,loaded,shard=3 version=42 epoch=5 books=550 bytes=543752192 from=http://10.22.146.123:7002/index/snapshots/3/42 download_ms=22810 behind_ms=22810 since_publication_ms=22828
+2026-12-11T11:07:52.093658200Z,search-pc-1517,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T11:07:52.321613500Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T11:07:57.468889800Z,search-pc-1517,A,loaded,shard=2 version=42 epoch=3 books=550 bytes=543813632 from=http://10.22.146.117:7002/index/snapshots/2/42 download_ms=2882 behind_ms=2882 since_publication_ms=2884
+2026-12-11T11:08:24.977605900Z,search-pc-1517,A,loaded,shard=3 version=43 epoch=5 books=550 bytes=543752192 from=http://10.22.146.123:7002/index/snapshots/3/43 download_ms=22053 behind_ms=22055 since_publication_ms=22076
+2026-12-11T11:08:56.342674600Z,search-pc-1517,A,loaded,shard=2 version=43 epoch=3 books=550 bytes=543813632 from=http://10.22.146.117:7002/index/snapshots/2/43 download_ms=7175 behind_ms=7176 since_publication_ms=7178
+2026-12-11T11:09:30.639279300Z,search-pc-1517,A,loaded,shard=2 version=44 epoch=3 books=550 bytes=543813632 from=http://10.22.146.117:7002/index/snapshots/2/44 download_ms=9782 behind_ms=9782 since_publication_ms=9784
+2026-12-11T11:10:05.818616400Z,search-pc-1517,A,loaded,shard=2 version=45 epoch=3 books=550 bytes=543813632 from=http://10.22.146.117:7002/index/snapshots/2/45 download_ms=4197 behind_ms=4197 since_publication_ms=4200
+2026-12-11T11:13:06.517985700Z,search-pc-1517,A,consul_deregistered,search-pc-1517
+2026-12-11T11:16:23.230490800Z,search-pc-1517,A,not_ready,manifest not read yet
+2026-12-11T11:16:23.439587500Z,search-pc-1517,A,started,design=A url=http://10.22.146.117:7003 hazelcast=[10.22.146.117]:5701
+2026-12-11T11:16:23.534017200Z,search-pc-1517,A,consul_registered,zcj-search search-pc-1517 at 10.22.146.117:7003
+2026-12-11T11:16:40.978922600Z,search-pc-1517,A,ready,no shard published yet (empty index)
+2026-12-11T11:18:02.254571500Z,search-pc-1517,A,consul_deregistered,search-pc-1517
+2026-12-11T11:19:55.470324300Z,search-pc-1517,A,ready,no shard published yet (empty index)
+2026-12-11T11:19:55.599618900Z,search-pc-1517,A,started,design=A url=http://10.22.146.117:7003 hazelcast=[10.22.146.117]:5702
+2026-12-11T11:19:55.721493200Z,search-pc-1517,A,consul_registered,zcj-search search-pc-1517 at 10.22.146.117:7003
+2026-12-11T11:21:06.470729400Z,search-pc-1517,A,not_ready,shard 1 not loaded yet
+2026-12-11T11:21:06.604478300Z,search-pc-1517,A,loaded,shard=1 version=1 epoch=2 books=1 bytes=843776 from=http://10.22.146.125:7002/index/snapshots/1/1 download_ms=363 behind_ms=372 since_publication_ms=899
+2026-12-11T11:21:06.720162300Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T11:21:06.959046400Z,search-pc-1517,A,loaded,shard=2 version=1 epoch=2 books=1 bytes=1519616 from=http://10.22.146.124:7002/index/snapshots/2/1 download_ms=177 behind_ms=178 since_publication_ms=174
+2026-12-11T11:21:06.971044100Z,search-pc-1517,A,not_ready,shard 3 not loaded yet
+2026-12-11T11:21:07.120784400Z,search-pc-1517,A,loaded,shard=3 version=1 epoch=3 books=2 bytes=2326528 from=http://10.22.146.117:7002/index/snapshots/3/1 download_ms=150 behind_ms=150 since_publication_ms=303
+2026-12-11T11:21:07.631153900Z,search-pc-1517,A,loaded,shard=0 version=1 epoch=1 books=1 bytes=335872 from=http://10.22.146.123:7002/index/snapshots/0/1 download_ms=504 behind_ms=504 since_publication_ms=635
+2026-12-11T11:21:07.720180300Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T11:21:08.174164100Z,search-pc-1517,A,loaded,shard=1 version=2 epoch=2 books=13 bytes=12128256 from=http://10.22.146.125:7002/index/snapshots/1/2 download_ms=533 behind_ms=534 since_publication_ms=914
+2026-12-11T11:21:12.934330300Z,search-pc-1517,A,loaded,shard=1 version=3 epoch=2 books=33 bytes=31723520 from=http://10.22.146.125:7002/index/snapshots/1/3 download_ms=1837 behind_ms=1839 since_publication_ms=2103
+2026-12-11T11:21:13.319407100Z,search-pc-1517,A,loaded,shard=2 version=2 epoch=2 books=21 bytes=21299200 from=http://10.22.146.124:7002/index/snapshots/2/2 download_ms=355 behind_ms=359 since_publication_ms=1374
+2026-12-11T11:21:13.502117100Z,search-pc-1517,A,loaded,shard=3 version=2 epoch=3 books=22 bytes=22118400 from=http://10.22.146.117:7002/index/snapshots/3/2 download_ms=178 behind_ms=547 since_publication_ms=1391
+2026-12-11T11:21:17.566548Z,search-pc-1517,A,loaded,shard=1 version=4 epoch=2 books=53 bytes=51892224 from=http://10.22.146.125:7002/index/snapshots/1/4 download_ms=1191 behind_ms=1192 since_publication_ms=1450
+2026-12-11T11:21:18.806332200Z,search-pc-1517,A,loaded,shard=2 version=3 epoch=2 books=41 bytes=39424000 from=http://10.22.146.124:7002/index/snapshots/2/3 download_ms=793 behind_ms=793 since_publication_ms=785
+2026-12-11T11:21:19.482203800Z,search-pc-1517,A,loaded,shard=3 version=3 epoch=3 books=42 bytes=41877504 from=http://10.22.146.117:7002/index/snapshots/3/3 download_ms=349 behind_ms=350 since_publication_ms=357
+2026-12-11T11:21:21.143300400Z,search-pc-1517,A,loaded,shard=0 version=2 epoch=1 books=21 bytes=19734528 from=http://10.22.146.123:7002/index/snapshots/0/2 download_ms=518 behind_ms=519 since_publication_ms=815
+2026-12-11T11:21:23.899001600Z,search-pc-1517,A,loaded,shard=1 version=5 epoch=2 books=73 bytes=72458240 from=http://10.22.146.125:7002/index/snapshots/1/5 download_ms=2149 behind_ms=2151 since_publication_ms=2409
+2026-12-11T11:21:27.165521500Z,search-pc-1517,A,loaded,shard=2 version=4 epoch=2 books=61 bytes=60215296 from=http://10.22.146.124:7002/index/snapshots/2/4 download_ms=1198 behind_ms=1199 since_publication_ms=1408
+2026-12-11T11:21:27.611842Z,search-pc-1517,A,loaded,shard=3 version=4 epoch=3 books=62 bytes=61480960 from=http://10.22.146.117:7002/index/snapshots/3/4 download_ms=365 behind_ms=366 since_publication_ms=395
+2026-12-11T11:21:30.287460900Z,search-pc-1517,A,loaded,shard=1 version=6 epoch=2 books=93 bytes=91230208 from=http://10.22.146.125:7002/index/snapshots/1/6 download_ms=2641 behind_ms=2647 since_publication_ms=3174
+2026-12-11T11:21:33.892563800Z,search-pc-1517,A,loaded,shard=0 version=3 epoch=1 books=41 bytes=40693760 from=http://10.22.146.123:7002/index/snapshots/0/3 download_ms=944 behind_ms=945 since_publication_ms=959
+2026-12-11T11:21:36.286561700Z,search-pc-1517,A,loaded,shard=1 version=7 epoch=2 books=113 bytes=112394240 from=http://10.22.146.125:7002/index/snapshots/1/7 download_ms=2363 behind_ms=2366 since_publication_ms=2921
+2026-12-11T11:21:37.833966500Z,search-pc-1517,A,loaded,shard=2 version=5 epoch=2 books=81 bytes=80674816 from=http://10.22.146.124:7002/index/snapshots/2/5 download_ms=1523 behind_ms=1524 since_publication_ms=3228
+2026-12-11T11:21:38.405556100Z,search-pc-1517,A,loaded,shard=3 version=5 epoch=3 books=82 bytes=80760832 from=http://10.22.146.117:7002/index/snapshots/3/5 download_ms=545 behind_ms=2081 since_publication_ms=2825
+2026-12-11T11:21:43.995338600Z,search-pc-1517,A,loaded,shard=1 version=8 epoch=2 books=133 bytes=130752512 from=http://10.22.146.125:7002/index/snapshots/1/8 download_ms=3636 behind_ms=3636 since_publication_ms=3894
+2026-12-11T11:21:44.724317600Z,search-pc-1517,A,loaded,shard=0 version=4 epoch=1 books=61 bytes=59506688 from=http://10.22.146.123:7002/index/snapshots/0/4 download_ms=716 behind_ms=717 since_publication_ms=2960
+2026-12-11T11:22:00.808936300Z,search-pc-1517,A,loaded,shard=2 version=6 epoch=2 books=101 bytes=100421632 from=http://10.22.146.124:7002/index/snapshots/2/6 download_ms=15917 behind_ms=15917 since_publication_ms=16101
+2026-12-11T11:22:02.812434600Z,search-pc-1517,A,loaded,shard=1 version=10 epoch=2 books=173 bytes=171253760 from=http://10.22.146.125:7002/index/snapshots/1/10 download_ms=1974 behind_ms=1974 since_publication_ms=6517
+2026-12-11T11:22:04.753797800Z,search-pc-1517,A,loaded,shard=2 version=7 epoch=2 books=121 bytes=119717888 from=http://10.22.146.124:7002/index/snapshots/2/7 download_ms=1914 behind_ms=3923 since_publication_ms=11072
+2026-12-11T11:22:07.746291100Z,search-pc-1517,A,loaded,shard=1 version=11 epoch=2 books=193 bytes=189493248 from=http://10.22.146.125:7002/index/snapshots/1/11 download_ms=2959 behind_ms=2959 since_publication_ms=4652
+2026-12-11T11:22:09.260389800Z,search-pc-1517,A,loaded,shard=2 version=8 epoch=2 books=141 bytes=139788288 from=http://10.22.146.124:7002/index/snapshots/2/8 download_ms=1502 behind_ms=4477 since_publication_ms=7249
+2026-12-11T11:22:09.714056600Z,search-pc-1517,A,loaded,shard=3 version=6 epoch=3 books=102 bytes=100696064 from=http://10.22.146.117:7002/index/snapshots/3/6 download_ms=445 behind_ms=4934 since_publication_ms=7868
+2026-12-11T11:22:12.428656Z,search-pc-1517,A,download_failed,"1:12 from http://10.22.146.125:7002/index/snapshots/1/12: fixed content-length: 209600512, bytes received: 144763996"
+2026-12-11T11:22:12.430627200Z,search-pc-1517,A,load_failed,"shard 1 v12: no holder could serve 1:12 (last error: fixed content-length: 209600512, bytes received: 144763996)"
+2026-12-11T11:22:23.430551800Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:22:27.514066700Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:22:27.514066700Z,search-pc-1517,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:22:29.747932100Z,search-pc-1517,A,loaded,shard=2 version=9 epoch=2 books=161 bytes=159248384 from=http://10.22.146.124:7002/index/snapshots/2/9 download_ms=2193 behind_ms=10345 since_publication_ms=18374
+2026-12-11T11:22:31.775080Z,search-pc-1517,A,loaded,shard=3 version=7 epoch=3 books=122 bytes=120786944 from=http://10.22.146.117:7002/index/snapshots/3/7 download_ms=1779 behind_ms=12167 since_publication_ms=19539
+2026-12-11T11:22:35.846187700Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:22:39.887740700Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:22:39.887740700Z,search-pc-1517,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:22:39.970660Z,search-pc-1517,A,not_ready,shard 1 behind version 12 for 30 s
+2026-12-11T11:22:41.485912300Z,search-pc-1517,A,loaded,shard=0 version=5 epoch=1 books=81 bytes=79765504 from=http://10.22.146.123:7002/index/snapshots/0/5 download_ms=1568 behind_ms=1571 since_publication_ms=1668
+2026-12-11T11:22:45.515745300Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:22:49.565006500Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:22:49.565006500Z,search-pc-1517,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:22:53.631045Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:22:57.690272400Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:22:57.690272400Z,search-pc-1517,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:23:02.338857300Z,search-pc-1517,A,loaded,shard=2 version=10 epoch=2 books=181 bytes=178331648 from=http://10.22.146.124:7002/index/snapshots/2/10 download_ms=4627 behind_ms=12750 since_publication_ms=13788
+2026-12-11T11:23:02.951797Z,search-pc-1517,A,loaded,shard=3 version=8 epoch=3 books=142 bytes=139857920 from=http://10.22.146.117:7002/index/snapshots/3/8 download_ms=603 behind_ms=13374 since_publication_ms=21048
+2026-12-11T11:23:04.073401300Z,search-pc-1517,A,loaded,shard=0 version=6 epoch=1 books=101 bytes=99213312 from=http://10.22.146.123:7002/index/snapshots/0/6 download_ms=1111 behind_ms=1111 since_publication_ms=4827
+2026-12-11T11:23:08.167155300Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:23:12.227802800Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:23:12.227802800Z,search-pc-1517,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:23:14.609340700Z,search-pc-1517,A,loaded,shard=2 version=11 epoch=2 books=201 bytes=197996544 from=http://10.22.146.124:7002/index/snapshots/2/11 download_ms=2360 behind_ms=11635 since_publication_ms=17473
+2026-12-11T11:23:18.662639800Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:23:22.727375800Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:23:22.727375800Z,search-pc-1517,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:23:24.692786500Z,search-pc-1517,A,loaded,shard=3 version=9 epoch=3 books=162 bytes=160997376 from=http://10.22.146.117:7002/index/snapshots/3/9 download_ms=1847 behind_ms=9963 since_publication_ms=20571
+2026-12-11T11:23:28.798776800Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:23:32.901222600Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:23:32.901222600Z,search-pc-1517,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:23:35.516476600Z,search-pc-1517,A,loaded,shard=3 version=10 epoch=3 books=182 bytes=180518912 from=http://10.22.146.117:7002/index/snapshots/3/10 download_ms=2492 behind_ms=10698 since_publication_ms=17097
+2026-12-11T11:23:41.956461600Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:23:46.034512700Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:23:46.034512700Z,search-pc-1517,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:23:48.636221300Z,search-pc-1517,A,loaded,shard=2 version=13 epoch=2 books=241 bytes=238194688 from=http://10.22.146.124:7002/index/snapshots/2/13 download_ms=2579 behind_ms=10734 since_publication_ms=15105
+2026-12-11T11:23:52.700681300Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:23:56.743969100Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:23:56.743969100Z,search-pc-1517,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:24:08.072504200Z,search-pc-1517,A,loaded,shard=2 version=14 epoch=2 books=250 bytes=247259136 from=http://10.22.146.124:7002/index/snapshots/2/14 download_ms=11221 behind_ms=19327 since_publication_ms=28424
+2026-12-11T11:24:12.386414400Z,search-pc-1517,A,loaded,shard=3 version=11 epoch=3 books=202 bytes=200376320 from=http://10.22.146.117:7002/index/snapshots/3/11 download_ms=4210 behind_ms=23645 since_publication_ms=31117
+2026-12-11T11:24:16.454414800Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:24:20.554058700Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:24:20.554058700Z,search-pc-1517,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:24:21.813682100Z,search-pc-1517,A,loaded,shard=3 version=12 epoch=3 books=222 bytes=220385280 from=http://10.22.146.117:7002/index/snapshots/3/12 download_ms=1139 behind_ms=9305 since_publication_ms=29399
+2026-12-11T11:24:25.859541900Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:24:29.922797Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:24:29.922797Z,search-pc-1517,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:24:34.006431800Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:24:38.075887Z,search-pc-1517,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:24:38.075887Z,search-pc-1517,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:28:37.852237Z,search-pc-1517,A,not_ready,shard 1 not loaded yet
+2026-12-11T11:28:37.857243900Z,search-pc-1517,A,started,design=A url=http://10.22.146.117:7003 hazelcast=[10.22.146.117]:5702
+2026-12-11T11:28:37.947473600Z,search-pc-1517,A,consul_registered,zcj-search search-pc-1517 at 10.22.146.117:7003
+2026-12-11T11:28:41.790027200Z,search-pc-1517,A,loaded,shard=0 version=14 epoch=1 books=250 bytes=247222272 from=http://10.22.146.123:7002/index/snapshots/0/14 download_ms=4051 behind_ms=4060 since_publication_ms=49769
+2026-12-11T11:28:53.296438800Z,search-pc-1517,A,loaded,shard=1 version=15 epoch=3 books=250 bytes=247263232 from=http://10.22.146.123:7002/index/snapshots/1/15 download_ms=11504 behind_ms=15716 since_publication_ms=189279
+2026-12-11T11:28:56.075999100Z,search-pc-1517,A,loaded,shard=2 version=14 epoch=2 books=250 bytes=247259136 from=http://10.22.146.124:7002/index/snapshots/2/14 download_ms=2778 behind_ms=18496 since_publication_ms=316534
+2026-12-11T11:28:58.719807800Z,search-pc-1517,A,loaded,shard=3 version=15 epoch=4 books=250 bytes=247259136 from=http://10.22.146.124:7002/index/snapshots/3/15 download_ms=2642 behind_ms=21139 since_publication_ms=168653
+2026-12-11T11:28:58.850728700Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T11:32:42.274562100Z,search-pc-1517,A,consul_deregistered,search-pc-1517
+2026-12-11T11:37:07.320571300Z,search-pc-1517,B,ready,every partition of the index has an owner
+2026-12-11T11:37:07.447704200Z,search-pc-1517,B,started,design=B url=http://10.22.146.117:7003 hazelcast=[10.22.146.117]:5702
+2026-12-11T11:37:07.619254900Z,search-pc-1517,B,consul_registered,zcj-search search-pc-1517 at 10.22.146.117:7003
+2026-12-11T11:54:49.380524800Z,search-pc-1517,B,not_ready,45 partitions have no owner
+2026-12-11T11:54:56.544755700Z,search-pc-1517,B,ready,every partition of the index has an owner
+2026-12-11T11:58:47.912578700Z,search-pc-1517,B,not_ready,45 partitions have no owner
+2026-12-11T12:09:21.979753400Z,search-pc-1517,B,consul_deregistered,search-pc-1517
+2026-12-11T12:12:19.259348700Z,search-pc-1517,B,ready,every partition of the index has an owner
+2026-12-11T12:12:19.384239700Z,search-pc-1517,B,started,design=B url=http://10.22.146.117:7003 hazelcast=[10.22.146.117]:5702
+2026-12-11T12:12:19.470309400Z,search-pc-1517,B,consul_registered,zcj-search search-pc-1517 at 10.22.146.117:7003
+2026-12-11T12:14:17.526458400Z,search-pc-1517,B,not_ready,90 partitions have no owner
+2026-12-11T12:14:18.508832200Z,search-pc-1517,B,ready,every partition of the index has an owner
+2026-12-11T12:17:43.655539800Z,search-pc-1517,B,not_ready,91 partitions have no owner
+2026-12-11T12:27:21.656225900Z,search-pc-1517,B,ready,every partition of the index has an owner
+2026-12-11T12:27:21.867694200Z,search-pc-1517,B,started,design=B url=http://10.22.146.117:7003 hazelcast=[10.22.146.117]:5702
+2026-12-11T12:27:21.960574Z,search-pc-1517,B,consul_registered,zcj-search search-pc-1517 at 10.22.146.117:7003
+2026-12-11T12:36:09.729439800Z,search-pc-1517,B,not_ready,no data member holds the index
+2026-12-11T13:17:42.634179700Z,search-pc-1517,B,ready,every partition of the index has an owner
+2026-12-11T13:17:42.888822900Z,search-pc-1517,B,started,design=B url=http://10.22.146.117:7003 hazelcast=[10.22.146.117]:5702
+2026-12-11T13:17:43.010552700Z,search-pc-1517,B,consul_registered,zcj-search search-pc-1517 at 10.22.146.117:7003
+2026-12-11T13:18:48.345130500Z,search-pc-1517,B,not_ready,no data member holds the index
+2026-12-11T13:23:29.131295700Z,search-pc-1517,B,consul_deregistered,search-pc-1517
+2026-12-11T13:26:25.041819600Z,search-pc-1517,B,started,design=B url=http://10.22.146.117:7003 hazelcast=[10.22.146.117]:5702
+2026-12-11T13:26:25.143344400Z,search-pc-1517,B,consul_registered,zcj-search search-pc-1517 at 10.22.146.117:7003
+2026-12-11T13:26:32.242852700Z,search-pc-1517,B,ready,every partition of the index has an owner
+2026-12-11T13:30:00.810134900Z,search-pc-1517,B,started,design=B url=http://10.22.146.117:7003 hazelcast=[10.22.146.117]:5702
+2026-12-11T13:30:00.831334900Z,search-pc-1517,B,ready,every partition of the index has an owner
+2026-12-11T13:30:00.948337600Z,search-pc-1517,B,consul_registered,zcj-search search-pc-1517 at 10.22.146.117:7003
+2026-12-11T13:47:23.312254700Z,search-pc-1517,B,consul_deregistered,search-pc-1517
+2026-12-11T15:27:00.234248900Z,search-pc-1517,A,ready,no shard published yet (empty index)
+2026-12-11T15:27:00.386512700Z,search-pc-1517,A,started,design=A url=http://10.22.146.117:7003 hazelcast=[10.22.146.117]:5702
+2026-12-11T15:27:00.490038200Z,search-pc-1517,A,consul_registered,zcj-search search-pc-1517 at 10.22.146.117:7003
+2026-12-11T15:28:08.984822400Z,search-pc-1517,A,not_ready,shard 2 not loaded yet
+2026-12-11T15:28:09.013836Z,search-pc-1517,A,loaded,shard=2 version=1 epoch=1 books=2 bytes=2326528 from=http://10.22.146.124:7002/index/snapshots/2/1 download_ms=144 behind_ms=150 since_publication_ms=221
+2026-12-11T15:28:09.235398400Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T15:28:11.485472100Z,search-pc-1517,A,not_ready,shard 3 not loaded yet
+2026-12-11T15:28:11.557473Z,search-pc-1517,A,loaded,shard=3 version=1 epoch=1 books=20 bytes=19816448 from=http://10.22.146.124:7002/index/snapshots/3/1 download_ms=235 behind_ms=236 since_publication_ms=282
+2026-12-11T15:28:11.734716800Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T15:28:17.985718Z,search-pc-1517,A,not_ready,shard 0 not loaded yet
+2026-12-11T15:28:18.876472500Z,search-pc-1517,A,loaded,shard=0 version=1 epoch=1 books=20 bytes=19828736 from=http://10.22.146.124:7002/index/snapshots/0/1 download_ms=941 behind_ms=942 since_publication_ms=988
+2026-12-11T15:28:18.876472500Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T15:28:22.985041Z,search-pc-1517,A,not_ready,shard 1 not loaded yet
+2026-12-11T15:28:23.116475800Z,search-pc-1517,A,loaded,shard=1 version=1 epoch=1 books=20 bytes=19832832 from=http://10.22.146.124:7002/index/snapshots/1/1 download_ms=224 behind_ms=225 since_publication_ms=271
+2026-12-11T15:28:23.235767Z,search-pc-1517,A,ready,every published shard loaded
+2026-12-11T15:28:29.335372200Z,search-pc-1517,A,loaded,shard=2 version=2 epoch=1 books=22 bytes=22102016 from=http://10.22.146.124:7002/index/snapshots/2/2 download_ms=256 behind_ms=257 since_publication_ms=302
+2026-12-11T15:28:38.194869300Z,search-pc-1517,A,loaded,shard=3 version=2 epoch=1 books=40 bytes=39612416 from=http://10.22.146.124:7002/index/snapshots/3/2 download_ms=442 behind_ms=443 since_publication_ms=488
+2026-12-11T15:28:42.117402Z,search-pc-1517,A,loaded,shard=0 version=2 epoch=1 books=40 bytes=39628800 from=http://10.22.146.124:7002/index/snapshots/0/2 download_ms=456 behind_ms=457 since_publication_ms=503
+2026-12-11T15:28:45.897704100Z,search-pc-1517,A,loaded,shard=1 version=2 epoch=1 books=40 bytes=39620608 from=http://10.22.146.124:7002/index/snapshots/1/2 download_ms=434 behind_ms=434 since_publication_ms=480
+2026-12-11T15:28:59.325055300Z,search-pc-1517,A,loaded,shard=2 version=3 epoch=1 books=42 bytes=41906176 from=http://10.22.146.124:7002/index/snapshots/2/3 download_ms=462 behind_ms=463 since_publication_ms=509
+2026-12-11T15:29:08.607931500Z,search-pc-1517,A,loaded,shard=3 version=3 epoch=1 books=50 bytes=49496064 from=http://10.22.146.124:7002/index/snapshots/3/3 download_ms=528 behind_ms=529 since_publication_ms=575
+2026-12-11T15:29:12.125388800Z,search-pc-1517,A,loaded,shard=0 version=3 epoch=1 books=50 bytes=49504256 from=http://10.22.146.124:7002/index/snapshots/0/3 download_ms=534 behind_ms=535 since_publication_ms=581
+2026-12-11T15:29:15.059567300Z,search-pc-1517,A,loaded,shard=1 version=3 epoch=1 books=50 bytes=49500160 from=http://10.22.146.124:7002/index/snapshots/1/3 download_ms=531 behind_ms=531 since_publication_ms=577
+2026-12-11T15:29:17.332373100Z,search-pc-1517,A,loaded,shard=2 version=4 epoch=1 books=50 bytes=49504256 from=http://10.22.146.124:7002/index/snapshots/2/4 download_ms=535 behind_ms=535 since_publication_ms=581
+2026-12-11T15:32:11.486631800Z,search-pc-1517,A,loaded,shard=3 version=4 epoch=2 books=51 bytes=50774016 from=http://10.22.146.117:7002/index/snapshots/3/4 download_ms=431 behind_ms=431 since_publication_ms=435
+2026-12-11T15:32:17.516732400Z,search-pc-1517,A,loaded,shard=1 version=4 epoch=1 books=52 bytes=51392512 from=http://10.22.146.123:7002/index/snapshots/1/4 download_ms=1033 behind_ms=1033 since_publication_ms=1026
+2026-12-11T15:32:22.985906300Z,search-pc-1517,A,loaded,shard=2 version=5 epoch=2 books=70 bytes=69480448 from=http://10.22.146.117:7002/index/snapshots/2/5 download_ms=609 behind_ms=609 since_publication_ms=619
+2026-12-11T15:32:24.374709400Z,search-pc-1517,A,loaded,shard=0 version=4 epoch=1 books=70 bytes=68124672 from=http://10.22.146.123:7002/index/snapshots/0/4 download_ms=1227 behind_ms=1227 since_publication_ms=1233
+2026-12-11T15:32:30.407625600Z,search-pc-1517,A,loaded,shard=1 version=5 epoch=1 books=72 bytes=71380992 from=http://10.22.146.123:7002/index/snapshots/1/5 download_ms=1091 behind_ms=1092 since_publication_ms=1083
+2026-12-11T15:32:41.124342600Z,search-pc-1517,A,loaded,shard=0 version=5 epoch=1 books=90 bytes=89075712 from=http://10.22.146.123:7002/index/snapshots/0/5 download_ms=4630 behind_ms=4631 since_publication_ms=4622
+2026-12-11T15:32:42.080438900Z,search-pc-1517,A,loaded,shard=3 version=5 epoch=2 books=71 bytes=70266880 from=http://10.22.146.117:7002/index/snapshots/3/5 download_ms=433 behind_ms=434 since_publication_ms=436
+2026-12-11T15:32:48.359083600Z,search-pc-1517,A,loaded,shard=2 version=6 epoch=2 books=90 bytes=89251840 from=http://10.22.146.117:7002/index/snapshots/2/6 download_ms=500 behind_ms=501 since_publication_ms=503
+2026-12-11T15:32:55.889786600Z,search-pc-1517,A,loaded,shard=3 version=6 epoch=2 books=91 bytes=90525696 from=http://10.22.146.117:7002/index/snapshots/3/6 download_ms=455 behind_ms=456 since_publication_ms=458
+2026-12-11T15:32:57.491184300Z,search-pc-1517,A,loaded,shard=1 version=6 epoch=1 books=92 bytes=90206208 from=http://10.22.146.123:7002/index/snapshots/1/6 download_ms=1480 behind_ms=1489 since_publication_ms=1498
+2026-12-11T15:33:00.121327900Z,search-pc-1517,A,loaded,shard=2 version=7 epoch=2 books=100 bytes=98951168 from=http://10.22.146.117:7002/index/snapshots/2/7 download_ms=514 behind_ms=515 since_publication_ms=543
+2026-12-11T15:33:02.195741Z,search-pc-1517,A,loaded,shard=0 version=6 epoch=1 books=100 bytes=98934784 from=http://10.22.146.123:7002/index/snapshots/0/6 download_ms=1321 behind_ms=1331 since_publication_ms=1339
+2026-12-11T15:33:18.030083200Z,search-pc-1517,A,loaded,shard=1 version=7 epoch=1 books=100 bytes=98942976 from=http://10.22.146.123:7002/index/snapshots/1/7 download_ms=13061 behind_ms=13061 since_publication_ms=13052
+2026-12-11T15:33:21.847392600Z,search-pc-1517,A,loaded,shard=3 version=7 epoch=2 books=100 bytes=98955264 from=http://10.22.146.117:7002/index/snapshots/3/7 download_ms=661 behind_ms=662 since_publication_ms=664
+2026-12-11T15:34:25.828915200Z,search-pc-1517,A,consul_deregistered,search-pc-1517
+2026-12-11T15:38:10.979607700Z,search-pc-1517,B,ready,every partition of the index has an owner
+2026-12-11T15:38:11.107238200Z,search-pc-1517,B,started,design=B url=http://10.22.146.117:7003 hazelcast=[10.22.146.117]:5702
+2026-12-11T15:38:11.196743500Z,search-pc-1517,B,consul_registered,zcj-search search-pc-1517 at 10.22.146.117:7003
+2026-12-11T15:44:23.946037100Z,search-pc-1517,B,not_ready,90 partitions have no owner
+2026-12-11T15:44:23.966039600Z,search-pc-1517,B,consul_deregistered,search-pc-1517
