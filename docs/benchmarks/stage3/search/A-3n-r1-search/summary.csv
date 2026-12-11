@@ -1,0 +1,2 @@
+run_id,design,gateway,rate,duration_s,sent,ok,http_errors,timeouts,conn_errors,ok_per_s,mean_ms,p50_ms,p95_ms,p99_ms,max_ms,longest_gap_ms,replicas,inconsistent_queries,unexpected_answers,per_replica
+A-3n-r1-search,A,http://10.22.146.123:8080,40.00,60,2400,2400,0,0,0,40.00,49.63,8.25,223.18,237.56,762.46,52,2,9,-1,"{search-pc-1517=1601, search-pc-1523=799}"
