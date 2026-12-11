@@ -1,0 +1,1 @@
+[INTEGRITY] 2026-12-11T10:37:46.113Z design A, 12 members, 200 expected books: {OK=200, WRONG_CONTENT=0, DUPLICATED=0, INACCESSIBLE=0, MISSING=0, QUEUED=0, IN_FLIGHT=0, DEAD_LETTER=0, LOST_TASK=0}; inaccessible shards []; 800 other books in the index
