@@ -1,0 +1,2 @@
+run_id,books,confirmed,dead_letters,ingest_seconds,docs_per_second,ingest_latency_mean_ms,ingest_latency_p95_ms,ingest_latency_max_ms,published,pipeline_seconds,pipeline_docs_per_second,pipeline_latency_mean_ms,pipeline_latency_p95_ms,pipeline_latency_max_ms,downloaded_per_worker,copies_per_worker,note
+A-fault1-zcj-A-4n-ing,1000,1000,0,309.32,3.23,112345.30,306961,308604,862,859.89,1.00,452575.03,826892,858686,{ing-pc-1517=222; ing-pc-1523=278; ing-pc-1524=391; ing-pc-1525=109},{ing-pc-1517=551; ing-pc-1523=605; ing-pc-1524=657; ing-pc-1525=187},

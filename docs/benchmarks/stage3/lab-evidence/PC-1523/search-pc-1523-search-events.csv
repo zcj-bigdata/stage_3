@@ -1,0 +1,747 @@
+at,worker,design,event,detail
+2026-12-11T10:19:18.668491Z,search-pc-1523,A,ready,no shard published yet (empty index)
+2026-12-11T10:19:18.814225500Z,search-pc-1523,A,started,design=A url=http://10.22.146.123:7003 hazelcast=[10.22.146.123]:5702
+2026-12-11T10:19:18.934723100Z,search-pc-1523,A,consul_registered,zcj-search search-pc-1523 at 10.22.146.123:7003
+2026-12-11T10:24:24.682988200Z,search-pc-1523,A,not_ready,shard 0 not loaded yet
+2026-12-11T10:24:24.880449300Z,search-pc-1523,A,loaded,shard=0 version=1 epoch=1 books=1 bytes=335872 from=http://10.22.146.125:7002/index/snapshots/0/1 download_ms=380 behind_ms=398 since_publication_ms=737
+2026-12-11T10:24:24.962573800Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T10:24:25.117365900Z,search-pc-1523,A,loaded,shard=2 version=1 epoch=2 books=1 bytes=1519616 from=http://10.22.146.117:7002/index/snapshots/2/1 download_ms=147 behind_ms=148 since_publication_ms=297
+2026-12-11T10:24:25.167365900Z,search-pc-1523,A,not_ready,shard 3 not loaded yet
+2026-12-11T10:24:25.209028900Z,search-pc-1523,A,loaded,shard=3 version=1 epoch=3 books=1 bytes=1327104 from=http://10.22.146.124:7002/index/snapshots/3/1 download_ms=91 behind_ms=241 since_publication_ms=448
+2026-12-11T10:24:25.487874700Z,search-pc-1523,A,loaded,shard=1 version=1 epoch=2 books=2 bytes=1138688 from=http://10.22.146.123:7002/index/snapshots/1/1 download_ms=48 behind_ms=49 since_publication_ms=54
+2026-12-11T10:24:25.603641700Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T10:24:26.861140200Z,search-pc-1523,A,loaded,shard=0 version=2 epoch=1 books=21 bytes=20103168 from=http://10.22.146.125:7002/index/snapshots/0/2 download_ms=577 behind_ms=578 since_publication_ms=867
+2026-12-11T10:24:28.161264900Z,search-pc-1523,A,loaded,shard=2 version=2 epoch=2 books=21 bytes=21299200 from=http://10.22.146.117:7002/index/snapshots/2/2 download_ms=610 behind_ms=611 since_publication_ms=577
+2026-12-11T10:24:28.747365Z,search-pc-1523,A,loaded,shard=3 version=2 epoch=3 books=21 bytes=21110784 from=http://10.22.146.124:7002/index/snapshots/3/2 download_ms=562 behind_ms=569 since_publication_ms=1031
+2026-12-11T10:24:30.474721700Z,search-pc-1523,A,loaded,shard=0 version=3 epoch=1 books=41 bytes=39903232 from=http://10.22.146.125:7002/index/snapshots/0/3 download_ms=985 behind_ms=986 since_publication_ms=1276
+2026-12-11T10:24:31.810026100Z,search-pc-1523,A,loaded,shard=1 version=2 epoch=2 books=22 bytes=20938752 from=http://10.22.146.123:7002/index/snapshots/1/2 download_ms=149 behind_ms=149 since_publication_ms=152
+2026-12-11T10:24:32.887415300Z,search-pc-1523,A,loaded,shard=0 version=4 epoch=1 books=50 bytes=49504256 from=http://10.22.146.125:7002/index/snapshots/0/4 download_ms=1021 behind_ms=1021 since_publication_ms=1346
+2026-12-11T10:24:33.544127800Z,search-pc-1523,A,loaded,shard=2 version=3 epoch=2 books=41 bytes=41103360 from=http://10.22.146.117:7002/index/snapshots/2/3 download_ms=599 behind_ms=600 since_publication_ms=823
+2026-12-11T10:24:34.027192200Z,search-pc-1523,A,loaded,shard=3 version=3 epoch=3 books=41 bytes=40894464 from=http://10.22.146.124:7002/index/snapshots/3/3 download_ms=477 behind_ms=1094 since_publication_ms=1703
+2026-12-11T10:24:37.004140600Z,search-pc-1523,A,loaded,shard=3 version=4 epoch=3 books=50 bytes=49496064 from=http://10.22.146.124:7002/index/snapshots/3/4 download_ms=1394 behind_ms=1395 since_publication_ms=1296
+2026-12-11T10:24:37.329421200Z,search-pc-1523,A,loaded,shard=1 version=3 epoch=2 books=42 bytes=40714240 from=http://10.22.146.123:7002/index/snapshots/1/3 download_ms=244 behind_ms=244 since_publication_ms=359
+2026-12-11T10:24:38.365080Z,search-pc-1523,A,loaded,shard=2 version=4 epoch=2 books=50 bytes=49504256 from=http://10.22.146.117:7002/index/snapshots/2/4 download_ms=1004 behind_ms=1322 since_publication_ms=2208
+2026-12-11T10:24:40.896047800Z,search-pc-1523,A,loaded,shard=1 version=4 epoch=2 books=50 bytes=49500160 from=http://10.22.146.123:7002/index/snapshots/1/4 download_ms=323 behind_ms=324 since_publication_ms=327
+2026-12-11T10:26:33.841707900Z,search-pc-1523,A,loaded,shard=0 version=5 epoch=1 books=51 bytes=49795072 from=http://10.22.146.125:7002/index/snapshots/0/5 download_ms=1431 behind_ms=1433 since_publication_ms=1749
+2026-12-11T10:26:34.581541500Z,search-pc-1523,A,loaded,shard=1 version=5 epoch=2 books=51 bytes=49795072 from=http://10.22.146.123:7002/index/snapshots/1/5 download_ms=694 behind_ms=704 since_publication_ms=800
+2026-12-11T10:26:36.634695Z,search-pc-1523,A,loaded,shard=3 version=5 epoch=3 books=51 bytes=50298880 from=http://10.22.146.124:7002/index/snapshots/3/5 download_ms=2041 behind_ms=2766 since_publication_ms=3275
+2026-12-11T10:26:38.771970500Z,search-pc-1523,A,loaded,shard=0 version=6 epoch=1 books=69 bytes=68481024 from=http://10.22.146.125:7002/index/snapshots/0/6 download_ms=1801 behind_ms=1802 since_publication_ms=2088
+2026-12-11T10:26:41.774299200Z,search-pc-1523,A,loaded,shard=3 version=6 epoch=3 books=71 bytes=70967296 from=http://10.22.146.124:7002/index/snapshots/3/6 download_ms=1731 behind_ms=1731 since_publication_ms=1637
+2026-12-11T10:26:53.795787500Z,search-pc-1523,A,loaded,shard=2 version=5 epoch=2 books=51 bytes=50597888 from=http://10.22.146.117:7002/index/snapshots/2/5 download_ms=11820 behind_ms=11820 since_publication_ms=12206
+2026-12-11T10:26:57.762695400Z,search-pc-1523,A,loaded,shard=0 version=8 epoch=1 books=100 bytes=98934784 from=http://10.22.146.125:7002/index/snapshots/0/8 download_ms=3952 behind_ms=3953 since_publication_ms=12396
+2026-12-11T10:26:58.661529700Z,search-pc-1523,A,loaded,shard=2 version=6 epoch=2 books=71 bytes=69451776 from=http://10.22.146.117:7002/index/snapshots/2/6 download_ms=887 behind_ms=4857 since_publication_ms=9433
+2026-12-11T10:27:09.633420300Z,search-pc-1523,A,loaded,shard=3 version=8 epoch=3 books=100 bytes=98955264 from=http://10.22.146.124:7002/index/snapshots/3/8 download_ms=10854 behind_ms=15719 since_publication_ms=17586
+2026-12-11T10:27:10.223667800Z,search-pc-1523,A,loaded,shard=1 version=6 epoch=2 books=71 bytes=69873664 from=http://10.22.146.123:7002/index/snapshots/1/6 download_ms=581 behind_ms=582 since_publication_ms=13578
+2026-12-11T10:27:17.299539600Z,search-pc-1523,A,loaded,shard=1 version=7 epoch=2 books=91 bytes=90132480 from=http://10.22.146.123:7002/index/snapshots/1/7 download_ms=548 behind_ms=549 since_publication_ms=551
+2026-12-11T10:27:21.876304500Z,search-pc-1523,A,loaded,shard=1 version=8 epoch=2 books=100 bytes=98942976 from=http://10.22.146.123:7002/index/snapshots/1/8 download_ms=562 behind_ms=562 since_publication_ms=565
+2026-12-11T10:27:36.173537Z,search-pc-1523,A,loaded,shard=2 version=7 epoch=2 books=91 bytes=89382912 from=http://10.22.146.117:7002/index/snapshots/2/7 download_ms=2261 behind_ms=2261 since_publication_ms=2227
+2026-12-11T10:27:40.432193800Z,search-pc-1523,A,loaded,shard=2 version=8 epoch=2 books=100 bytes=98951168 from=http://10.22.146.117:7002/index/snapshots/2/8 download_ms=1269 behind_ms=1269 since_publication_ms=1236
+2026-12-11T10:28:37.190166800Z,search-pc-1523,A,loaded,shard=0 version=9 epoch=1 books=101 bytes=99241984 from=http://10.22.146.125:7002/index/snapshots/0/9 download_ms=3444 behind_ms=3444 since_publication_ms=3729
+2026-12-11T10:28:39.913489100Z,search-pc-1523,A,loaded,shard=2 version=9 epoch=2 books=101 bytes=100417536 from=http://10.22.146.117:7002/index/snapshots/2/9 download_ms=2557 behind_ms=2557 since_publication_ms=3040
+2026-12-11T10:28:44.930117800Z,search-pc-1523,A,loaded,shard=3 version=9 epoch=3 books=101 bytes=100241408 from=http://10.22.146.124:7002/index/snapshots/3/9 download_ms=5007 behind_ms=7719 since_publication_ms=9887
+2026-12-11T10:28:49.081906800Z,search-pc-1523,A,loaded,shard=0 version=11 epoch=1 books=141 bytes=138801152 from=http://10.22.146.125:7002/index/snapshots/0/11 download_ms=4133 behind_ms=4135 since_publication_ms=6192
+2026-12-11T10:28:50.604410800Z,search-pc-1523,A,loaded,shard=3 version=10 epoch=3 books=121 bytes=120025088 from=http://10.22.146.124:7002/index/snapshots/3/10 download_ms=1510 behind_ms=5658 since_publication_ms=8974
+2026-12-11T10:28:52.234466900Z,search-pc-1523,A,loaded,shard=0 version=12 epoch=1 books=150 bytes=148393984 from=http://10.22.146.125:7002/index/snapshots/0/12 download_ms=1615 behind_ms=1616 since_publication_ms=6241
+2026-12-11T10:28:52.896038700Z,search-pc-1523,A,loaded,shard=1 version=9 epoch=2 books=101 bytes=99758080 from=http://10.22.146.123:7002/index/snapshots/1/9 download_ms=650 behind_ms=2279 since_publication_ms=6988
+2026-12-11T10:29:01.143617400Z,search-pc-1523,A,loaded,shard=2 version=10 epoch=2 books=121 bytes=120201216 from=http://10.22.146.117:7002/index/snapshots/2/10 download_ms=8044 behind_ms=10334 since_publication_ms=13894
+2026-12-11T10:29:07.438986900Z,search-pc-1523,A,loaded,shard=2 version=11 epoch=2 books=141 bytes=139960320 from=http://10.22.146.117:7002/index/snapshots/2/11 download_ms=6180 behind_ms=6182 since_publication_ms=10049
+2026-12-11T10:29:08.173104900Z,search-pc-1523,A,loaded,shard=1 version=10 epoch=2 books=121 bytes=119533568 from=http://10.22.146.123:7002/index/snapshots/1/10 download_ms=694 behind_ms=694 since_publication_ms=3698
+2026-12-11T10:29:17.553169400Z,search-pc-1523,A,loaded,shard=2 version=12 epoch=2 books=150 bytes=148365312 from=http://10.22.146.117:7002/index/snapshots/2/12 download_ms=9366 behind_ms=10088 since_publication_ms=13735
+2026-12-11T10:29:23.117343800Z,search-pc-1523,A,loaded,shard=3 version=11 epoch=3 books=141 bytes=139763712 from=http://10.22.146.124:7002/index/snapshots/3/11 download_ms=5550 behind_ms=15652 since_publication_ms=15859
+2026-12-11T10:29:24.759794400Z,search-pc-1523,A,loaded,shard=3 version=12 epoch=3 books=150 bytes=148373504 from=http://10.22.146.124:7002/index/snapshots/3/12 download_ms=1627 behind_ms=1627 since_publication_ms=12096
+2026-12-11T10:29:30.483544700Z,search-pc-1523,A,loaded,shard=1 version=11 epoch=2 books=141 bytes=139317248 from=http://10.22.146.123:7002/index/snapshots/1/11 download_ms=847 behind_ms=848 since_publication_ms=850
+2026-12-11T10:29:48.831894200Z,search-pc-1523,A,loaded,shard=1 version=12 epoch=2 books=150 bytes=148385792 from=http://10.22.146.123:7002/index/snapshots/1/12 download_ms=810 behind_ms=811 since_publication_ms=813
+2026-12-11T10:32:14.179313100Z,search-pc-1523,A,loaded,shard=0 version=13 epoch=1 books=151 bytes=148631552 from=http://10.22.146.125:7002/index/snapshots/0/13 download_ms=5669 behind_ms=5670 since_publication_ms=5950
+2026-12-11T10:32:23.858191600Z,search-pc-1523,A,loaded,shard=0 version=14 epoch=1 books=159 bytes=157065216 from=http://10.22.146.125:7002/index/snapshots/0/14 download_ms=9554 behind_ms=9554 since_publication_ms=12606
+2026-12-11T10:32:29.523782100Z,search-pc-1523,A,loaded,shard=1 version=13 epoch=2 books=151 bytes=148668416 from=http://10.22.146.123:7002/index/snapshots/1/13 download_ms=5663 behind_ms=15338 since_publication_ms=19901
+2026-12-11T10:32:31.768389300Z,search-pc-1523,A,loaded,shard=0 version=17 epoch=1 books=200 bytes=197808128 from=http://10.22.146.125:7002/index/snapshots/0/17 download_ms=2223 behind_ms=2223 since_publication_ms=7112
+2026-12-11T10:32:33.508974400Z,search-pc-1523,A,loaded,shard=2 version=13 epoch=2 books=151 bytes=149499904 from=http://10.22.146.117:7002/index/snapshots/2/13 download_ms=1735 behind_ms=3979 since_publication_ms=14269
+2026-12-11T10:32:37.683706200Z,search-pc-1523,A,loaded,shard=3 version=13 epoch=3 books=151 bytes=149663744 from=http://10.22.146.124:7002/index/snapshots/3/13 download_ms=3834 behind_ms=7819 since_publication_ms=14871
+2026-12-11T10:33:07.995315900Z,search-pc-1523,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T10:33:08.684296500Z,search-pc-1523,A,loaded,shard=1 version=14 epoch=2 books=164 bytes=161439744 from=http://10.22.146.123:7002/index/snapshots/1/14 download_ms=30987 behind_ms=30987 since_publication_ms=36411
+2026-12-11T10:33:10.565425900Z,search-pc-1523,A,loaded,shard=3 version=14 epoch=3 books=171 bytes=169406464 from=http://10.22.146.124:7002/index/snapshots/3/14 download_ms=1877 behind_ms=32877 since_publication_ms=38396
+2026-12-11T10:33:10.708239200Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T10:33:12.413162700Z,search-pc-1523,A,loaded,shard=2 version=14 epoch=2 books=171 bytes=169603072 from=http://10.22.146.117:7002/index/snapshots/2/14 download_ms=1842 behind_ms=1842 since_publication_ms=20168
+2026-12-11T10:33:18.525385600Z,search-pc-1523,A,loaded,shard=3 version=16 epoch=3 books=200 bytes=197877760 from=http://10.22.146.124:7002/index/snapshots/3/16 download_ms=5967 behind_ms=7814 since_publication_ms=31040
+2026-12-11T10:33:29.823098900Z,search-pc-1523,A,loaded,shard=1 version=15 epoch=2 books=184 bytes=181710848 from=http://10.22.146.123:7002/index/snapshots/1/15 download_ms=11179 behind_ms=11180 since_publication_ms=16817
+2026-12-11T10:33:48.734250500Z,search-pc-1523,A,loaded,shard=2 version=15 epoch=2 books=191 bytes=189030400 from=http://10.22.146.117:7002/index/snapshots/2/15 download_ms=5874 behind_ms=5875 since_publication_ms=5845
+2026-12-11T10:33:49.879691700Z,search-pc-1523,A,loaded,shard=1 version=16 epoch=2 books=200 bytes=197795840 from=http://10.22.146.123:7002/index/snapshots/1/16 download_ms=1107 behind_ms=1110 since_publication_ms=5621
+2026-12-11T10:33:57.875380200Z,search-pc-1523,A,loaded,shard=2 version=16 epoch=2 books=200 bytes=197754880 from=http://10.22.146.117:7002/index/snapshots/2/16 download_ms=7836 behind_ms=7842 since_publication_ms=7930
+2026-12-11T10:34:54.055284Z,search-pc-1523,A,loaded,shard=0 version=18 epoch=1 books=201 bytes=198127616 from=http://10.22.146.125:7002/index/snapshots/0/18 download_ms=5250 behind_ms=5251 since_publication_ms=5528
+2026-12-11T10:34:56.720909500Z,search-pc-1523,A,loaded,shard=2 version=17 epoch=2 books=201 bytes=199335936 from=http://10.22.146.117:7002/index/snapshots/2/17 download_ms=2627 behind_ms=2627 since_publication_ms=3895
+2026-12-11T10:35:00.594501100Z,search-pc-1523,A,loaded,shard=3 version=17 epoch=3 books=201 bytes=199139328 from=http://10.22.146.124:7002/index/snapshots/3/17 download_ms=3704 behind_ms=6369 since_publication_ms=9737
+2026-12-11T10:35:32.332865200Z,search-pc-1523,A,not_ready,manifest not read for 31 s: cannot tell whether the local copies are current
+2026-12-11T10:35:32.346863900Z,search-pc-1523,A,download_failed,"0:20 from http://10.22.146.125:7002/index/snapshots/0/20: fixed content-length: 237703168, bytes received: 10649600"
+2026-12-11T10:35:32.351999500Z,search-pc-1523,A,load_failed,"shard 0 v20: no holder could serve 0:20 (last error: fixed content-length: 237703168, bytes received: 10649600)"
+2026-12-11T10:35:33.941600400Z,search-pc-1523,A,loaded,shard=1 version=17 epoch=2 books=201 bytes=198647808 from=http://10.22.146.123:7002/index/snapshots/1/17 download_ms=1553 behind_ms=33310 since_publication_ms=37550
+2026-12-11T10:35:34.165656900Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T10:35:37.056041200Z,search-pc-1523,A,loaded,shard=0 version=21 epoch=1 books=250 bytes=247226368 from=http://10.22.146.125:7002/index/snapshots/0/21 download_ms=3084 behind_ms=3085 since_publication_ms=33529
+2026-12-11T10:35:39.775883500Z,search-pc-1523,A,loaded,shard=3 version=18 epoch=3 books=221 bytes=218943488 from=http://10.22.146.124:7002/index/snapshots/3/18 download_ms=2694 behind_ms=5807 since_publication_ms=15898
+2026-12-11T10:35:44.270505Z,search-pc-1523,A,loaded,shard=2 version=18 epoch=2 books=221 bytes=219078656 from=http://10.22.146.117:7002/index/snapshots/2/18 download_ms=4345 behind_ms=4345 since_publication_ms=6433
+2026-12-11T10:35:57.922345Z,search-pc-1523,A,loaded,shard=1 version=18 epoch=2 books=221 bytes=218374144 from=http://10.22.146.123:7002/index/snapshots/1/18 download_ms=13627 behind_ms=13628 since_publication_ms=17300
+2026-12-11T10:36:01.593801600Z,search-pc-1523,A,loaded,shard=3 version=19 epoch=3 books=241 bytes=238686208 from=http://10.22.146.124:7002/index/snapshots/3/19 download_ms=3532 behind_ms=3533 since_publication_ms=7705
+2026-12-11T10:36:17.709078600Z,search-pc-1523,A,loaded,shard=3 version=20 epoch=3 books=250 bytes=247263232 from=http://10.22.146.124:7002/index/snapshots/3/20 download_ms=16053 behind_ms=16053 since_publication_ms=16275
+2026-12-11T10:36:20.547401600Z,search-pc-1523,A,loaded,shard=1 version=19 epoch=2 books=241 bytes=238227456 from=http://10.22.146.123:7002/index/snapshots/1/19 download_ms=1136 behind_ms=1137 since_publication_ms=1139
+2026-12-11T10:36:40.149924900Z,search-pc-1523,A,loaded,shard=2 version=19 epoch=2 books=241 bytes=238858240 from=http://10.22.146.117:7002/index/snapshots/2/19 download_ms=16123 behind_ms=16128 since_publication_ms=16109
+2026-12-11T10:36:52.130818900Z,search-pc-1523,A,loaded,shard=1 version=20 epoch=2 books=250 bytes=247267328 from=http://10.22.146.123:7002/index/snapshots/1/20 download_ms=2232 behind_ms=2232 since_publication_ms=2234
+2026-12-11T10:37:32.820600Z,search-pc-1523,A,loaded,shard=2 version=20 epoch=2 books=250 bytes=247263232 from=http://10.22.146.117:7002/index/snapshots/2/20 download_ms=7809 behind_ms=7810 since_publication_ms=7783
+2026-12-11T10:39:56.901206400Z,search-pc-1523,A,loaded,shard=0 version=22 epoch=1 books=251 bytes=247521280 from=http://10.22.146.125:7002/index/snapshots/0/22 download_ms=6795 behind_ms=6795 since_publication_ms=7067
+2026-12-11T10:40:26.915079Z,search-pc-1523,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T10:40:29.975767800Z,search-pc-1523,A,loaded,shard=0 version=23 epoch=1 books=271 bytes=267354112 from=http://10.22.146.125:7002/index/snapshots/0/23 download_ms=33036 behind_ms=33036 since_publication_ms=33537
+2026-12-11T10:40:32.739444700Z,search-pc-1523,A,loaded,shard=2 version=21 epoch=2 books=251 bytes=247582720 from=http://10.22.146.117:7002/index/snapshots/2/21 download_ms=2735 behind_ms=35802 since_publication_ms=40213
+2026-12-11T10:40:35.475778300Z,search-pc-1523,A,loaded,shard=3 version=21 epoch=3 books=252 bytes=248336384 from=http://10.22.146.124:7002/index/snapshots/3/21 download_ms=2706 behind_ms=38537 since_publication_ms=42723
+2026-12-11T10:40:35.666723100Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T10:40:38.753159800Z,search-pc-1523,A,loaded,shard=0 version=25 epoch=1 books=300 bytes=296615936 from=http://10.22.146.125:7002/index/snapshots/0/25 download_ms=3244 behind_ms=3244 since_publication_ms=31363
+2026-12-11T10:40:40.119518500Z,search-pc-1523,A,loaded,shard=1 version=21 epoch=2 books=251 bytes=248070144 from=http://10.22.146.123:7002/index/snapshots/1/21 download_ms=1285 behind_ms=4569 since_publication_ms=13778
+2026-12-11T10:40:57.554875200Z,search-pc-1523,A,loaded,shard=2 version=22 epoch=2 books=271 bytes=267333632 from=http://10.22.146.117:7002/index/snapshots/2/22 download_ms=17408 behind_ms=22050 since_publication_ms=38253
+2026-12-11T10:41:04.020638600Z,search-pc-1523,A,loaded,shard=3 version=22 epoch=3 books=272 bytes=269737984 from=http://10.22.146.124:7002/index/snapshots/3/22 download_ms=6360 behind_ms=28437 since_publication_ms=40431
+2026-12-11T10:41:18.064629500Z,search-pc-1523,A,loaded,shard=1 version=22 epoch=2 books=271 bytes=267558912 from=http://10.22.146.123:7002/index/snapshots/1/22 download_ms=13994 behind_ms=14001 since_publication_ms=38709
+2026-12-11T10:41:21.297718Z,search-pc-1523,A,loaded,shard=3 version=24 epoch=3 books=300 bytes=296669184 from=http://10.22.146.124:7002/index/snapshots/3/24 download_ms=3207 behind_ms=17238 since_publication_ms=19180
+2026-12-11T10:41:27.186590100Z,search-pc-1523,A,loaded,shard=2 version=23 epoch=2 books=291 bytes=286609408 from=http://10.22.146.117:7002/index/snapshots/2/23 download_ms=5732 behind_ms=5750 since_publication_ms=7960
+2026-12-11T10:41:39.419175800Z,search-pc-1523,A,loaded,shard=1 version=23 epoch=2 books=291 bytes=287125504 from=http://10.22.146.123:7002/index/snapshots/1/23 download_ms=12198 behind_ms=12203 since_publication_ms=17258
+2026-12-11T10:42:07.148597200Z,search-pc-1523,A,loaded,shard=2 version=24 epoch=2 books=300 bytes=296624128 from=http://10.22.146.117:7002/index/snapshots/2/24 download_ms=8250 behind_ms=8251 since_publication_ms=8225
+2026-12-11T10:42:08.665315100Z,search-pc-1523,A,loaded,shard=1 version=24 epoch=2 books=300 bytes=296722432 from=http://10.22.146.123:7002/index/snapshots/1/24 download_ms=1443 behind_ms=1444 since_publication_ms=8394
+2026-12-11T10:45:59.187571200Z,search-pc-1523,A,download_failed,"0:26 from http://10.22.146.125:7002/index/snapshots/0/26: fixed content-length: 298115072, bytes received: 276889600"
+2026-12-11T10:45:59.187571200Z,search-pc-1523,A,load_failed,"shard 0 v26: no holder could serve 0:26 (last error: fixed content-length: 298115072, bytes received: 276889600)"
+2026-12-11T10:46:14.086493300Z,search-pc-1523,A,download_failed,0:27 from http://10.22.146.125:7002/index/snapshots/0/27: Connection refused: getsockopt
+2026-12-11T10:46:18.172049300Z,search-pc-1523,A,download_failed,0:27 from http://10.22.146.125:7003/index/snapshots/0/27: Connection refused: getsockopt
+2026-12-11T10:46:18.172049300Z,search-pc-1523,A,load_failed,shard 0 v27: no holder could serve 0:27 (last error: Connection refused: getsockopt)
+2026-12-11T10:46:31.249154200Z,search-pc-1523,A,loaded,shard=1 version=25 epoch=2 books=301 bytes=297443328 from=http://10.22.146.123:7002/index/snapshots/1/25 download_ms=12925 behind_ms=21117 since_publication_ms=28764
+2026-12-11T10:46:35.384492200Z,search-pc-1523,A,download_failed,0:27 from http://10.22.146.125:7002/index/snapshots/0/27: Connection refused: getsockopt
+2026-12-11T10:46:39.565586500Z,search-pc-1523,A,download_failed,0:27 from http://10.22.146.125:7003/index/snapshots/0/27: Connection refused: getsockopt
+2026-12-11T10:46:39.565586500Z,search-pc-1523,A,load_failed,shard 0 v27: no holder could serve 0:27 (last error: Connection refused: getsockopt)
+2026-12-11T10:46:40.213213100Z,search-pc-1523,A,not_ready,shard 0 behind version 27 for 30 s
+2026-12-11T10:47:03.769042600Z,search-pc-1523,A,loaded,shard=3 version=25 epoch=3 books=301 bytes=297476096 from=http://10.22.146.124:7002/index/snapshots/3/25 download_ms=24156 behind_ms=32466 since_publication_ms=59182
+2026-12-11T10:47:07.875546Z,search-pc-1523,A,download_failed,0:27 from http://10.22.146.125:7002/index/snapshots/0/27: Connection refused: getsockopt
+2026-12-11T10:47:12.123958900Z,search-pc-1523,A,download_failed,0:27 from http://10.22.146.125:7003/index/snapshots/0/27: Connection refused: getsockopt
+2026-12-11T10:47:12.123958900Z,search-pc-1523,A,load_failed,shard 0 v27: no holder could serve 0:27 (last error: Connection refused: getsockopt)
+2026-12-11T10:47:58.857980Z,search-pc-1523,A,loaded,shard=2 version=25 epoch=2 books=301 bytes=298143744 from=http://10.22.146.117:7002/index/snapshots/2/25 download_ms=45718 behind_ms=54069 since_publication_ms=80950
+2026-12-11T10:48:03.009603Z,search-pc-1523,A,download_failed,0:27 from http://10.22.146.125:7002/index/snapshots/0/27: Connection refused: getsockopt
+2026-12-11T10:48:10.672267200Z,search-pc-1523,A,download_failed,0:27 from http://10.22.146.125:7003/index/snapshots/0/27: Connection refused: getsockopt
+2026-12-11T10:48:10.672771900Z,search-pc-1523,A,load_failed,shard 0 v27: no holder could serve 0:27 (last error: Connection refused: getsockopt)
+2026-12-11T10:48:10.923463400Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T10:48:18.775149900Z,search-pc-1523,A,loaded,shard=0 version=28 epoch=2 books=310 bytes=306561024 from=http://10.22.146.124:7002/index/snapshots/0/28 download_ms=8084 behind_ms=8085 since_publication_ms=8464
+2026-12-11T10:48:51.266695800Z,search-pc-1523,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T10:49:12.149536900Z,search-pc-1523,A,loaded,shard=0 version=29 epoch=2 books=330 bytes=327651328 from=http://10.22.146.124:7002/index/snapshots/0/29 download_ms=50923 behind_ms=50923 since_publication_ms=50864
+2026-12-11T10:49:12.164531600Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T10:49:33.404076200Z,search-pc-1523,A,loaded,shard=0 version=32 epoch=2 books=390 bytes=387330048 from=http://10.22.146.124:7002/index/snapshots/0/32 download_ms=21083 behind_ms=21083 since_publication_ms=28300
+2026-12-11T10:50:00.596074300Z,search-pc-1523,A,loaded,shard=0 version=34 epoch=2 books=430 bytes=424701952 from=http://10.22.146.124:7002/index/snapshots/0/34 download_ms=27140 behind_ms=27142 since_publication_ms=28958
+2026-12-11T10:50:03.713221800Z,search-pc-1523,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T10:50:19.546443Z,search-pc-1523,A,loaded,shard=1 version=26 epoch=2 books=321 bytes=317206528 from=http://10.22.146.123:7002/index/snapshots/1/26 download_ms=18915 behind_ms=46102 since_publication_ms=48702
+2026-12-11T10:50:19.666131300Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T10:50:39.029254100Z,search-pc-1523,A,loaded,shard=0 version=37 epoch=2 books=490 bytes=484597760 from=http://10.22.146.124:7002/index/snapshots/0/37 download_ms=19399 behind_ms=19399 since_publication_ms=27140
+2026-12-11T10:51:09.165033600Z,search-pc-1523,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T10:51:32.377605500Z,search-pc-1523,A,download_failed,"0:39 from http://10.22.146.124:7002/index/snapshots/0/39: fixed content-length: 502706176, bytes received: 498302976"
+2026-12-11T10:51:32.386607Z,search-pc-1523,A,download_failed,0:39 from http://10.22.146.124:7003/index/snapshots/0/39: Snapshot http://10.22.146.124:7003/index/snapshots/0/39 answered 404
+2026-12-11T10:51:32.386607Z,search-pc-1523,A,load_failed,shard 0 v39: no holder could serve 0:39 (last error: Snapshot http://10.22.146.124:7003/index/snapshots/0/39 answered 404)
+2026-12-11T10:51:32.416411Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T10:51:42.942119400Z,search-pc-1523,A,loaded,shard=0 version=44 epoch=2 books=550 bytes=543711232 from=http://10.22.146.124:7002/index/snapshots/0/44 download_ms=10174 behind_ms=10175 since_publication_ms=17243
+2026-12-11T10:52:01.425362100Z,search-pc-1523,A,loaded,shard=2 version=26 epoch=2 books=321 bytes=317931520 from=http://10.22.146.117:7002/index/snapshots/2/26 download_ms=18477 behind_ms=29017 since_publication_ms=62980
+2026-12-11T10:52:08.982981900Z,search-pc-1523,A,loaded,shard=3 version=26 epoch=4 books=321 bytes=317775872 from=http://10.22.146.123:7002/index/snapshots/3/26 download_ms=2809 behind_ms=2810 since_publication_ms=30220
+2026-12-11T10:52:13.209608400Z,search-pc-1523,A,loaded,shard=1 version=27 epoch=2 books=341 bytes=337715200 from=http://10.22.146.123:7002/index/snapshots/1/27 download_ms=3733 behind_ms=3743 since_publication_ms=7715
+2026-12-11T10:52:43.635325200Z,search-pc-1523,A,loaded,shard=1 version=28 epoch=3 books=361 bytes=356839424 from=http://10.22.146.124:7002/index/snapshots/1/28 download_ms=9093 behind_ms=9102 since_publication_ms=9076
+2026-12-11T10:53:05.108159500Z,search-pc-1523,A,loaded,shard=1 version=29 epoch=4 books=381 bytes=376635392 from=http://10.22.146.125:7002/index/snapshots/1/29 download_ms=14069 behind_ms=14069 since_publication_ms=14338
+2026-12-11T10:53:11.278675400Z,search-pc-1523,A,loaded,shard=1 version=30 epoch=4 books=401 bytes=395112448 from=http://10.22.146.125:7002/index/snapshots/1/30 download_ms=6020 behind_ms=6020 since_publication_ms=9640
+2026-12-11T10:53:27.110358500Z,search-pc-1523,A,loaded,shard=3 version=27 epoch=5 books=341 bytes=337727488 from=http://10.22.146.123:7002/index/snapshots/3/27 download_ms=15800 behind_ms=15800 since_publication_ms=18908
+2026-12-11T10:53:48.104413500Z,search-pc-1523,A,loaded,shard=1 version=32 epoch=4 books=441 bytes=434692096 from=http://10.22.146.125:7002/index/snapshots/1/32 download_ms=20828 behind_ms=20829 since_publication_ms=27068
+2026-12-11T10:54:05.648050800Z,search-pc-1523,A,loaded,shard=1 version=34 epoch=4 books=461 bytes=454447104 from=http://10.22.146.125:7002/index/snapshots/1/34 download_ms=17487 behind_ms=17487 since_publication_ms=25619
+2026-12-11T10:54:18.745421100Z,search-pc-1523,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T10:54:41.978342900Z,search-pc-1523,A,loaded,shard=2 version=27 epoch=3 books=341 bytes=338665472 from=http://10.22.146.117:7002/index/snapshots/2/27 download_ms=36319 behind_ms=53847 since_publication_ms=62747
+2026-12-11T10:54:42.164340300Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T10:55:04.659162Z,search-pc-1523,A,loaded,shard=1 version=39 epoch=4 books=550 bytes=543744000 from=http://10.22.146.125:7002/index/snapshots/1/39 download_ms=22628 behind_ms=22628 since_publication_ms=37599
+2026-12-11T10:55:08.103491500Z,search-pc-1523,A,loaded,shard=3 version=28 epoch=5 books=361 bytes=357281792 from=http://10.22.146.123:7002/index/snapshots/3/28 download_ms=3286 behind_ms=25960 since_publication_ms=28195
+2026-12-11T10:55:39.111348Z,search-pc-1523,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T10:55:45.543142600Z,search-pc-1523,A,loaded,shard=2 version=28 epoch=3 books=361 bytes=356851712 from=http://10.22.146.117:7002/index/snapshots/2/28 download_ms=37399 behind_ms=37403 since_publication_ms=43778
+2026-12-11T10:55:45.664358800Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T10:56:00.005636Z,search-pc-1523,A,loaded,shard=2 version=29 epoch=3 books=381 bytes=378200064 from=http://10.22.146.117:7002/index/snapshots/2/29 download_ms=13406 behind_ms=13406 since_publication_ms=21474
+2026-12-11T10:56:10.768056Z,search-pc-1523,A,loaded,shard=3 version=29 epoch=5 books=381 bytes=375812096 from=http://10.22.146.123:7002/index/snapshots/3/29 download_ms=8898 behind_ms=24121 since_publication_ms=25570
+2026-12-11T10:56:19.765455500Z,search-pc-1523,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T10:56:20.300753400Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T10:56:30.077909100Z,search-pc-1523,A,loaded,shard=2 version=30 epoch=3 books=401 bytes=396324864 from=http://10.22.146.117:7002/index/snapshots/2/30 download_ms=9144 behind_ms=9144 since_publication_ms=9125
+2026-12-11T10:56:35.440868200Z,search-pc-1523,A,loaded,shard=3 version=30 epoch=5 books=401 bytes=397602816 from=http://10.22.146.123:7002/index/snapshots/3/30 download_ms=4322 behind_ms=4324 since_publication_ms=6353
+2026-12-11T10:57:36.208685Z,search-pc-1523,A,loaded,shard=2 version=31 epoch=3 books=421 bytes=417816576 from=http://10.22.146.117:7002/index/snapshots/2/31 download_ms=16039 behind_ms=16039 since_publication_ms=16020
+2026-12-11T10:57:46.983317500Z,search-pc-1523,A,loaded,shard=3 version=31 epoch=5 books=421 bytes=416333824 from=http://10.22.146.123:7002/index/snapshots/3/31 download_ms=10191 behind_ms=10192 since_publication_ms=23007
+2026-12-11T10:58:25.969033800Z,search-pc-1523,A,loaded,shard=3 version=32 epoch=5 books=441 bytes=437497856 from=http://10.22.146.123:7002/index/snapshots/3/32 download_ms=2894 behind_ms=2894 since_publication_ms=2896
+2026-12-11T10:58:31.029095100Z,search-pc-1523,A,loaded,shard=2 version=32 epoch=3 books=436 bytes=432697344 from=http://10.22.146.117:7002/index/snapshots/2/32 download_ms=4978 behind_ms=4985 since_publication_ms=7293
+2026-12-11T10:58:57.835779400Z,search-pc-1523,A,loaded,shard=3 version=33 epoch=5 books=461 bytes=456151040 from=http://10.22.146.123:7002/index/snapshots/3/33 download_ms=4340 behind_ms=4340 since_publication_ms=4342
+2026-12-11T10:59:18.597820500Z,search-pc-1523,A,loaded,shard=2 version=33 epoch=3 books=441 bytes=437006336 from=http://10.22.146.117:7002/index/snapshots/2/33 download_ms=16355 behind_ms=16356 since_publication_ms=16355
+2026-12-11T11:00:07.415302500Z,search-pc-1523,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T11:00:14.275289700Z,search-pc-1523,A,loaded,shard=2 version=34 epoch=3 books=461 bytes=457371648 from=http://10.22.146.117:7002/index/snapshots/2/34 download_ms=36896 behind_ms=36896 since_publication_ms=36878
+2026-12-11T11:00:14.414536400Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T11:00:19.646273Z,search-pc-1523,A,loaded,shard=2 version=35 epoch=3 books=481 bytes=476450816 from=http://10.22.146.117:7002/index/snapshots/2/35 download_ms=5302 behind_ms=5302 since_publication_ms=25893
+2026-12-11T11:00:22.847744200Z,search-pc-1523,A,loaded,shard=3 version=34 epoch=5 books=481 bytes=476409856 from=http://10.22.146.123:7002/index/snapshots/3/34 download_ms=3092 behind_ms=8462 since_publication_ms=13625
+2026-12-11T11:01:04.916011400Z,search-pc-1523,A,loaded,shard=2 version=36 epoch=3 books=501 bytes=496271360 from=http://10.22.146.117:7002/index/snapshots/2/36 download_ms=13152 behind_ms=13154 since_publication_ms=13140
+2026-12-11T11:01:23.730127Z,search-pc-1523,A,loaded,shard=3 version=35 epoch=5 books=501 bytes=496062464 from=http://10.22.146.123:7002/index/snapshots/3/35 download_ms=18560 behind_ms=18562 since_publication_ms=23794
+2026-12-11T11:02:03.171135400Z,search-pc-1523,A,loaded,shard=3 version=36 epoch=5 books=521 bytes=516661248 from=http://10.22.146.123:7002/index/snapshots/3/36 download_ms=2923 behind_ms=2924 since_publication_ms=2926
+2026-12-11T11:02:28.833604200Z,search-pc-1523,A,loaded,shard=2 version=37 epoch=3 books=521 bytes=515960832 from=http://10.22.146.117:7002/index/snapshots/2/37 download_ms=22962 behind_ms=22963 since_publication_ms=22951
+2026-12-11T11:02:54.790205Z,search-pc-1523,A,loaded,shard=3 version=37 epoch=5 books=541 bytes=534691840 from=http://10.22.146.123:7002/index/snapshots/3/37 download_ms=9612 behind_ms=9613 since_publication_ms=9615
+2026-12-11T11:03:58.103003700Z,search-pc-1523,A,loaded,shard=2 version=38 epoch=3 books=541 bytes=535597056 from=http://10.22.146.117:7002/index/snapshots/2/38 download_ms=28703 behind_ms=28704 since_publication_ms=28687
+2026-12-11T11:04:05.488052Z,search-pc-1523,A,loaded,shard=3 version=38 epoch=5 books=550 bytes=543752192 from=http://10.22.146.123:7002/index/snapshots/3/38 download_ms=7321 behind_ms=7322 since_publication_ms=33565
+2026-12-11T11:04:46.122027Z,search-pc-1523,A,loaded,shard=2 version=39 epoch=3 books=550 bytes=543813632 from=http://10.22.146.117:7002/index/snapshots/2/39 download_ms=23635 behind_ms=23636 since_publication_ms=23620
+2026-12-11T11:05:16.165440200Z,search-pc-1523,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T11:05:20.588934300Z,search-pc-1523,A,download_failed,"3:39 from http://10.22.146.123:7002/index/snapshots/3/39: fixed content-length: 543752192, bytes received: 351600640"
+2026-12-11T11:05:28.408726200Z,search-pc-1523,A,loaded,shard=3 version=39 epoch=5 books=550 bytes=543752192 from=http://10.22.146.125:7003/index/snapshots/3/39 download_ms=42234 behind_ms=42234 since_publication_ms=63008
+2026-12-11T11:05:28.413695400Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T11:05:39.174648200Z,search-pc-1523,A,loaded,shard=3 version=40 epoch=5 books=550 bytes=543752192 from=http://10.22.146.123:7002/index/snapshots/3/40 download_ms=9233 behind_ms=9234 since_publication_ms=9236
+2026-12-11T11:06:11.375267200Z,search-pc-1523,A,loaded,shard=2 version=40 epoch=3 books=550 bytes=543813632 from=http://10.22.146.117:7002/index/snapshots/2/40 download_ms=26045 behind_ms=26050 since_publication_ms=26042
+2026-12-11T11:06:21.834080900Z,search-pc-1523,A,loaded,shard=3 version=41 epoch=5 books=550 bytes=543752192 from=http://10.22.146.123:7002/index/snapshots/3/41 download_ms=3346 behind_ms=3347 since_publication_ms=3349
+2026-12-11T11:07:02.127913700Z,search-pc-1523,A,loaded,shard=2 version=41 epoch=3 books=550 bytes=543813632 from=http://10.22.146.117:7002/index/snapshots/2/41 download_ms=25860 behind_ms=25861 since_publication_ms=25848
+2026-12-11T11:07:23.289528500Z,search-pc-1523,A,loaded,shard=3 version=42 epoch=5 books=550 bytes=543752192 from=http://10.22.146.123:7002/index/snapshots/3/42 download_ms=20412 behind_ms=20412 since_publication_ms=20415
+2026-12-11T11:08:15.614942500Z,search-pc-1523,A,loaded,shard=2 version=42 epoch=3 books=550 bytes=543813632 from=http://10.22.146.117:7002/index/snapshots/2/42 download_ms=21036 behind_ms=21037 since_publication_ms=21022
+2026-12-11T11:08:18.746783200Z,search-pc-1523,A,loaded,shard=3 version=43 epoch=5 books=550 bytes=543752192 from=http://10.22.146.123:7002/index/snapshots/3/43 download_ms=3061 behind_ms=3061 since_publication_ms=16726
+2026-12-11T11:09:04.097701300Z,search-pc-1523,A,loaded,shard=2 version=43 epoch=3 books=550 bytes=543813632 from=http://10.22.146.117:7002/index/snapshots/2/43 download_ms=14998 behind_ms=14998 since_publication_ms=14985
+2026-12-11T11:09:34.933826Z,search-pc-1523,A,loaded,shard=2 version=44 epoch=3 books=550 bytes=543813632 from=http://10.22.146.117:7002/index/snapshots/2/44 download_ms=15046 behind_ms=15046 since_publication_ms=15032
+2026-12-11T11:10:17.487921800Z,search-pc-1523,A,loaded,shard=2 version=45 epoch=3 books=550 bytes=543813632 from=http://10.22.146.117:7002/index/snapshots/2/45 download_ms=15890 behind_ms=15891 since_publication_ms=15878
+2026-12-11T11:12:20.746486300Z,search-pc-1523,A,consul_deregistered,search-pc-1523
+2026-12-11T11:16:42.063310Z,search-pc-1523,A,ready,no shard published yet (empty index)
+2026-12-11T11:16:42.191620500Z,search-pc-1523,A,started,design=A url=http://10.22.146.123:7003 hazelcast=[10.22.146.123]:5702
+2026-12-11T11:16:42.291227Z,search-pc-1523,A,consul_registered,zcj-search search-pc-1523 at 10.22.146.123:7003
+2026-12-11T11:21:06.073887400Z,search-pc-1523,A,not_ready,shard 1 not loaded yet
+2026-12-11T11:21:06.492480800Z,search-pc-1523,A,loaded,shard=1 version=1 epoch=2 books=1 bytes=843776 from=http://10.22.146.125:7002/index/snapshots/1/1 download_ms=413 behind_ms=428 since_publication_ms=789
+2026-12-11T11:21:06.572422900Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T11:21:06.812834400Z,search-pc-1523,A,not_ready,shard 2 not loaded yet
+2026-12-11T11:21:06.955870900Z,search-pc-1523,A,loaded,shard=2 version=1 epoch=2 books=1 bytes=1519616 from=http://10.22.146.124:7002/index/snapshots/2/1 download_ms=177 behind_ms=178 since_publication_ms=169
+2026-12-11T11:21:07.124413100Z,search-pc-1523,A,loaded,shard=3 version=1 epoch=3 books=2 bytes=2326528 from=http://10.22.146.117:7002/index/snapshots/3/1 download_ms=163 behind_ms=163 since_publication_ms=309
+2026-12-11T11:21:07.621080700Z,search-pc-1523,A,loaded,shard=0 version=1 epoch=1 books=1 bytes=335872 from=http://10.22.146.123:7002/index/snapshots/0/1 download_ms=490 behind_ms=490 since_publication_ms=624
+2026-12-11T11:21:07.812653700Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T11:21:07.952071700Z,search-pc-1523,A,loaded,shard=1 version=2 epoch=2 books=13 bytes=12128256 from=http://10.22.146.125:7002/index/snapshots/1/2 download_ms=308 behind_ms=309 since_publication_ms=680
+2026-12-11T11:21:12.096459900Z,search-pc-1523,A,loaded,shard=1 version=3 epoch=2 books=33 bytes=31723520 from=http://10.22.146.125:7002/index/snapshots/1/3 download_ms=1025 behind_ms=1027 since_publication_ms=1278
+2026-12-11T11:21:12.509196700Z,search-pc-1523,A,loaded,shard=2 version=2 epoch=2 books=21 bytes=21299200 from=http://10.22.146.124:7002/index/snapshots/2/2 download_ms=370 behind_ms=377 since_publication_ms=551
+2026-12-11T11:21:13.009862800Z,search-pc-1523,A,loaded,shard=3 version=2 epoch=3 books=22 bytes=22118400 from=http://10.22.146.117:7002/index/snapshots/3/2 download_ms=491 behind_ms=890 since_publication_ms=893
+2026-12-11T11:21:18.694462Z,search-pc-1523,A,loaded,shard=1 version=4 epoch=2 books=53 bytes=51892224 from=http://10.22.146.125:7002/index/snapshots/1/4 download_ms=2339 behind_ms=2339 since_publication_ms=2586
+2026-12-11T11:21:20.187983800Z,search-pc-1523,A,loaded,shard=2 version=3 epoch=2 books=41 bytes=39424000 from=http://10.22.146.124:7002/index/snapshots/2/3 download_ms=1389 behind_ms=1390 since_publication_ms=2076
+2026-12-11T11:21:21.424736500Z,search-pc-1523,A,loaded,shard=3 version=3 epoch=3 books=42 bytes=41877504 from=http://10.22.146.117:7002/index/snapshots/3/3 download_ms=1231 behind_ms=1232 since_publication_ms=2318
+2026-12-11T11:21:21.754735100Z,search-pc-1523,A,loaded,shard=0 version=2 epoch=1 books=21 bytes=19734528 from=http://10.22.146.123:7002/index/snapshots/0/2 download_ms=313 behind_ms=315 since_publication_ms=1421
+2026-12-11T11:21:25.224179200Z,search-pc-1523,A,loaded,shard=1 version=5 epoch=2 books=73 bytes=72458240 from=http://10.22.146.125:7002/index/snapshots/1/5 download_ms=3088 behind_ms=3089 since_publication_ms=3385
+2026-12-11T11:21:28.044203500Z,search-pc-1523,A,loaded,shard=2 version=4 epoch=2 books=61 bytes=60215296 from=http://10.22.146.124:7002/index/snapshots/2/4 download_ms=1726 behind_ms=1747 since_publication_ms=2283
+2026-12-11T11:21:29.567960400Z,search-pc-1523,A,loaded,shard=1 version=6 epoch=2 books=93 bytes=91230208 from=http://10.22.146.125:7002/index/snapshots/1/6 download_ms=1505 behind_ms=1506 since_publication_ms=2451
+2026-12-11T11:21:30.301878600Z,search-pc-1523,A,loaded,shard=3 version=4 epoch=3 books=62 bytes=61480960 from=http://10.22.146.117:7002/index/snapshots/3/4 download_ms=727 behind_ms=2247 since_publication_ms=3098
+2026-12-11T11:21:33.292802100Z,search-pc-1523,A,loaded,shard=0 version=3 epoch=1 books=41 bytes=40693760 from=http://10.22.146.123:7002/index/snapshots/0/3 download_ms=304 behind_ms=305 since_publication_ms=308
+2026-12-11T11:21:36.843351800Z,search-pc-1523,A,loaded,shard=1 version=7 epoch=2 books=113 bytes=112394240 from=http://10.22.146.125:7002/index/snapshots/1/7 download_ms=3190 behind_ms=3203 since_publication_ms=3483
+2026-12-11T11:21:38.144619500Z,search-pc-1523,A,loaded,shard=2 version=5 epoch=2 books=81 bytes=80674816 from=http://10.22.146.124:7002/index/snapshots/2/5 download_ms=1281 behind_ms=1281 since_publication_ms=3539
+2026-12-11T11:21:39.339265100Z,search-pc-1523,A,loaded,shard=3 version=5 epoch=3 books=82 bytes=80760832 from=http://10.22.146.117:7002/index/snapshots/3/5 download_ms=1187 behind_ms=2480 since_publication_ms=3778
+2026-12-11T11:21:45.294266100Z,search-pc-1523,A,loaded,shard=1 version=8 epoch=2 books=133 bytes=130752512 from=http://10.22.146.125:7002/index/snapshots/1/8 download_ms=4830 behind_ms=4831 since_publication_ms=5078
+2026-12-11T11:21:45.742514100Z,search-pc-1523,A,loaded,shard=0 version=4 epoch=1 books=61 bytes=59506688 from=http://10.22.146.123:7002/index/snapshots/0/4 download_ms=427 behind_ms=427 since_publication_ms=3982
+2026-12-11T11:21:47.354672300Z,search-pc-1523,A,loaded,shard=2 version=6 epoch=2 books=101 bytes=100421632 from=http://10.22.146.124:7002/index/snapshots/2/6 download_ms=1604 behind_ms=2036 since_publication_ms=2770
+2026-12-11T11:22:17.669815200Z,search-pc-1523,A,download_failed,"1:9 from http://10.22.146.125:7002/index/snapshots/1/9: fixed content-length: 150347776, bytes received: 127844716"
+2026-12-11T11:22:17.672814500Z,search-pc-1523,A,load_failed,"shard 1 v9: no holder could serve 1:9 (last error: fixed content-length: 150347776, bytes received: 127844716)"
+2026-12-11T11:22:18.072528500Z,search-pc-1523,A,not_ready,manifest not read for 30 s: cannot tell whether the local copies are current
+2026-12-11T11:22:19.392938800Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T11:22:23.463805200Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:22:27.542180600Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:22:27.542180600Z,search-pc-1523,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:22:36.677330200Z,search-pc-1523,A,loaded,shard=2 version=9 epoch=2 books=161 bytes=159248384 from=http://10.22.146.124:7002/index/snapshots/2/9 download_ms=9114 behind_ms=17300 since_publication_ms=25325
+2026-12-11T11:22:38.598077700Z,search-pc-1523,A,loaded,shard=3 version=7 epoch=3 books=122 bytes=120786944 from=http://10.22.146.117:7002/index/snapshots/3/7 download_ms=1905 behind_ms=19225 since_publication_ms=26593
+2026-12-11T11:22:42.681442200Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:22:46.755094Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:22:46.755094Z,search-pc-1523,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:22:49.583403400Z,search-pc-1523,A,not_ready,shard 1 behind version 12 for 30 s
+2026-12-11T11:22:50.007463600Z,search-pc-1523,A,loaded,shard=0 version=5 epoch=1 books=81 bytes=79765504 from=http://10.22.146.123:7002/index/snapshots/0/5 download_ms=3180 behind_ms=3194 since_publication_ms=10161
+2026-12-11T11:22:54.067566600Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:22:58.148734Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:22:58.149622100Z,search-pc-1523,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:22:59.760325500Z,search-pc-1523,A,loaded,shard=3 version=8 epoch=3 books=142 bytes=139857920 from=http://10.22.146.117:7002/index/snapshots/3/8 download_ms=1602 behind_ms=12973 since_publication_ms=17859
+2026-12-11T11:23:00.271320500Z,search-pc-1523,A,loaded,shard=0 version=6 epoch=1 books=101 bytes=99213312 from=http://10.22.146.123:7002/index/snapshots/0/6 download_ms=501 behind_ms=501 since_publication_ms=1026
+2026-12-11T11:23:04.341568900Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:23:08.388774100Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:23:08.388774100Z,search-pc-1523,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:23:11.141754700Z,search-pc-1523,A,loaded,shard=2 version=11 epoch=2 books=201 bytes=197996544 from=http://10.22.146.124:7002/index/snapshots/2/11 download_ms=2736 behind_ms=11363 since_publication_ms=14010
+2026-12-11T11:23:15.181676400Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:23:19.245886300Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:23:19.245886300Z,search-pc-1523,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:23:29.625413Z,search-pc-1523,A,loaded,shard=3 version=9 epoch=3 books=162 bytes=160997376 from=http://10.22.146.117:7002/index/snapshots/3/9 download_ms=10363 behind_ms=18464 since_publication_ms=25606
+2026-12-11T11:23:33.683422200Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:23:37.720447200Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:23:37.720447200Z,search-pc-1523,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:23:40.394954200Z,search-pc-1523,A,loaded,shard=2 version=12 epoch=2 books=221 bytes=219074560 from=http://10.22.146.124:7002/index/snapshots/2/12 download_ms=2648 behind_ms=10742 since_publication_ms=15530
+2026-12-11T11:23:42.733060100Z,search-pc-1523,A,loaded,shard=3 version=10 epoch=3 books=182 bytes=180518912 from=http://10.22.146.117:7002/index/snapshots/3/10 download_ms=2316 behind_ms=13084 since_publication_ms=24415
+2026-12-11T11:23:46.780893300Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:23:50.821487500Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:23:50.821487500Z,search-pc-1523,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:23:53.698005300Z,search-pc-1523,A,loaded,shard=2 version=14 epoch=2 books=250 bytes=247259136 from=http://10.22.146.124:7002/index/snapshots/2/14 download_ms=2844 behind_ms=10931 since_publication_ms=14125
+2026-12-11T11:23:55.946023700Z,search-pc-1523,A,loaded,shard=3 version=11 epoch=3 books=202 bytes=200376320 from=http://10.22.146.117:7002/index/snapshots/3/11 download_ms=2221 behind_ms=13185 since_publication_ms=14754
+2026-12-11T11:23:59.998702500Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:24:04.049794900Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:24:13.180015700Z,search-pc-1523,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:24:18.609879600Z,search-pc-1523,A,loaded,shard=3 version=12 epoch=3 books=222 bytes=220385280 from=http://10.22.146.117:7002/index/snapshots/3/12 download_ms=5408 behind_ms=22640 since_publication_ms=26293
+2026-12-11T11:24:22.682133700Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:24:26.748656400Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:24:26.749720200Z,search-pc-1523,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:24:30.800379100Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:24:34.866523600Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:24:34.866523600Z,search-pc-1523,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:24:38.933588800Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:24:42.999544800Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:24:42.999544800Z,search-pc-1523,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:24:50.380881400Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7002/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:24:55.819877200Z,search-pc-1523,A,download_failed,1:12 from http://10.22.146.125:7003/index/snapshots/1/12: Connection refused: getsockopt
+2026-12-11T11:24:55.820880500Z,search-pc-1523,A,load_failed,shard 1 v12: no holder could serve 1:12 (last error: Connection refused: getsockopt)
+2026-12-11T11:24:59.907135200Z,search-pc-1523,A,download_failed,3:13 from http://10.22.146.117:7002/index/snapshots/3/13: Connection refused: getsockopt
+2026-12-11T11:24:59.907135200Z,search-pc-1523,A,load_failed,shard 3 v13: no holder could serve 3:13 (last error: Connection refused: getsockopt)
+2026-12-11T11:25:00.135933200Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T11:25:02.048443900Z,search-pc-1523,A,loaded,shard=1 version=13 epoch=3 books=213 bytes=209600512 from=http://10.22.146.123:7002/index/snapshots/1/13 download_ms=2081 behind_ms=2082 since_publication_ms=4133
+2026-12-11T11:25:06.078225900Z,search-pc-1523,A,download_failed,3:13 from http://10.22.146.117:7002/index/snapshots/3/13: Connection refused: getsockopt
+2026-12-11T11:25:06.078225900Z,search-pc-1523,A,load_failed,shard 3 v13: no holder could serve 3:13 (last error: Connection refused: getsockopt)
+2026-12-11T11:25:10.126124800Z,search-pc-1523,A,download_failed,3:13 from http://10.22.146.117:7002/index/snapshots/3/13: Connection refused: getsockopt
+2026-12-11T11:25:10.126124800Z,search-pc-1523,A,load_failed,shard 3 v13: no holder could serve 3:13 (last error: Connection refused: getsockopt)
+2026-12-11T11:25:14.233519500Z,search-pc-1523,A,download_failed,3:13 from http://10.22.146.117:7002/index/snapshots/3/13: Connection refused: getsockopt
+2026-12-11T11:25:14.233519500Z,search-pc-1523,A,load_failed,shard 3 v13: no holder could serve 3:13 (last error: Connection refused: getsockopt)
+2026-12-11T11:25:18.386083600Z,search-pc-1523,A,not_ready,shard 3 behind version 13 for 31 s
+2026-12-11T11:25:23.095874900Z,search-pc-1523,A,loaded,shard=1 version=14 epoch=3 books=233 bytes=229830656 from=http://10.22.146.123:7002/index/snapshots/1/14 download_ms=7503 behind_ms=7503 since_publication_ms=10519
+2026-12-11T11:25:27.162891400Z,search-pc-1523,A,download_failed,3:13 from http://10.22.146.117:7002/index/snapshots/3/13: Connection refused: getsockopt
+2026-12-11T11:25:27.162891400Z,search-pc-1523,A,load_failed,shard 3 v13: no holder could serve 3:13 (last error: Connection refused: getsockopt)
+2026-12-11T11:25:31.211259700Z,search-pc-1523,A,download_failed,3:13 from http://10.22.146.117:7002/index/snapshots/3/13: Connection refused: getsockopt
+2026-12-11T11:25:31.212261500Z,search-pc-1523,A,load_failed,shard 3 v13: no holder could serve 3:13 (last error: Connection refused: getsockopt)
+2026-12-11T11:25:35.243973800Z,search-pc-1523,A,download_failed,3:13 from http://10.22.146.117:7002/index/snapshots/3/13: Connection refused: getsockopt
+2026-12-11T11:25:35.243973800Z,search-pc-1523,A,load_failed,shard 3 v13: no holder could serve 3:13 (last error: Connection refused: getsockopt)
+2026-12-11T11:25:36.017018Z,search-pc-1523,A,loaded,shard=0 version=7 epoch=1 books=121 bytes=118984704 from=http://10.22.146.123:7002/index/snapshots/0/7 download_ms=761 behind_ms=761 since_publication_ms=1333
+2026-12-11T11:25:40.064239100Z,search-pc-1523,A,download_failed,3:13 from http://10.22.146.117:7002/index/snapshots/3/13: Connection refused: getsockopt
+2026-12-11T11:25:40.064239100Z,search-pc-1523,A,load_failed,shard 3 v13: no holder could serve 3:13 (last error: Connection refused: getsockopt)
+2026-12-11T11:25:44.113660800Z,search-pc-1523,A,download_failed,3:13 from http://10.22.146.117:7002/index/snapshots/3/13: Connection refused: getsockopt
+2026-12-11T11:25:44.113660800Z,search-pc-1523,A,load_failed,shard 3 v13: no holder could serve 3:13 (last error: Connection refused: getsockopt)
+2026-12-11T11:25:45.602767400Z,search-pc-1523,A,loaded,shard=1 version=15 epoch=3 books=250 bytes=247263232 from=http://10.22.146.123:7002/index/snapshots/1/15 download_ms=1459 behind_ms=1459 since_publication_ms=1558
+2026-12-11T11:25:49.700580600Z,search-pc-1523,A,download_failed,3:13 from http://10.22.146.117:7002/index/snapshots/3/13: Connection refused: getsockopt
+2026-12-11T11:25:49.700580600Z,search-pc-1523,A,load_failed,shard 3 v13: no holder could serve 3:13 (last error: Connection refused: getsockopt)
+2026-12-11T11:25:53.794000800Z,search-pc-1523,A,download_failed,3:13 from http://10.22.146.117:7002/index/snapshots/3/13: Connection refused: getsockopt
+2026-12-11T11:25:53.794000800Z,search-pc-1523,A,load_failed,shard 3 v13: no holder could serve 3:13 (last error: Connection refused: getsockopt)
+2026-12-11T11:25:57.887264600Z,search-pc-1523,A,download_failed,3:13 from http://10.22.146.117:7002/index/snapshots/3/13: Connection refused: getsockopt
+2026-12-11T11:25:57.887264600Z,search-pc-1523,A,load_failed,shard 3 v13: no holder could serve 3:13 (last error: Connection refused: getsockopt)
+2026-12-11T11:26:01.962525600Z,search-pc-1523,A,download_failed,3:13 from http://10.22.146.117:7002/index/snapshots/3/13: Connection refused: getsockopt
+2026-12-11T11:26:01.962525600Z,search-pc-1523,A,load_failed,shard 3 v13: no holder could serve 3:13 (last error: Connection refused: getsockopt)
+2026-12-11T11:26:06.023564500Z,search-pc-1523,A,download_failed,3:13 from http://10.22.146.117:7002/index/snapshots/3/13: Connection refused: getsockopt
+2026-12-11T11:26:06.023564500Z,search-pc-1523,A,load_failed,shard 3 v13: no holder could serve 3:13 (last error: Connection refused: getsockopt)
+2026-12-11T11:26:06.074569900Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T11:26:08.137418700Z,search-pc-1523,A,loaded,shard=0 version=8 epoch=1 books=141 bytes=139567104 from=http://10.22.146.123:7002/index/snapshots/0/8 download_ms=2096 behind_ms=2096 since_publication_ms=2151
+2026-12-11T11:26:10.895113900Z,search-pc-1523,A,loaded,shard=3 version=14 epoch=4 books=242 bytes=239628288 from=http://10.22.146.124:7002/index/snapshots/3/14 download_ms=2734 behind_ms=4845 since_publication_ms=7077
+2026-12-11T11:26:13.876966700Z,search-pc-1523,A,loaded,shard=3 version=15 epoch=4 books=250 bytes=247259136 from=http://10.22.146.124:7002/index/snapshots/3/15 download_ms=2951 behind_ms=2951 since_publication_ms=3782
+2026-12-11T11:26:34.587339500Z,search-pc-1523,A,loaded,shard=0 version=9 epoch=1 books=161 bytes=158846976 from=http://10.22.146.123:7002/index/snapshots/0/9 download_ms=989 behind_ms=989 since_publication_ms=992
+2026-12-11T11:26:44.885845700Z,search-pc-1523,A,loaded,shard=0 version=10 epoch=1 books=181 bytes=178360320 from=http://10.22.146.123:7002/index/snapshots/0/10 download_ms=1240 behind_ms=1240 since_publication_ms=1242
+2026-12-11T11:27:11.381127600Z,search-pc-1523,A,loaded,shard=0 version=11 epoch=1 books=201 bytes=197689344 from=http://10.22.146.123:7002/index/snapshots/0/11 download_ms=1426 behind_ms=1426 since_publication_ms=1428
+2026-12-11T11:27:22.238741600Z,search-pc-1523,A,loaded,shard=0 version=12 epoch=1 books=221 bytes=217886720 from=http://10.22.146.123:7002/index/snapshots/0/12 download_ms=1315 behind_ms=1315 since_publication_ms=1317
+2026-12-11T11:27:44.207513100Z,search-pc-1523,A,loaded,shard=0 version=13 epoch=1 books=241 bytes=237633536 from=http://10.22.146.123:7002/index/snapshots/0/13 download_ms=1454 behind_ms=1455 since_publication_ms=1456
+2026-12-11T11:27:54.735963900Z,search-pc-1523,A,loaded,shard=0 version=14 epoch=1 books=250 bytes=247222272 from=http://10.22.146.123:7002/index/snapshots/0/14 download_ms=2713 behind_ms=2714 since_publication_ms=2716
+2026-12-11T11:32:43.055431300Z,search-pc-1523,A,consul_deregistered,search-pc-1523
+2026-12-11T11:39:20.344787800Z,search-pc-1523,B,ready,every partition of the index has an owner
+2026-12-11T11:39:20.449182Z,search-pc-1523,B,started,design=B url=http://10.22.146.123:7003 hazelcast=[10.22.146.123]:5702
+2026-12-11T11:39:20.535412Z,search-pc-1523,B,consul_registered,zcj-search search-pc-1523 at 10.22.146.123:7003
+2026-12-11T11:54:49.332590500Z,search-pc-1523,B,not_ready,45 partitions have no owner
+2026-12-11T11:54:56.603441300Z,search-pc-1523,B,ready,every partition of the index has an owner
+2026-12-11T11:58:47.890932300Z,search-pc-1523,B,not_ready,45 partitions have no owner
+2026-12-11T12:07:07.585265900Z,search-pc-1523,B,consul_deregistered,search-pc-1523
+2026-12-11T12:11:17.251734800Z,search-pc-1523,B,ready,every partition of the index has an owner
+2026-12-11T12:11:17.407556400Z,search-pc-1523,B,started,design=B url=http://10.22.146.123:7003 hazelcast=[10.22.146.123]:5702
+2026-12-11T12:11:17.516114Z,search-pc-1523,B,consul_registered,zcj-search search-pc-1523 at 10.22.146.123:7003
+2026-12-11T12:17:43.656738100Z,search-pc-1523,B,not_ready,91 partitions have no owner
+2026-12-11T12:28:10.248745200Z,search-pc-1523,B,ready,every partition of the index has an owner
+2026-12-11T12:36:09.721129700Z,search-pc-1523,B,not_ready,no data member holds the index
+2026-12-11T13:18:13.480689600Z,search-pc-1523,B,ready,every partition of the index has an owner
+2026-12-11T13:18:48.348874400Z,search-pc-1523,B,not_ready,no data member holds the index
+2026-12-11T13:23:13.698223500Z,search-pc-1523,B,consul_deregistered,search-pc-1523
+2026-12-11T13:25:26.080732200Z,search-pc-1523,B,ready,every partition of the index has an owner
+2026-12-11T13:25:26.215365200Z,search-pc-1523,B,started,design=B url=http://10.22.146.123:7003 hazelcast=[10.22.146.123]:5702
+2026-12-11T13:25:26.335084800Z,search-pc-1523,B,consul_registered,zcj-search search-pc-1523 at 10.22.146.123:7003
+2026-12-11T13:28:06.643346900Z,search-pc-1523,B,not_ready,181 partitions have no owner
+2026-12-11T13:28:07.943971100Z,search-pc-1523,B,ready,every partition of the index has an owner
+2026-12-11T13:47:14.193045400Z,search-pc-1523,B,consul_deregistered,search-pc-1523
+2026-12-11T13:50:31.531089900Z,search-pc-1523,B,ready,every partition of the index has an owner
+2026-12-11T13:50:31.800350Z,search-pc-1523,B,started,design=B url=http://10.22.146.123:7003 hazelcast=[10.22.146.123]:5702
+2026-12-11T13:50:31.926441400Z,search-pc-1523,B,consul_registered,zcj-search search-pc-1523 at 10.22.146.123:7003
+2026-12-11T13:51:21.298406400Z,search-pc-1523,B,consul_deregistered,search-pc-1523
+2026-12-11T13:54:21.776212200Z,search-pc-1523,A,not_ready,manifest not read yet
+2026-12-11T13:54:21.931419400Z,search-pc-1523,A,started,design=A url=http://10.22.146.123:7003 hazelcast=[10.22.146.123]:5702
+2026-12-11T13:54:21.934418500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:54:26.936884700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:54:31.937929300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:54:36.938447800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:54:41.939328400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:54:46.940497400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:54:51.942123500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:54:56.943430800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:55:01.943691900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:55:06.945385800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:55:11.946072100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:55:16.947186100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:55:21.950076100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:55:26.951474800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:55:31.954193500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:55:36.954833100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:55:41.955420700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:55:46.956977500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:55:51.958375700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:55:56.959963200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:56:01.962271800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:56:06.963416900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:56:11.964677200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:56:16.966133Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:56:21.966817200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:56:26.967385400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:56:31.968533600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:56:36.969680Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:56:41.970812300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:56:46.973105200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:56:51.974843400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:56:56.976252100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:57:01.977112500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:57:06.977480500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:57:11.979360100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:57:16.981208700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:57:21.983123100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:57:26.983736800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:57:31.985785300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:57:36.986632600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:57:41.987533400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:57:46.987894200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:57:51.988911800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:57:56.989177Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:58:01.990638Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:58:06.992550200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:58:11.994786900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:58:16.995200800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:58:21.996753700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:58:26.998219900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:58:31.999643700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:58:37.001146100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:58:42.003055300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:58:47.004087600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:58:52.006049700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:58:57.008719800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:59:02.009698100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:59:07.009934100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:59:12.011831100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:59:17.012140900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:59:22.012674700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:59:27.012907500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:59:32.013910300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:59:37.014473400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:59:42.015210300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:59:47.015663800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:59:52.016204400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T13:59:57.017189100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:00:02.017834Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:00:07.018665400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:00:12.019491800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:00:17.019978400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:00:22.021280700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:00:27.021717700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:00:32.025152300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:00:37.026461900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:00:42.026239400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:00:47.028925200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:00:52.030828200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:00:57.031105800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:01:02.031809900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:01:07.032441300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:01:12.033310400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:01:17.035306700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:01:22.036078100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:01:27.036449800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:01:32.038166100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:01:37.038715500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:01:42.039652800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:01:47.041323100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:01:52.042030100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:01:57.043274100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:02:02.044424400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:02:07.046190100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:02:12.047953900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:02:17.048187600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:02:22.049429700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:02:27.049850800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:02:32.050681700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:02:37.051175700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:02:42.052278400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:02:47.052979800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:02:52.053206200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:02:57.053714100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:03:02.055333700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:03:07.056732600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:03:12.057882200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:03:17.059840900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:03:22.060141800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:03:27.061015300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:03:32.063055500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:03:37.064181800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:03:42.066206100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:03:47.067926400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:03:52.069420300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:03:57.070435700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:04:02.071722700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:04:07.073485900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:04:12.073735100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:04:17.074847Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:04:22.077004600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:04:27.078344100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:04:32.080212900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:04:37.081229Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:04:42.081906200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:04:47.082814100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:04:52.084288400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:04:57.086222300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:05:02.087871300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:05:07.088957800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:05:12.089846900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:05:17.090555900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:05:22.091695500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:05:27.092778600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:05:32.093410800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:05:37.094723Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:05:42.096409600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:05:47.097959400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:05:52.099402100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:05:57.101351300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:06:02.102813700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:06:07.104326900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:06:12.105144600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:06:17.105470Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:06:22.106537700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:06:27.108292800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:06:32.118992300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:06:37.133380800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:06:42.134205Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:06:47.134511300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:06:52.136035700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:06:57.136869700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:07:02.137393300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:07:07.139311300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:07:12.140526800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:07:17.140739400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:07:22.140978400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:07:27.142624800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:07:32.143693400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:07:37.145046300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:07:42.146076700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:07:47.146478200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:07:52.147032400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:07:57.148159100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:08:02.149987400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:08:07.151986300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:08:12.153011200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:08:17.154980600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:08:22.155269300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:08:27.156198200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:08:32.157830Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:08:37.159822900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:08:42.160920Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:08:47.161450900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:08:52.163308500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:08:57.163890100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:09:02.164701300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:09:07.165120600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:09:12.165634900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:09:17.166221900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:09:22.166915500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:09:27.167618100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:09:32.168267600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:09:37.168810Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:09:42.169315800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:09:47.170741800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:09:52.171079800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:09:57.172679100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:10:02.173069500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:10:07.173750300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:10:12.174480400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:10:17.176008Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:10:22.177256600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:10:27.178408500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:10:32.180317100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:10:37.181490100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:10:42.182773200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:10:47.183465500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:10:52.184673700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:10:57.186359600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:11:02.187281800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:11:07.188035400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:11:12.189389200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:11:17.190312300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:11:22.192242900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:11:27.193556700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:11:32.193904700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:11:37.194328400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:11:42.194528800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:11:47.195095900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:11:52.195967Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:11:57.196566300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:12:02.197638500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:12:07.199284400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:12:12.201096300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:12:17.201385900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:12:22.202881900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:12:27.203495300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:12:32.203787600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:12:37.204197100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:12:42.205154700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:12:47.206128500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:12:52.207254200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:12:57.208962800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:13:02.210304500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:13:07.211525200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:13:12.213412100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:13:17.213682900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:13:22.215368600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:13:27.216000800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:13:32.217000700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:13:37.219006500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:13:42.219363800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:13:47.220381Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:13:52.221123200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:13:57.221482100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:14:02.223087100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:14:07.223561200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:14:12.225666600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:14:17.227775600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:14:22.229049100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:14:27.229636200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:14:32.230633400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:14:37.232898900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:14:42.234265800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:14:47.234759600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:14:52.246155700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:14:57.251615800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:15:02.252385400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:15:07.253326200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:15:12.260281900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:15:17.261043700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:15:22.261565200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:15:27.262072Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:15:32.262731200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:15:37.263423700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:15:42.263977Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:15:47.264486Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:15:52.265212200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:15:57.267336Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:16:02.268443300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:16:07.268963600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:16:12.269185400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:16:17.269946600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:16:22.271604Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:16:27.272003700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:16:32.273542300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:16:37.274096300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:16:42.274266100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:16:47.276819700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:16:52.278759900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:16:57.279642200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:17:02.280265900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:17:07.282224400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:17:12.283618600Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:17:17.284571100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:17:22.284962100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:17:27.285229700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:17:32.287273300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:17:37.288312400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:17:42.288772900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:17:47.289957900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:17:52.291813500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:17:57.292702500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:18:02.294179800Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:18:07.294683700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:18:12.295686300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:18:17.296991700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:18:22.297479400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:18:27.299425100Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:18:32.301259300Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:18:37.302658200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:18:42.303963200Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:18:47.304346Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:18:52.305111700Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:18:57.305619500Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:19:02.306529900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:19:07.306812900Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:19:12.308575400Z,search-pc-1523,A,consul_registration_failed,unsupported URI http://IP_PC1:8500/v1/agent/service/register
+2026-12-11T14:22:07.211073600Z,search-pc-1523,A,ready,no shard published yet (empty index)
+2026-12-11T14:22:07.391290200Z,search-pc-1523,A,started,design=A url=http://10.22.146.123:7003 hazelcast=[10.22.146.123]:5702
+2026-12-11T14:22:07.515333600Z,search-pc-1523,A,consul_registered,zcj-search search-pc-1523 at 10.22.146.123:7003
+2026-12-11T14:23:29.459815900Z,search-pc-1523,A,not_ready,shard 0 not loaded yet
+2026-12-11T14:23:29.638479200Z,search-pc-1523,A,loaded,shard=0 version=1 epoch=1 books=4 bytes=4173824 from=http://10.22.146.123:7002/index/snapshots/0/1 download_ms=249 behind_ms=257 since_publication_ms=296
+2026-12-11T14:23:29.709748600Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T14:23:36.209988200Z,search-pc-1523,A,not_ready,shard 1 not loaded yet
+2026-12-11T14:23:36.400324300Z,search-pc-1523,A,loaded,shard=1 version=1 epoch=1 books=20 bytes=19832832 from=http://10.22.146.123:7002/index/snapshots/1/1 download_ms=278 behind_ms=279 since_publication_ms=282
+2026-12-11T14:23:36.460593500Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T14:23:43.182071300Z,search-pc-1523,A,loaded,shard=2 version=1 epoch=1 books=20 bytes=19812352 from=http://10.22.146.123:7002/index/snapshots/2/1 download_ms=185 behind_ms=186 since_publication_ms=188
+2026-12-11T14:23:49.150312600Z,search-pc-1523,A,loaded,shard=3 version=1 epoch=1 books=20 bytes=19816448 from=http://10.22.146.123:7002/index/snapshots/3/1 download_ms=185 behind_ms=186 since_publication_ms=190
+2026-12-11T14:23:56.906588400Z,search-pc-1523,A,loaded,shard=0 version=2 epoch=1 books=24 bytes=23965696 from=http://10.22.146.123:7002/index/snapshots/0/2 download_ms=207 behind_ms=207 since_publication_ms=210
+2026-12-11T14:24:03.684210600Z,search-pc-1523,A,loaded,shard=1 version=2 epoch=1 books=40 bytes=39620608 from=http://10.22.146.123:7002/index/snapshots/1/2 download_ms=313 behind_ms=313 since_publication_ms=316
+2026-12-11T14:24:07.805544300Z,search-pc-1523,A,loaded,shard=2 version=2 epoch=1 books=40 bytes=39632896 from=http://10.22.146.123:7002/index/snapshots/2/2 download_ms=340 behind_ms=340 since_publication_ms=343
+2026-12-11T14:24:11.802260500Z,search-pc-1523,A,loaded,shard=3 version=2 epoch=1 books=40 bytes=39612416 from=http://10.22.146.123:7002/index/snapshots/3/2 download_ms=277 behind_ms=278 since_publication_ms=280
+2026-12-11T14:24:16.101730200Z,search-pc-1523,A,loaded,shard=0 version=3 epoch=1 books=44 bytes=43753472 from=http://10.22.146.123:7002/index/snapshots/0/3 download_ms=332 behind_ms=332 since_publication_ms=334
+2026-12-11T14:24:19.370013Z,search-pc-1523,A,loaded,shard=1 version=3 epoch=1 books=50 bytes=49500160 from=http://10.22.146.123:7002/index/snapshots/1/3 download_ms=274 behind_ms=274 since_publication_ms=276
+2026-12-11T14:24:22.099466500Z,search-pc-1523,A,loaded,shard=2 version=3 epoch=1 books=50 bytes=49504256 from=http://10.22.146.123:7002/index/snapshots/2/3 download_ms=297 behind_ms=298 since_publication_ms=300
+2026-12-11T14:24:24.846111300Z,search-pc-1523,A,loaded,shard=3 version=3 epoch=1 books=50 bytes=49496064 from=http://10.22.146.123:7002/index/snapshots/3/3 download_ms=250 behind_ms=250 since_publication_ms=252
+2026-12-11T14:24:42.598911300Z,search-pc-1523,A,loaded,shard=0 version=4 epoch=1 books=50 bytes=49504256 from=http://10.22.146.123:7002/index/snapshots/0/4 download_ms=303 behind_ms=303 since_publication_ms=305
+2026-12-11T14:26:37.200954200Z,search-pc-1523,A,loaded,shard=3 version=4 epoch=1 books=51 bytes=50774016 from=http://10.22.146.123:7002/index/snapshots/3/4 download_ms=569 behind_ms=570 since_publication_ms=573
+2026-12-11T14:26:43.763974200Z,search-pc-1523,A,loaded,shard=0 version=5 epoch=1 books=70 bytes=69271552 from=http://10.22.146.123:7002/index/snapshots/0/5 download_ms=463 behind_ms=464 since_publication_ms=466
+2026-12-11T14:26:49.184708800Z,search-pc-1523,A,loaded,shard=1 version=4 epoch=1 books=70 bytes=69263360 from=http://10.22.146.123:7002/index/snapshots/1/4 download_ms=485 behind_ms=486 since_publication_ms=487
+2026-12-11T14:26:54.713448100Z,search-pc-1523,A,loaded,shard=2 version=4 epoch=1 books=70 bytes=69287936 from=http://10.22.146.123:7002/index/snapshots/2/4 download_ms=491 behind_ms=492 since_publication_ms=493
+2026-12-11T14:27:17.001334Z,search-pc-1523,A,loaded,shard=3 version=5 epoch=1 books=71 bytes=70545408 from=http://10.22.146.123:7002/index/snapshots/3/5 download_ms=631 behind_ms=631 since_publication_ms=633
+2026-12-11T14:27:23.316677900Z,search-pc-1523,A,loaded,shard=0 version=6 epoch=1 books=90 bytes=89075712 from=http://10.22.146.123:7002/index/snapshots/0/6 download_ms=637 behind_ms=637 since_publication_ms=640
+2026-12-11T14:27:29.505404500Z,search-pc-1523,A,loaded,shard=1 version=5 epoch=1 books=90 bytes=89055232 from=http://10.22.146.123:7002/index/snapshots/1/5 download_ms=537 behind_ms=537 since_publication_ms=538
+2026-12-11T14:27:35.164548700Z,search-pc-1523,A,loaded,shard=2 version=5 epoch=1 books=90 bytes=89079808 from=http://10.22.146.123:7002/index/snapshots/2/5 download_ms=570 behind_ms=571 since_publication_ms=572
+2026-12-11T14:27:52.577938700Z,search-pc-1523,A,loaded,shard=3 version=6 epoch=1 books=91 bytes=90353664 from=http://10.22.146.123:7002/index/snapshots/3/6 download_ms=540 behind_ms=540 since_publication_ms=541
+2026-12-11T14:27:57.168721500Z,search-pc-1523,A,loaded,shard=0 version=7 epoch=1 books=100 bytes=98934784 from=http://10.22.146.123:7002/index/snapshots/0/7 download_ms=580 behind_ms=581 since_publication_ms=582
+2026-12-11T14:28:01.170317200Z,search-pc-1523,A,loaded,shard=1 version=6 epoch=1 books=100 bytes=98942976 from=http://10.22.146.123:7002/index/snapshots/1/6 download_ms=601 behind_ms=601 since_publication_ms=604
+2026-12-11T14:28:17.964267900Z,search-pc-1523,A,loaded,shard=2 version=6 epoch=1 books=100 bytes=98951168 from=http://10.22.146.123:7002/index/snapshots/2/6 download_ms=823 behind_ms=823 since_publication_ms=825
+2026-12-11T14:28:23.123831900Z,search-pc-1523,A,loaded,shard=3 version=7 epoch=1 books=100 bytes=98955264 from=http://10.22.146.123:7002/index/snapshots/3/7 download_ms=557 behind_ms=558 since_publication_ms=559
+2026-12-11T14:29:38.910963500Z,search-pc-1523,A,consul_deregistered,search-pc-1523
+2026-12-11T14:31:37.926790Z,search-pc-1523,B,ready,every partition of the index has an owner
+2026-12-11T14:31:38.143947400Z,search-pc-1523,B,started,design=B url=http://10.22.146.123:7003 hazelcast=[10.22.146.123]:5702
+2026-12-11T14:31:38.273505Z,search-pc-1523,B,consul_registered,zcj-search search-pc-1523 at 10.22.146.123:7003
+2026-12-11T15:03:11.866864Z,search-pc-1523,B,not_ready,no data member holds the index
+2026-12-11T15:03:23.465008500Z,search-pc-1523,B,consul_deregistered,search-pc-1523
+2026-12-11T15:06:24.920235900Z,search-pc-1523,A,ready,no shard published yet (empty index)
+2026-12-11T15:06:25.088749400Z,search-pc-1523,A,started,design=A url=http://10.22.146.123:7003 hazelcast=[10.22.146.123]:5702
+2026-12-11T15:06:25.200010600Z,search-pc-1523,A,consul_registered,zcj-search search-pc-1523 at 10.22.146.123:7003
+2026-12-11T15:11:08.921185600Z,search-pc-1523,A,not_ready,shard 3 not loaded yet
+2026-12-11T15:11:09.501596800Z,search-pc-1523,A,loaded,shard=0 version=3 epoch=1 books=50 bytes=49504256 from=http://10.22.146.124:7002/index/snapshots/0/3 download_ms=743 behind_ms=749 since_publication_ms=140207
+2026-12-11T15:11:10.061229800Z,search-pc-1523,A,loaded,shard=1 version=3 epoch=1 books=50 bytes=49500160 from=http://10.22.146.124:7002/index/snapshots/1/3 download_ms=557 behind_ms=1311 since_publication_ms=138141
+2026-12-11T15:11:10.608252400Z,search-pc-1523,A,loaded,shard=2 version=4 epoch=1 books=50 bytes=49504256 from=http://10.22.146.124:7002/index/snapshots/2/4 download_ms=545 behind_ms=1858 since_publication_ms=136445
+2026-12-11T15:11:11.157956600Z,search-pc-1523,A,loaded,shard=3 version=3 epoch=1 books=50 bytes=49496064 from=http://10.22.146.124:7002/index/snapshots/3/3 download_ms=548 behind_ms=2407 since_publication_ms=144577
+2026-12-11T15:11:11.169610800Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T15:11:46.148844200Z,search-pc-1523,A,loaded,shard=3 version=4 epoch=2 books=51 bytes=50774016 from=http://10.22.146.124:7002/index/snapshots/3/4 download_ms=1567 behind_ms=1568 since_publication_ms=1628
+2026-12-11T15:11:47.594752200Z,search-pc-1523,A,loaded,shard=0 version=4 epoch=1 books=51 bytes=49795072 from=http://10.22.146.123:7002/index/snapshots/0/4 download_ms=608 behind_ms=609 since_publication_ms=612
+2026-12-11T15:11:52.457055900Z,search-pc-1523,A,loaded,shard=2 version=5 epoch=2 books=70 bytes=69287936 from=http://10.22.146.124:7002/index/snapshots/2/5 download_ms=837 behind_ms=837 since_publication_ms=894
+2026-12-11T15:11:54.331461700Z,search-pc-1523,A,loaded,shard=1 version=4 epoch=1 books=70 bytes=68608000 from=http://10.22.146.123:7002/index/snapshots/1/4 download_ms=629 behind_ms=630 since_publication_ms=633
+2026-12-11T15:11:58.566678400Z,search-pc-1523,A,loaded,shard=3 version=5 epoch=2 books=71 bytes=70549504 from=http://10.22.146.124:7002/index/snapshots/3/5 download_ms=849 behind_ms=849 since_publication_ms=906
+2026-12-11T15:12:18.531020500Z,search-pc-1523,A,loaded,shard=2 version=6 epoch=2 books=90 bytes=89079808 from=http://10.22.146.124:7002/index/snapshots/2/6 download_ms=1033 behind_ms=1034 since_publication_ms=1090
+2026-12-11T15:12:19.066583800Z,search-pc-1523,A,loaded,shard=0 version=5 epoch=1 books=71 bytes=69550080 from=http://10.22.146.123:7002/index/snapshots/0/5 download_ms=515 behind_ms=518 since_publication_ms=624
+2026-12-11T15:12:25.397996100Z,search-pc-1523,A,loaded,shard=1 version=5 epoch=1 books=90 bytes=89055232 from=http://10.22.146.123:7002/index/snapshots/1/5 download_ms=758 behind_ms=759 since_publication_ms=763
+2026-12-11T15:12:26.410388400Z,search-pc-1523,A,loaded,shard=3 version=6 epoch=2 books=91 bytes=90353664 from=http://10.22.146.124:7002/index/snapshots/3/6 download_ms=993 behind_ms=995 since_publication_ms=1815
+2026-12-11T15:12:30.681861900Z,search-pc-1523,A,loaded,shard=2 version=7 epoch=2 books=100 bytes=98951168 from=http://10.22.146.124:7002/index/snapshots/2/7 download_ms=1084 behind_ms=1085 since_publication_ms=1142
+2026-12-11T15:12:32.111227Z,search-pc-1523,A,loaded,shard=0 version=6 epoch=1 books=91 bytes=89325568 from=http://10.22.146.123:7002/index/snapshots/0/6 download_ms=638 behind_ms=638 since_publication_ms=641
+2026-12-11T15:12:34.518921800Z,search-pc-1523,A,loaded,shard=3 version=7 epoch=2 books=100 bytes=98955264 from=http://10.22.146.124:7002/index/snapshots/3/7 download_ms=1131 behind_ms=1131 since_publication_ms=1188
+2026-12-11T15:12:54.560587500Z,search-pc-1523,A,loaded,shard=1 version=6 epoch=1 books=100 bytes=98942976 from=http://10.22.146.123:7002/index/snapshots/1/6 download_ms=809 behind_ms=809 since_publication_ms=812
+2026-12-11T15:12:58.423469100Z,search-pc-1523,A,loaded,shard=0 version=7 epoch=1 books=100 bytes=98934784 from=http://10.22.146.123:7002/index/snapshots/0/7 download_ms=613 behind_ms=613 since_publication_ms=615
+2026-12-11T15:14:10.782276300Z,search-pc-1523,A,consul_deregistered,search-pc-1523
+2026-12-11T15:16:43.117491300Z,search-pc-1523,B,ready,every partition of the index has an owner
+2026-12-11T15:16:43.245502400Z,search-pc-1523,B,started,design=B url=http://10.22.146.123:7003 hazelcast=[10.22.146.123]:5702
+2026-12-11T15:16:43.381878700Z,search-pc-1523,B,consul_registered,zcj-search search-pc-1523 at 10.22.146.123:7003
+2026-12-11T15:21:36.341217Z,search-pc-1523,B,not_ready,not a member of the cluster
+2026-12-11T15:21:36.342731300Z,search-pc-1523,B,consul_deregistered,search-pc-1523
+2026-12-11T15:26:23.397144Z,search-pc-1523,A,ready,no shard published yet (empty index)
+2026-12-11T15:26:23.535295500Z,search-pc-1523,A,started,design=A url=http://10.22.146.123:7003 hazelcast=[10.22.146.123]:5702
+2026-12-11T15:26:23.646735700Z,search-pc-1523,A,consul_registered,zcj-search search-pc-1523 at 10.22.146.123:7003
+2026-12-11T15:31:25.395590100Z,search-pc-1523,A,not_ready,shard 1 not loaded yet
+2026-12-11T15:31:31.829529200Z,search-pc-1523,A,loaded,shard=0 version=3 epoch=1 books=50 bytes=49504256 from=http://10.22.146.124:7002/index/snapshots/0/3 download_ms=679 behind_ms=684 since_publication_ms=134469
+2026-12-11T15:31:37.829273700Z,search-pc-1523,A,loaded,shard=1 version=3 epoch=1 books=50 bytes=49500160 from=http://10.22.146.124:7002/index/snapshots/1/3 download_ms=610 behind_ms=7114 since_publication_ms=137961
+2026-12-11T15:31:43.829733Z,search-pc-1523,A,loaded,shard=2 version=4 epoch=1 books=50 bytes=49504256 from=http://10.22.146.124:7002/index/snapshots/2/4 download_ms=577 behind_ms=13081 since_publication_ms=141659
+2026-12-11T15:31:44.383996Z,search-pc-1523,A,loaded,shard=3 version=3 epoch=1 books=50 bytes=49496064 from=http://10.22.146.124:7002/index/snapshots/3/3 download_ms=552 behind_ms=19056 since_publication_ms=156353
+2026-12-11T15:31:44.510897300Z,search-pc-1523,A,ready,every published shard loaded
+2026-12-11T15:32:12.109087400Z,search-pc-1523,A,loaded,shard=3 version=4 epoch=2 books=51 bytes=50774016 from=http://10.22.146.117:7002/index/snapshots/3/4 download_ms=1059 behind_ms=1059 since_publication_ms=1075
+2026-12-11T15:32:17.346765500Z,search-pc-1523,A,loaded,shard=1 version=4 epoch=1 books=52 bytes=51392512 from=http://10.22.146.123:7002/index/snapshots/1/4 download_ms=852 behind_ms=852 since_publication_ms=856
+2026-12-11T15:32:23.879736900Z,search-pc-1523,A,loaded,shard=2 version=5 epoch=2 books=70 bytes=69480448 from=http://10.22.146.117:7002/index/snapshots/2/5 download_ms=1500 behind_ms=1501 since_publication_ms=1522
+2026-12-11T15:32:24.461210200Z,search-pc-1523,A,loaded,shard=0 version=4 epoch=1 books=70 bytes=68124672 from=http://10.22.146.123:7002/index/snapshots/0/4 download_ms=561 behind_ms=565 since_publication_ms=1320
+2026-12-11T15:32:29.782146Z,search-pc-1523,A,loaded,shard=1 version=5 epoch=1 books=72 bytes=71380992 from=http://10.22.146.123:7002/index/snapshots/1/5 download_ms=438 behind_ms=438 since_publication_ms=441
+2026-12-11T15:32:37.196555Z,search-pc-1523,A,loaded,shard=0 version=5 epoch=1 books=90 bytes=89075712 from=http://10.22.146.123:7002/index/snapshots/0/5 download_ms=679 behind_ms=680 since_publication_ms=683
+2026-12-11T15:32:43.432077Z,search-pc-1523,A,loaded,shard=3 version=5 epoch=2 books=71 bytes=70266880 from=http://10.22.146.117:7002/index/snapshots/3/5 download_ms=1791 behind_ms=1791 since_publication_ms=1805
+2026-12-11T15:32:55.536933600Z,search-pc-1523,A,loaded,shard=2 version=6 epoch=2 books=90 bytes=89251840 from=http://10.22.146.117:7002/index/snapshots/2/6 download_ms=7671 behind_ms=7671 since_publication_ms=7686
+2026-12-11T15:32:57.278628200Z,search-pc-1523,A,loaded,shard=3 version=6 epoch=2 books=91 bytes=90525696 from=http://10.22.146.117:7002/index/snapshots/3/6 download_ms=1702 behind_ms=1702 since_publication_ms=1842
+2026-12-11T15:32:57.847620700Z,search-pc-1523,A,loaded,shard=1 version=6 epoch=1 books=92 bytes=90206208 from=http://10.22.146.123:7002/index/snapshots/1/6 download_ms=520 behind_ms=525 since_publication_ms=1837
+2026-12-11T15:33:01.413845600Z,search-pc-1523,A,loaded,shard=2 version=7 epoch=2 books=100 bytes=98951168 from=http://10.22.146.117:7002/index/snapshots/2/7 download_ms=1809 behind_ms=1810 since_publication_ms=1850
+2026-12-11T15:33:02.062614400Z,search-pc-1523,A,loaded,shard=0 version=6 epoch=1 books=100 bytes=98934784 from=http://10.22.146.123:7002/index/snapshots/0/6 download_ms=636 behind_ms=636 since_publication_ms=1204
+2026-12-11T15:33:05.573466200Z,search-pc-1523,A,loaded,shard=1 version=7 epoch=1 books=100 bytes=98942976 from=http://10.22.146.123:7002/index/snapshots/1/7 download_ms=566 behind_ms=567 since_publication_ms=570
+2026-12-11T15:33:24.221504400Z,search-pc-1523,A,loaded,shard=3 version=7 epoch=2 books=100 bytes=98955264 from=http://10.22.146.117:7002/index/snapshots/3/7 download_ms=2905 behind_ms=2905 since_publication_ms=2919
+2026-12-11T15:34:35.392689900Z,search-pc-1523,A,consul_deregistered,search-pc-1523
+2026-12-11T15:37:29.659776300Z,search-pc-1523,B,ready,every partition of the index has an owner
+2026-12-11T15:37:29.803297200Z,search-pc-1523,B,started,design=B url=http://10.22.146.123:7003 hazelcast=[10.22.146.123]:5702
+2026-12-11T15:37:29.926360900Z,search-pc-1523,B,consul_registered,zcj-search search-pc-1523 at 10.22.146.123:7003
+2026-12-11T15:44:26.182736Z,search-pc-1523,B,consul_deregistered,search-pc-1523
+2026-12-11T15:44:26.192814100Z,search-pc-1523,B,not_ready,90 partitions have no owner
