@@ -1,2 +1,0 @@
-run_id,design,books,completed,complete,indexers,members,shards,elapsed_s,books_per_s,postings_per_s,tokens_per_s,latency_p50_ms,latency_p95_ms,latency_max_ms,freshness_samples,freshness_mean_ms,freshness_p95_ms,freshness_max_ms,per_worker
-B-4n-r3,B,200,200,true,4,12,4,11.29,17.72,119776.75,1685605.95,5238,10132,10869,80,173.68,300,382,"{idx-pc-1517=50, idx-pc-1523=50, idx-pc-1524=50, idx-pc-1525=50}"

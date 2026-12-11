@@ -1,3 +1,0 @@
-run_id,at,source,instance,from,to,propagation_ms
-zcj-B-4n-f2,2026-12-11T13:51:00.466Z,consul,search-pc-1523,absent,passing,
-zcj-B-4n-f2,2026-12-11T13:51:00.466Z,gateway,search-pc-1523,not_routed,routed,0
